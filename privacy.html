@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — VREEL Studio</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <style>
+    :root {
+      --bg: #16191D;
+      --surface: #1F242B;
+      --surface-deep: #121519;
+      --border: #2E3540;
+      --border-subtle: #262C35;
+      --text: #E8ECEF;
+      --muted: #9AA4B2;
+      --accent: #5FB896;
+      --accent-hover: #70C7A6;
+      --accent-text: #0F1E18;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--accent-hover); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      border-bottom: 1px solid var(--border-subtle);
+      background: rgba(22, 25, 29, 0.92);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 66px;
+    }
+    .back {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .back:hover { color: var(--text); text-decoration: none; }
+    .lang-toggle {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 9px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      gap: 2px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+    main {
+      padding: 40px 0 64px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 26px;
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 17px;
+      color: var(--accent-hover);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 14.5px;
+      margin: 0 0 10px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 0 0 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="back" data-i18n="back">← На главную VREEL</a>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-ru" class="lang-btn" type="button" onclick="setLang('ru')">RU</button>
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h1 data-i18n="title">Политика конфиденциальности</h1>
+      <p class="updated" data-i18n="updated">Последнее обновление: декабрь 2026</p>
+
+      <h2 data-i18n="h1">1. Локальная обработка файлов</h2>
+      <p data-i18n="p1">Настольные приложения VREEL Studio (включая VREEL Compressor) обрабатывают ваши видео- и аудиофайлы исключительно локально на вашем компьютере. Медиафайлы не загружаются на внешние серверы и не передаются третьим лицам.</p>
+
+      <h2 data-i18n="h2">2. Какие данные хранятся</h2>
+      <ul>
+        <li data-i18n="l1">Настройки интерфейса (язык, качество сжатия, разрешение, выбранный кодек, папка сохранения) сохраняются локально на вашем устройстве.</li>
+        <li data-i18n="l2">Временные файлы масок размытия создаются на время обработки видео и автоматически удаляются после завершения задачи или закрытия программы.</li>
+      </ul>
+
+      <h2 data-i18n="h3">3. Персональные данные и сторонние сервисы</h2>
+      <p data-i18n="p3">Мы не собираем, не продаём и не передаём ваши персональные данные или содержимое ваших файлов. Если вы добровольно пишете в службу поддержки по электронной почте, ваш адрес и сообщение используются только для ответа на ваш запрос.</p>
+
+      <h2 data-i18n="h4">4. Сторонние компоненты</h2>
+      <p data-i18n="p4">VREEL Compressor запускает внешний исполняемый файл FFmpeg (лицензия GPLv3) для локального кодирования и обработки видео.</p>
+
+      <h2 data-i18n="h5">5. Контакты</h2>
+      <p><span data-i18n="p5">По всем вопросам конфиденциальности и поддержки пишите на:</span> <a href="mailto:vireelst@gmail.com">vireelst@gmail.com</a></p>
+    </div>
+  </main>
+
+  <script>
+    const I18N = {
+      ru: {
+        back: "← На главную VREEL",
+        title: "Политика конфиденциальности",
+        updated: "Последнее обновление: декабрь 2026",
+        h1: "1. Локальная обработка файлов",
+        p1: "Настольные приложения VREEL Studio (включая VREEL Compressor) обрабатывают ваши видео- и аудиофайлы исключительно локально на вашем компьютере. Медиафайлы не загружаются на внешние серверы и не передаются третьим лицам.",
+        h2: "2. Какие данные хранятся",
+        l1: "Настройки интерфейса (язык, качество сжатия, разрешение, выбранный кодек, папка сохранения) сохраняются локально на вашем устройстве.",
+        l2: "Временные файлы масок размытия создаются на время обработки видео и автоматически удаляются после завершения задачи или закрытия программы.",
+        h3: "3. Персональные данные и сторонние сервисы",
+        p3: "Мы не собираем, не продаём и не передаём ваши персональные данные или содержимое ваших файлов. Если вы добровольно пишете в службу поддержки по электронной почте, ваш адрес и сообщение используются только для ответа на ваш запрос.",
+        h4: "4. Сторонние компоненты",
+        p4: "VREEL Compressor запускает внешний исполняемый файл FFmpeg (лицензия GPLv3) для локального кодирования и обработки видео.",
+        h5: "5. Контакты",
+        p5: "По всем вопросам конфиденциальности и поддержки пишите на:"
+      },
+      en: {
+        back: "← Back to VREEL",
+        title: "Privacy Policy",
+        updated: "Last updated: December 2026",
+        h1: "1. Local File Processing",
+        p1: "VREEL Studio desktop applications (including VREEL Compressor) process your video and audio files strictly locally on your computer. Media files are never uploaded to external servers or shared with third parties.",
+        h2: "2. Data Stored Locally",
+        l1: "Application preferences (language, compression quality, resolution, encoder choice, output folder) are stored locally on your device.",
+        l2: "Temporary blur mask files are created only while encoding and are automatically deleted once processing finishes or the app closes.",
+        h3: "3. Personal Information & Third Parties",
+        p3: "We do not collect, sell, or share your personal information or media content. If you voluntarily contact support by email, your address and message are used solely to respond to your inquiry.",
+        h4: "4. Third-Party Components",
+        p4: "VREEL Compressor invokes the external FFmpeg executable (GPLv3) for local video encoding and processing.",
+        h5: "5. Contact",
+        p5: "For privacy or support inquiries, please email:"
+      }
+    };
+
+    function setLang(lang) {
+      const l = I18N[lang] ? lang : "en";
+      document.documentElement.lang = l;
+      document.getElementById("btn-ru").classList.toggle("active", l === "ru");
+      document.getElementById("btn-en").classList.toggle("active", l === "en");
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (I18N[l][key]) el.textContent = I18N[l][key];
+      });
+      try { localStorage.setItem("vreel_lang", l); } catch (_) {}
+    }
+
+    let initial = "en";
+    try {
+      const saved = localStorage.getItem("vreel_lang");
+      if (saved === "ru" || saved === "en") initial = saved;
+      else if ((navigator.language || "").toLowerCase().startsWith("ru")) initial = "ru";
+    } catch (_) {
+      if ((navigator.language || "").toLowerCase().startsWith("ru")) initial = "ru";
+    }
+    setLang(initial);
+  </script>
+</body>
+</html>

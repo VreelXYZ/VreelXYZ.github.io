@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VREEL — Studio Apps for Windows</title>
+  <meta name="description" content="VREEL — fast, matte, privacy-first desktop tools for Windows. Video compression with GPU acceleration and smart watermark blur." />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <style>
+    :root {
+      --bg: #16191D;
+      --surface: #1F242B;
+      --surface-deep: #121519;
+      --btn: #282E37;
+      --btn-hover: #323A46;
+      --border: #2E3540;
+      --border-subtle: #262C35;
+      --text: #E8ECEF;
+      --muted: #9AA4B2;
+      --dim: #6B7482;
+      --accent: #5FB896;
+      --accent-hover: #70C7A6;
+      --accent-text: #0F1E18;
+      --accent-soft: #1E332D;
+      --teal: #7EB8C9;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(900px 420px at 50% -120px, rgba(95, 184, 150, 0.10), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(22, 25, 29, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 70px;
+    }
+
+    .brand {
+      display: inline-flex;
+      flex-direction: column;
+      line-height: 1;
+      user-select: none;
+    }
+
+    .brand-word {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-word .v { color: var(--accent); }
+
+    .brand-sub {
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.5px;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover { color: var(--text); }
+
+    .lang-toggle {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 9px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      gap: 2px;
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 68px 0 42px;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(95, 184, 150, 0.35);
+      color: var(--accent-hover);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      margin: 0 auto 14px;
+      max-width: 720px;
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+    }
+
+    .hero p {
+      margin: 0 auto 28px;
+      max-width: 600px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      border: 0;
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:active { transform: translateY(1px); }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .btn-primary:hover { background: var(--accent-hover); }
+
+    .btn-secondary {
+      background: var(--btn);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover { background: var(--btn-hover); }
+
+    /* Sections */
+    section { padding: 28px 0; }
+
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin: 0 0 16px;
+    }
+
+    /* Apps Grid */
+    .apps-grid {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 26px;
+    }
+
+    .app-head {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .app-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 15px;
+      flex-shrink: 0;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .app-meta h2 {
+      margin: 0 0 4px;
+      font-size: 22px;
+      line-height: 1.2;
+    }
+
+    .app-platform {
+      display: inline-block;
+      font-size: 12px;
+      color: var(--teal);
+      font-weight: 600;
+    }
+
+    .app-desc {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 22px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .features li {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text);
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 8px;
+    }
+
+    .app-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .card-soon {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      background: linear-gradient(160deg, rgba(31, 36, 43, 0.72), rgba(18, 21, 25, 0.72));
+      border-style: dashed;
+      border-color: var(--border);
+    }
+
+    .soon-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .card-soon h3 {
+      margin: 0 0 8px;
+      font-size: 19px;
+    }
+
+    .card-soon p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Support */
+    .support-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+    }
+
+    .support-info h3 {
+      margin: 0 0 6px;
+      font-size: 20px;
+    }
+
+    .support-info p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .email-pill {
+      display: inline-block;
+      margin-top: 10px;
+      font-family: Consolas, ui-monospace, monospace;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--accent-hover);
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+
+    .support-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 40px;
+      padding: 26px 0 42px;
+      border-top: 1px solid var(--border-subtle);
+      color: var(--dim);
+      font-size: 13px;
+    }
+
+    .footer-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+    }
+
+    .footer-links a:hover { color: var(--text); }
+
+    .attribution {
+      font-size: 12px;
+      color: var(--dim);
+      margin: 0;
+    }
+
+    @media (max-width: 780px) {
+      .apps-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero { padding: 48px 0 28px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand" aria-label="VREEL">
+        <span class="brand-word"><span class="v">V</span>REEL</span>
+        <span class="brand-sub" aria-hidden="true"><span>S</span><span>T</span><span>U</span><span>D</span><span>I</span><span>O</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#apps" data-i18n="nav_apps">Программы</a>
+        <a href="#support" data-i18n="nav_support">Поддержка</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Конфиденциальность</a>
+      </nav>
+
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-ru" class="lang-btn" type="button" onclick="setLang('ru')">RU</button>
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="hero-badge" data-i18n="hero_badge">Инструменты для Windows · Работают локально</div>
+      <h1 data-i18n="hero_title">Удобные программы для работы с видео без лишнего шума</h1>
+      <p data-i18n="hero_desc">Минималистичные десктопные утилиты VREEL: всё обрабатывается прямо на вашем компьютере — быстро, приватно и без загрузки файлов в облако.</p>
+      <div class="hero-actions">
+        <a href="#apps" class="btn btn-primary" data-i18n="hero_cta_apps">Смотреть программы</a>
+        <a href="#support" class="btn btn-secondary" data-i18n="hero_cta_support">Связаться с поддержкой</a>
+      </div>
+    </section>
+
+    <section id="apps">
+      <div class="section-title" data-i18n="section_apps">Программы</div>
+      <div class="apps-grid">
+        <!-- Featured App: VREEL Compressor -->
+        <article class="card">
+          <div class="app-head">
+            <img src="logo.png" alt="VREEL Compressor" class="app-icon" />
+            <div class="app-meta">
+              <h2>VREEL Compressor</h2>
+              <span class="app-platform" data-i18n="comp_platform">Windows 10 / 11 · Скоро в Microsoft Store</span>
+            </div>
+          </div>
+
+          <p class="app-desc" data-i18n="comp_desc">
+            Быстрое пакетное сжатие видео с аппаратным ускорением и встроенным редактором многозонного размытия по времени для аккуратного скрытия логотипов и лишних деталей.
+          </p>
+
+          <ul class="features">
+            <li data-i18n="f_gpu">GPU: NVENC · QSV · AMF</li>
+            <li data-i18n="f_blur">Умное размытие и лассо</li>
+            <li data-i18n="f_time">Зоны по отрезкам времени</li>
+            <li data-i18n="f_queue">Плавная очередь 100+ видео</li>
+            <li data-i18n="f_forecast">Быстрый прогноз размера</li>
+            <li data-i18n="f_mp3">Извлечение MP3 · faststart MP4</li>
+          </ul>
+
+          <div class="app-actions">
+            <a href="#support" class="btn btn-primary" data-i18n="comp_btn_primary">Microsoft Store · Скоро</a>
+            <a href="privacy.html" class="btn btn-secondary" data-i18n="comp_btn_privacy">Privacy Policy</a>
+          </div>
+        </article>
+
+        <!-- Placeholder Card for Future Apps (copy this block to add a new app) -->
+        <article class="card card-soon">
+          <span class="soon-tag" data-i18n="soon_tag">В разработке</span>
+          <h3 data-i18n="soon_title">Новые утилиты VREEL</h3>
+          <p data-i18n="soon_desc">Здесь будут появляться следующие программы студии — все в едином стиле Studio Pro и с локальной обработкой на ПК.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="support">
+      <div class="section-title" data-i18n="section_support">Поддержка</div>
+      <div class="support-card">
+        <div class="support-info">
+          <h3 data-i18n="sup_title">Вопросы, идеи или нашли баг?</h3>
+          <p data-i18n="sup_desc">Напишите на почту — отвечаем напрямую без ботов и тикет-систем.</p>
+          <span class="email-pill" id="support-email">vireelst@gmail.com</span>
+        </div>
+        <div class="support-actions">
+          <a href="mailto:vireelst@gmail.com" class="btn btn-primary" data-i18n="sup_btn_write">Написать письмо</a>
+          <button id="btn-copy" type="button" class="btn btn-secondary" onclick="copyEmail()" data-i18n="sup_btn_copy">Скопировать почту</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div class="footer-row">
+      <span>© <span id="year">2026</span> VREEL Studio</span>
+      <div class="footer-links">
+        <a href="privacy.html" data-i18n="nav_privacy">Конфиденциальность</a>
+        <a href="mailto:vireelst@gmail.com">vireelst@gmail.com</a>
+      </div>
+    </div>
+    <p class="attribution" data-i18n="footer_ffmpeg">
+      VREEL Compressor использует внешний исполняемый файл FFmpeg (лицензия GPLv3) для локальной обработки медиафайлов на устройстве пользователя.
+    </p>
+  </footer>
+
+  <script>
+    const EMAIL = "vireelst@gmail.com";
+    const I18N = {
+      ru: {
+        nav_apps: "Программы",
+        nav_support: "Поддержка",
+        nav_privacy: "Конфиденциальность",
+        hero_badge: "Инструменты для Windows · Работают локально",
+        hero_title: "Удобные программы для работы с видео без лишнего шума",
+        hero_desc: "Минималистичные десктопные утилиты VREEL: всё обрабатывается прямо на вашем компьютере — быстро, приватно и без загрузки файлов в облако.",
+        hero_cta_apps: "Смотреть программы",
+        hero_cta_support: "Связаться с поддержкой",
+        section_apps: "Программы",
+        comp_platform: "Windows 10 / 11 · Скоро в Microsoft Store",
+        comp_desc: "Быстрое пакетное сжатие видео с аппаратным ускорением и встроенным редактором многозонного размытия по времени для аккуратного скрытия логотипов и лишних деталей.",
+        f_gpu: "GPU: NVENC · QSV · AMF",
+        f_blur: "Умное размытие и лассо",
+        f_time: "Зоны по отрезкам времени",
+        f_queue: "Плавная очередь 100+ видео",
+        f_forecast: "Быстрый прогноз размера",
+        f_mp3: "Извлечение MP3 · faststart MP4",
+        comp_btn_primary: "Microsoft Store · Скоро",
+        comp_btn_privacy: "Privacy Policy",
+        soon_tag: "В разработке",
+        soon_title: "Новые утилиты VREEL",
+        soon_desc: "Здесь будут появляться следующие программы студии — все в едином стиле Studio Pro и с локальной обработкой на ПК.",
+        section_support: "Поддержка",
+        sup_title: "Вопросы, идеи или нашли баг?",
+        sup_desc: "Напишите на почту — отвечаем напрямую без ботов и тикет-систем.",
+        sup_btn_write: "Написать письмо",
+        sup_btn_copy: "Скопировать почту",
+        sup_copied: "Скопировано!",
+        footer_ffmpeg: "VREEL Compressor использует внешний исполняемый файл FFmpeg (лицензия GPLv3) для локальной обработки медиафайлов на устройстве пользователя."
+      },
+      en: {
+        nav_apps: "Apps",
+        nav_support: "Support",
+        nav_privacy: "Privacy Policy",
+        hero_badge: "Windows Desktop Tools · 100% Local",
+        hero_title: "Clean, fast video tools built without clutter",
+        hero_desc: "Minimalist desktop utilities by VREEL: everything processes directly on your PC — fast, private, and with zero cloud uploads.",
+        hero_cta_apps: "Explore Apps",
+        hero_cta_support: "Contact Support",
+        section_apps: "Apps",
+        comp_platform: "Windows 10 / 11 · Coming soon to Microsoft Store",
+        comp_desc: "Fast batch video compression with hardware GPU acceleration and a built-in multi-zone, time-interval blur editor for clean logo and detail masking.",
+        f_gpu: "GPU: NVENC · QSV · AMF",
+        f_blur: "Smart Blur & Lasso",
+        f_time: "Timed Mask Intervals",
+        f_queue: "Smooth 100+ Video Queue",
+        f_forecast: "Fast Size Forecast",
+        f_mp3: "MP3 Extract · faststart MP4",
+        comp_btn_primary: "Microsoft Store · Soon",
+        comp_btn_privacy: "Privacy Policy",
+        soon_tag: "Coming Soon",
+        soon_title: "More VREEL Utilities",
+        soon_desc: "Upcoming desktop tools from our studio will appear here — unified in the Studio Pro design and built for local processing.",
+        section_support: "Support",
+        sup_title: "Questions, feedback, or found a bug?",
+        sup_desc: "Send us an email directly — no bots or ticket queues.",
+        sup_btn_write: "Write Email",
+        sup_btn_copy: "Copy Email",
+        sup_copied: "Copied!",
+        footer_ffmpeg: "VREEL Compressor uses the external FFmpeg executable (GPLv3) to process media locally on the user's device."
+      }
+    };
+
+    let currentLang = "en";
+    function setLang(lang) {
+      currentLang = I18N[lang] ? lang : "en";
+      document.documentElement.lang = currentLang;
+      document.getElementById("btn-ru").classList.toggle("active", currentLang === "ru");
+      document.getElementById("btn-en").classList.toggle("active", currentLang === "en");
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (I18N[currentLang][key]) el.textContent = I18N[currentLang][key];
+      });
+      try { localStorage.setItem("vreel_lang", currentLang); } catch (_) {}
+    }
+
+    function copyEmail() {
+      const btn = document.getElementById("btn-copy");
+      const done = () => {
+        btn.textContent = I18N[currentLang].sup_copied;
+        setTimeout(() => { btn.textContent = I18N[currentLang].sup_btn_copy; }, 1800);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(EMAIL).then(done).catch(() => {});
+      } else {
+        const inp = document.createElement("input");
+        inp.value = EMAIL;
+        document.body.appendChild(inp);
+        inp.select();
+        document.execCommand("copy");
+        document.body.removeChild(inp);
+        done();
+      }
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    let initial = "en";
+    try {
+      const saved = localStorage.getItem("vreel_lang");
+      if (saved === "ru" || saved === "en") initial = saved;
+      else if ((navigator.language || "").toLowerCase().startsWith("ru")) initial = "ru";
+    } catch (_) {
+      if ((navigator.language || "").toLowerCase().startsWith("ru")) initial = "ru";
+    }
+    setLang(initial);
+  </script>
+</body>
+</html>
