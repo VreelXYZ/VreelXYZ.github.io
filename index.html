@@ -3,10 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VREEL — Studio Apps for Windows</title>
-  <meta name="description" content="VREEL — fast, matte, privacy-first desktop tools for Windows. Video compression with GPU acceleration and smart watermark blur." />
+  <title>VREEL Studio — Apps for Windows &amp; Android</title>
+  <meta name="description" content="VREEL Studio builds fast, clean, privacy-first apps for Windows and Android — starting with VREEL Video Compressor on Microsoft Store." />
+  <link rel="canonical" href="https://vreelxyz.github.io/" />
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="icon" type="image/png" href="logo.png" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="VREEL Studio" />
+  <meta property="og:url" content="https://vreelxyz.github.io/" />
+  <meta property="og:title" content="VREEL Studio — Fast, Privacy-First Apps for Windows &amp; Android" />
+  <meta property="og:description" content="Clean, lightweight tools for Windows and Android with zero clutter and no ads. First release: VREEL Video Compressor on Microsoft Store." />
+  <meta property="og:image" content="https://vreelxyz.github.io/screenshots/main_dark.webp" />
+  <meta property="og:image:width" content="1440" />
+  <meta property="og:image:height" content="810" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VREEL Studio — Apps for Windows &amp; Android" />
+  <meta name="twitter:description" content="Fast, clean, privacy-first utilities for Windows and Android." />
+  <meta name="twitter:image" content="https://vreelxyz.github.io/screenshots/main_dark.webp" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "VREEL Studio",
+        "url": "https://vreelxyz.github.io/",
+        "logo": "https://vreelxyz.github.io/logo.png",
+        "email": "vireelst@gmail.com"
+      },
+      {
+        "@type": "WebSite",
+        "name": "VREEL Studio",
+        "url": "https://vreelxyz.github.io/"
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #16191D;
@@ -524,9 +559,9 @@
 
   <main id="top" class="container">
     <section class="hero">
-      <div class="hero-badge" data-i18n="hero_badge">Инструменты для Windows · Работают локально</div>
-      <h1 data-i18n="hero_title">Удобные программы для работы с видео без лишнего шума</h1>
-      <p data-i18n="hero_desc">Минималистичные десктопные утилиты VREEL: всё обрабатывается прямо на вашем компьютере — быстро, приватно и без загрузки файлов в облако.</p>
+      <div class="hero-badge" data-i18n="hero_badge">Windows &amp; Android · Без рекламы</div>
+      <h1 data-i18n="hero_title">Удобные программы для Windows и Android без лишнего шума</h1>
+      <p data-i18n="hero_desc">Минималистичные утилиты VREEL Studio: быстрые, приватные и понятные — без рекламы, мусора и лишних шагов.</p>
       <div class="hero-actions">
         <a href="#apps" class="btn btn-primary" data-i18n="hero_cta_apps">Смотреть программы</a>
         <a href="#support" class="btn btn-secondary" data-i18n="hero_cta_support">Связаться с поддержкой</a>
@@ -562,15 +597,15 @@
 
           <div class="app-actions">
             <a href="https://apps.microsoft.com/detail/9P9SKXLPL5RM" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="comp_btn_primary">Скачать в Microsoft Store</a>
-            <a href="privacy.html" class="btn btn-secondary" data-i18n="comp_btn_privacy">Privacy Policy</a>
+            <a href="compressor.html" class="btn btn-secondary" data-i18n="comp_btn_details">Подробнее и FAQ</a>
           </div>
         </article>
 
-        <!-- Placeholder Card for Future Apps (copy this block to add a new app) -->
+        <!-- Placeholder Card for Future Apps (copy this block to add new Windows / Android apps) -->
         <article class="card card-soon">
-          <span class="soon-tag" data-i18n="soon_tag">В разработке</span>
-          <h3 data-i18n="soon_title">Новые утилиты VREEL</h3>
-          <p data-i18n="soon_desc">Здесь будут появляться следующие программы студии — все в едином стиле Studio Pro и с локальной обработкой на ПК.</p>
+          <span class="soon-tag" data-i18n="soon_tag">Windows · Android · Скоро</span>
+          <h3 data-i18n="soon_title">Новые приложения VREEL</h3>
+          <p data-i18n="soon_desc">Готовим следующие утилиты для Windows и Android — каждая получит отдельную страницу, скриншоты и единый чистый стиль VREEL Studio.</p>
         </article>
       </div>
     </section>
@@ -642,9 +677,9 @@
         nav_shots: "Скриншоты",
         nav_support: "Поддержка",
         nav_privacy: "Конфиденциальность",
-        hero_badge: "Инструменты для Windows · Работают локально",
-        hero_title: "Удобные программы для работы с видео без лишнего шума",
-        hero_desc: "Минималистичные десктопные утилиты VREEL: всё обрабатывается прямо на вашем компьютере — быстро, приватно и без загрузки файлов в облако.",
+        hero_badge: "Windows & Android · Без рекламы",
+        hero_title: "Удобные программы для Windows и Android без лишнего шума",
+        hero_desc: "Минималистичные утилиты VREEL Studio: быстрые, приватные и понятные — без рекламы, мусора и лишних шагов.",
         hero_cta_apps: "Смотреть программы",
         hero_cta_support: "Связаться с поддержкой",
         section_apps: "Программы",
@@ -658,15 +693,16 @@
         f_mp3: "Извлечение MP3 · faststart MP4",
         f_themes: "Темы Dark & Light · 19 языков",
         comp_btn_primary: "Скачать в Microsoft Store",
+        comp_btn_details: "Подробнее и FAQ",
         comp_btn_privacy: "Privacy Policy",
         section_shots: "Скриншоты",
         shot_1: "Пакетное сжатие видео с прогнозом итогового размера (тёмная тема)",
         shot_2: "Светлая тема Light Sage с плавным прогрессом и карточкой размытия",
         shot_3: "Редактор размытия: умный захват краёв, лассо и зоны на таймлайне",
         shot_4: "Ускорение GPU, 19 языков и переключатель тёмной/светлой темы",
-        soon_tag: "В разработке",
-        soon_title: "Новые утилиты VREEL",
-        soon_desc: "Здесь будут появляться следующие программы студии — все в едином стиле Studio Pro и с локальной обработкой на ПК.",
+        soon_tag: "Windows · Android · Скоро",
+        soon_title: "Новые приложения VREEL",
+        soon_desc: "Готовим следующие утилиты для Windows и Android — каждая получит отдельную страницу, скриншоты и единый чистый стиль VREEL Studio.",
         section_support: "Поддержка",
         sup_title: "Вопросы, идеи или нашли баг?",
         sup_desc: "Напишите на почту — отвечаем напрямую без ботов и тикет-систем.",
@@ -680,9 +716,9 @@
         nav_shots: "Screenshots",
         nav_support: "Support",
         nav_privacy: "Privacy Policy",
-        hero_badge: "Windows Desktop Tools · 100% Local",
-        hero_title: "Clean, fast video tools built without clutter",
-        hero_desc: "Minimalist desktop utilities by VREEL: everything processes directly on your PC — fast, private, and with zero cloud uploads.",
+        hero_badge: "Windows & Android · Ad-Free",
+        hero_title: "Clean, fast apps for Windows and Android without clutter",
+        hero_desc: "Minimalist utilities by VREEL Studio: fast, private, and straightforward — built without ads or unnecessary bloat.",
         hero_cta_apps: "Explore Apps",
         hero_cta_support: "Contact Support",
         section_apps: "Apps",
@@ -696,15 +732,16 @@
         f_mp3: "MP3 Extract · faststart MP4",
         f_themes: "Dark & Light Themes · 19 Languages",
         comp_btn_primary: "Get on Microsoft Store",
+        comp_btn_details: "Details & FAQ",
         comp_btn_privacy: "Privacy Policy",
         section_shots: "Screenshots",
         shot_1: "Batch video compression with instant output size preview (Dark theme)",
         shot_2: "Clean Light Sage theme with real-time progress and blur presets",
         shot_3: "Precision blur editor with smart edge capture, lasso, and timeline zones",
         shot_4: "Hardware GPU acceleration, 19 languages, and Dark/Light theme switch",
-        soon_tag: "Coming Soon",
-        soon_title: "More VREEL Utilities",
-        soon_desc: "Upcoming desktop tools from our studio will appear here — unified in the Studio Pro design and built for local processing.",
+        soon_tag: "Windows · Android · Soon",
+        soon_title: "More VREEL Apps",
+        soon_desc: "Upcoming tools for Windows and Android are on the way — each with its own dedicated page, screenshots, and the clean VREEL Studio design.",
         section_support: "Support",
         sup_title: "Questions, feedback, or found a bug?",
         sup_desc: "Send us an email directly — no bots or ticket queues.",
@@ -718,9 +755,9 @@
         nav_shots: "Zrzuty ekranu",
         nav_support: "Wsparcie",
         nav_privacy: "Polityka prywatności",
-        hero_badge: "Narzędzia dla Windows · Działają lokalnie",
-        hero_title: "Wygodne i szybkie narzędzia do wideo bez zbędnego chaosu",
-        hero_desc: "Minimalistyczne aplikacje desktopowe VREEL: wszystko przetwarzane jest lokalnie na Twoim komputerze — szybko, prywatnie i bez wysyłania plików do chmury.",
+        hero_badge: "Windows & Android · Bez reklam",
+        hero_title: "Wygodne i szybkie aplikacje dla Windows i Android",
+        hero_desc: "Minimalistyczne narzędzia VREEL Studio: szybkie, prywatne i przejrzyste — bez reklam i zbędnego bałaganu.",
         hero_cta_apps: "Zobacz programy",
         hero_cta_support: "Kontakt ze wsparciem",
         section_apps: "Programy",
@@ -734,15 +771,16 @@
         f_mp3: "Ekstrakcja MP3 · faststart MP4",
         f_themes: "Motywy Dark & Light · 19 języków",
         comp_btn_primary: "Pobierz z Microsoft Store",
+        comp_btn_details: "Szczegóły i FAQ",
         comp_btn_privacy: "Polityka prywatności",
         section_shots: "Zrzuty ekranu",
         shot_1: "Kompresja wsadowa z natychmiastową prognozą rozmiaru (motyw ciemny)",
         shot_2: "Przejrzysty motyw Light Sage z postępem w czasie rzeczywistym i rozmyciem",
         shot_3: "Precyzyjny edytor rozmycia: inteligentny tryb, lasso i strefy na osi czasu",
         shot_4: "Akceleracja GPU, 19 języków oraz przełącznik motywu ciemnego i jasnego",
-        soon_tag: "W przygotowaniu",
-        soon_title: "Kolejne narzędzia VREEL",
-        soon_desc: "Tutaj będą pojawiać się następne aplikacje studia — wszystkie w spójnym stylu Studio Pro i z lokalnym przetwarzaniem na komputerze.",
+        soon_tag: "Windows · Android · Wkrótce",
+        soon_title: "Kolejne aplikacje VREEL",
+        soon_desc: "W przygotowaniu są następne narzędzia dla Windows i Android — każde z własną stroną, zrzutami ekranu i spójnym stylem VREEL Studio.",
         section_support: "Wsparcie",
         sup_title: "Pytania, sugestie lub znalazłeś błąd?",
         sup_desc: "Napisz bezpośrednio na e-mail — odpowiadamy osobiście, bez botów i kolejek zgłoszeń.",

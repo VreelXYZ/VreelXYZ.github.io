@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VREEL Video Compressor — Fast Offline Video Compressor &amp; Blur Editor for Windows</title>
+  <meta name="description" content="Shrink 4K and HD videos locally on Windows with GPU acceleration (NVIDIA NVENC, AMD AMF, Intel QSV), instant output size preview, and a built-in multi-zone blur &amp; watermark editor." />
+  <link rel="canonical" href="https://vreelxyz.github.io/compressor.html" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="VREEL Studio" />
+  <meta property="og:url" content="https://vreelxyz.github.io/compressor.html" />
+  <meta property="og:title" content="VREEL Video Compressor — Offline Video Compressor &amp; Blur Editor" />
+  <meta property="og:description" content="100% local video compression for Windows 10/11 with GPU acceleration, instant size forecast, and multi-zone watermark blur. Available on Microsoft Store." />
+  <meta property="og:image" content="https://vreelxyz.github.io/screenshots/main_dark.webp" />
+  <meta property="og:image:width" content="1440" />
+  <meta property="og:image:height" content="810" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VREEL Video Compressor — Fast Offline Video Compressor for Windows" />
+  <meta name="twitter:description" content="GPU-accelerated compression, multi-zone blur editor, instant size preview, and 19 languages. Zero cloud uploads." />
+  <meta name="twitter:image" content="https://vreelxyz.github.io/screenshots/main_dark.webp" />
+
+  <!-- Structured Data: SoftwareApplication + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "VREEL Video Compressor",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Windows 10, Windows 11",
+        "softwareVersion": "1.4.2",
+        "url": "https://vreelxyz.github.io/compressor.html",
+        "downloadUrl": "https://apps.microsoft.com/detail/9P9SKXLPL5RM",
+        "installUrl": "https://apps.microsoft.com/detail/9P9SKXLPL5RM",
+        "image": "https://vreelxyz.github.io/screenshots/main_dark.webp",
+        "screenshot": [
+          "https://vreelxyz.github.io/screenshots/main_dark.webp",
+          "https://vreelxyz.github.io/screenshots/main_light.webp",
+          "https://vreelxyz.github.io/screenshots/blur_editor.webp",
+          "https://vreelxyz.github.io/screenshots/settings.webp"
+        ],
+        "description": "Fast, 100% local video compressor and multi-zone blur editor for Windows with GPU acceleration (NVIDIA NVENC, AMD AMF, Intel QSV), instant output size preview, and support for 19 languages.",
+        "author": {
+          "@type": "Organization",
+          "name": "VREEL Studio",
+          "url": "https://vreelxyz.github.io/"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.microsoft.com/detail/9P9SKXLPL5RM"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does VREEL upload my videos to the cloud?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. All video compression, audio extraction, and blur processing happen 100% locally on your Windows PC. Your media files never leave your computer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which video formats are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "VREEL supports 16 popular video formats including MP4, MOV, MKV, AVI, WebM, FLV, WMV, M4V, 3GP, TS, MPG, MPEG, VOB, OGV, MTS, and M2TS."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is included in the Free version vs. PRO?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The Free version includes single-video compression, the full multi-zone Blur Editor, hardware GPU acceleration, quality and resolution controls, custom output folder, audio removal, and MP3 extraction. PRO (1-Year or Lifetime) unlocks unlimited batch folder compression and custom filename suffixes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need a dedicated GPU to use VREEL?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. VREEL supports hardware acceleration on NVIDIA (NVENC), AMD (AMF), and Intel (QSV), and automatically falls back to reliable software CPU encoding (H.264) on any PC."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I blur a watermark only during part of a video?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The built-in Blur Editor lets you add multiple zones (Box, Lasso, or Full-Screen) and restrict each zone to exact time intervals on the timeline."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I install VREEL via winget?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Run 'winget install 9P9SKXLPL5RM' in Windows Terminal or PowerShell, or install directly from the Microsoft Store."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #16191D;
+      --surface: #1F242B;
+      --surface-deep: #121519;
+      --btn: #282E37;
+      --btn-hover: #323A46;
+      --border: #2E3540;
+      --border-subtle: #262C35;
+      --text: #E8ECEF;
+      --muted: #9AA4B2;
+      --dim: #6B7482;
+      --accent: #5FB896;
+      --accent-hover: #70C7A6;
+      --accent-text: #0F1E18;
+      --accent-soft: #1E332D;
+      --warn: #E0B973;
+      --warn-soft: #2E2719;
+      --teal: #7EB8C9;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(960px 460px at 50% -130px, rgba(95, 184, 150, 0.11), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(22, 25, 29, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 70px;
+    }
+
+    .brand {
+      display: inline-flex;
+      flex-direction: column;
+      line-height: 1;
+      user-select: none;
+    }
+
+    .brand-word {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-word .v { color: var(--accent); }
+
+    .brand-sub {
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.5px;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover { color: var(--text); }
+
+    .lang-toggle {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 9px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      gap: 2px;
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 54px 0 34px;
+      text-align: center;
+    }
+
+    .hero-app-icon {
+      width: 78px;
+      height: 78px;
+      border-radius: 18px;
+      margin: 0 auto 18px;
+      display: block;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(95, 184, 150, 0.35);
+      color: var(--accent-hover);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      margin: 0 auto 12px;
+      max-width: 740px;
+      font-size: clamp(30px, 4.8vw, 46px);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+    }
+
+    .hero p {
+      margin: 0 auto 24px;
+      max-width: 640px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      border: 0;
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+
+    .btn:active { transform: translateY(1px); }
+    .btn-primary { background: var(--accent); color: var(--accent-text); }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: var(--btn); color: var(--text); border: 1px solid var(--border); }
+    .btn-secondary:hover { background: var(--btn-hover); }
+
+    .winget-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 12px 8px 16px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-family: Consolas, ui-monospace, monospace;
+      font-size: 13px;
+      color: var(--accent-hover);
+    }
+
+    .winget-copy {
+      border: 1px solid var(--border);
+      background: var(--btn);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .winget-copy:hover { background: var(--btn-hover); }
+
+    section { padding: 28px 0; }
+
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin: 0 0 16px;
+    }
+
+    /* Screenshots */
+    .shots-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .shot-card {
+      margin: 0;
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: zoom-in;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .shot-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(95, 184, 150, 0.55);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .shot-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: var(--surface-deep);
+    }
+
+    .shot-card figcaption {
+      padding: 12px 15px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    /* Features Grid */
+    .feat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .feat-card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .feat-card h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+      color: var(--text);
+    }
+
+    .feat-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* Free vs PRO */
+    .plan-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .plan-card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 24px;
+    }
+
+    .plan-card.pro {
+      border-color: rgba(224, 185, 115, 0.55);
+      background: linear-gradient(160deg, rgba(46, 39, 25, 0.55), var(--surface));
+    }
+
+    .plan-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+    }
+
+    .plan-card.pro .plan-tag {
+      background: var(--warn-soft);
+      color: var(--warn);
+    }
+
+    .plan-card h3 { margin: 0 0 12px; font-size: 20px; }
+
+    .plan-list {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .plan-list li { margin-bottom: 6px; }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    details.faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 14px 18px;
+    }
+
+    details.faq-item summary {
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: "+";
+      color: var(--accent);
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+    }
+    details.faq-item[open] summary::after { content: "−"; }
+
+    details.faq-item p {
+      margin: 10px 0 2px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: rgba(10, 12, 15, 0.88);
+      backdrop-filter: blur(8px);
+    }
+
+    .lightbox.open { display: flex; }
+    .lightbox-inner {
+      max-width: min(1240px, 95vw);
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+    }
+    .lightbox-inner img {
+      max-width: 100%;
+      max-height: 82vh;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .lightbox-caption { color: var(--text); font-size: 14px; font-weight: 600; text-align: center; }
+    .lightbox-close {
+      position: fixed;
+      top: 18px;
+      right: 22px;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    footer {
+      margin-top: 38px;
+      padding: 26px 0 42px;
+      border-top: 1px solid var(--border-subtle);
+      color: var(--dim);
+      font-size: 13px;
+    }
+
+    .footer-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .footer-links a:hover { color: var(--text); }
+    .attribution { font-size: 12px; color: var(--dim); margin: 0; }
+
+    @media (max-width: 820px) {
+      .feat-grid { grid-template-columns: 1fr; }
+      .shots-grid { grid-template-columns: 1fr; }
+      .plan-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="VREEL Studio">
+        <span class="brand-word"><span class="v">V</span>REEL</span>
+        <span class="brand-sub" aria-hidden="true"><span>S</span><span>T</span><span>U</span><span>D</span><span>I</span><span>O</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html" data-i18n="nav_home">All Apps</a>
+        <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#screenshots" data-i18n="nav_shots">Screenshots</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Privacy Policy</a>
+      </nav>
+
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
+        <button id="btn-pl" class="lang-btn" type="button" onclick="setLang('pl')">PL</button>
+        <button id="btn-ru" class="lang-btn" type="button" onclick="setLang('ru')">RU</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <img src="logo.png" alt="VREEL Video Compressor" class="hero-app-icon" />
+      <div class="hero-badge" data-i18n="badge">Windows 10 / 11 · v1.4.2 · 100% Local</div>
+      <h1 data-i18n="title">VREEL Video Compressor</h1>
+      <p data-i18n="subtitle">Shrink 4K &amp; HD videos with GPU acceleration, preview output file size instantly, and hide logos or timestamps with a built-in multi-zone blur editor — with zero cloud uploads.</p>
+
+      <div class="hero-actions">
+        <a href="https://apps.microsoft.com/detail/9P9SKXLPL5RM" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="cta_store">Get on Microsoft Store</a>
+        <a href="index.html" class="btn btn-secondary" data-i18n="cta_back">All VREEL Apps</a>
+      </div>
+
+      <div class="winget-bar" title="Install via Windows Package Manager">
+        <code id="winget-cmd">winget install 9P9SKXLPL5RM</code>
+        <button id="btn-winget" type="button" class="winget-copy" onclick="copyWinget()" data-i18n="copy_btn">Copy</button>
+      </div>
+    </section>
+
+    <section id="screenshots">
+      <div class="section-title" data-i18n="section_shots">Screenshots</div>
+      <div class="shots-grid">
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="screenshots/main_dark.webp" alt="VREEL Video Compressor Dark Sage Theme" loading="lazy" />
+          <figcaption data-i18n="shot_1">Batch video compression with instant output size preview (Dark theme)</figcaption>
+        </figure>
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="screenshots/main_light.webp" alt="VREEL Video Compressor Light Sage Theme" loading="lazy" />
+          <figcaption data-i18n="shot_2">Clean Light Sage theme with real-time progress and blur presets</figcaption>
+        </figure>
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="screenshots/blur_editor.webp" alt="VREEL Multi-Zone Blur Editor" loading="lazy" />
+          <figcaption data-i18n="shot_3">Precision blur editor with smart edge capture, lasso, and timeline zones</figcaption>
+        </figure>
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="screenshots/settings.webp" alt="VREEL Compressor Settings" loading="lazy" />
+          <figcaption data-i18n="shot_4">Hardware GPU acceleration, 19 languages, and Dark/Light theme switch</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="section-title" data-i18n="section_features">Key Features</div>
+      <div class="feat-grid">
+        <article class="feat-card">
+          <h3 data-i18n="f1_t">GPU Acceleration</h3>
+          <p data-i18n="f1_d">Supports NVIDIA NVENC, AMD AMF, Intel QSV, and software CPU encoding (H.264) for fast local exports.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="f2_t">Multi-Zone Blur Editor</h3>
+          <p data-i18n="f2_d">Mask logos, timestamps, or faces using Box, Lasso, or Full-Screen blur with Smart Edge Capture, Gaussian Blur, and timeline intervals.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="f3_t">Instant Size Forecast</h3>
+          <p data-i18n="f3_d">See projected output sizes before pressing Compress — updates immediately as you tune quality, resolution, or codec.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="f4_t">16 Video Formats + MP3</h3>
+          <p data-i18n="f4_d">MP4, MOV, MKV, AVI, WebM, FLV, WMV, M4V, 3GP, TS, MPG, MPEG, VOB, OGV, MTS, M2TS — plus mute or extract audio to MP3.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="f5_t">Studio Pro UI &amp; 19 Languages</h3>
+          <p data-i18n="f5_d">Dark Sage &amp; Light Sage themes, crisp vector icons, smooth virtual queues for 100+ files, and automatic Windows language detection.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="f6_t">100% Local &amp; Ready</h3>
+          <p data-i18n="f6_d">Processing runs strictly on your PC with no cloud uploads. The engine is bundled right inside the package — zero first-run downloads.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="plans">
+      <div class="section-title" data-i18n="section_plans">Free vs. PRO</div>
+      <div class="plan-grid">
+        <div class="plan-card">
+          <span class="plan-tag" data-i18n="free_tag">Free Forever</span>
+          <h3 data-i18n="free_title">VREEL Free</h3>
+          <ul class="plan-list">
+            <li data-i18n="free_1">Single-video compression</li>
+            <li data-i18n="free_2">Full multi-zone Blur &amp; Watermark Editor</li>
+            <li data-i18n="free_3">Hardware GPU acceleration (NVENC / AMF / QSV)</li>
+            <li data-i18n="free_4">Quality, resolution, and custom output folder</li>
+            <li data-i18n="free_5">Audio removal &amp; MP3 extraction</li>
+          </ul>
+        </div>
+        <div class="plan-card pro">
+          <span class="plan-tag" data-i18n="pro_tag">1 Year or Lifetime</span>
+          <h3 data-i18n="pro_title">VREEL PRO</h3>
+          <ul class="plan-list">
+            <li data-i18n="pro_1">Everything in Free</li>
+            <li data-i18n="pro_2">Unlimited batch compression of multiple videos</li>
+            <li data-i18n="pro_3">Whole-folder import and smooth 100+ file queue</li>
+            <li data-i18n="pro_4">Custom output filename suffixes</li>
+            <li data-i18n="pro_5">Secure licensing directly via Microsoft Store</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="section-title" data-i18n="section_faq">FAQ</div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary data-i18n="q1">Does VREEL upload my videos to the cloud?</summary>
+          <p data-i18n="a1">No. All compression, audio extraction, and blur processing happen 100% locally on your Windows PC. Your videos never leave your computer.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q2">Which video formats are supported?</summary>
+          <p data-i18n="a2">MP4, MOV, MKV, AVI, WebM, FLV, WMV, M4V, 3GP, TS, MPG, MPEG, VOB, OGV, MTS, and M2TS.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q3">Do I need a dedicated GPU?</summary>
+          <p data-i18n="a3">No. VREEL accelerates encoding on NVIDIA (NVENC), AMD (AMF), and Intel (QSV) GPUs, and falls back smoothly to software CPU encoding (H.264) on any PC.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q4">Can I blur a logo only during part of the video?</summary>
+          <p data-i18n="a4">Yes. Add multiple zones (Box, Lasso, or Full-Screen) and restrict each zone to exact start/end intervals on the timeline.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q5">Are there any ads or first-run downloads?</summary>
+          <p data-i18n="a5">No ads ever. All required processing components are bundled directly inside the Microsoft Store package.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q6">How do I install via winget or contact support?</summary>
+          <p data-i18n="a6">Run "winget install 9P9SKXLPL5RM" in Windows Terminal, or install from the Microsoft Store. For support, email vireelst@gmail.com.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div class="footer-row">
+      <span>© <span id="year">2026</span> VREEL Studio</span>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="nav_home">All Apps</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Privacy Policy</a>
+        <a href="mailto:vireelst@gmail.com">vireelst@gmail.com</a>
+      </div>
+    </div>
+    <p class="attribution" data-i18n="footer_ffmpeg">
+      VREEL Video Compressor uses the external FFmpeg executable (GPLv3) to process media locally on the user's device.
+    </p>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" onclick="if (event.target === this) closeLightbox()">
+    <button type="button" class="lightbox-close" aria-label="Close" onclick="closeLightbox()">×</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script>
+    const I18N = {
+      en: {
+        nav_home: "All Apps",
+        nav_features: "Features",
+        nav_shots: "Screenshots",
+        nav_faq: "FAQ",
+        nav_privacy: "Privacy Policy",
+        badge: "Windows 10 / 11 · v1.4.2 · 100% Local",
+        title: "VREEL Video Compressor",
+        subtitle: "Shrink 4K & HD videos with GPU acceleration, preview output file size instantly, and hide logos or timestamps with a built-in multi-zone blur editor — with zero cloud uploads.",
+        cta_store: "Get on Microsoft Store",
+        cta_back: "All VREEL Apps",
+        copy_btn: "Copy",
+        copied: "Copied!",
+        section_shots: "Screenshots",
+        shot_1: "Batch video compression with instant output size preview (Dark theme)",
+        shot_2: "Clean Light Sage theme with real-time progress and blur presets",
+        shot_3: "Precision blur editor with smart edge capture, lasso, and timeline zones",
+        shot_4: "Hardware GPU acceleration, 19 languages, and Dark/Light theme switch",
+        section_features: "Key Features",
+        f1_t: "GPU Acceleration",
+        f1_d: "Supports NVIDIA NVENC, AMD AMF, Intel QSV, and software CPU encoding (H.264) for fast local exports.",
+        f2_t: "Multi-Zone Blur Editor",
+        f2_d: "Mask logos, timestamps, or faces using Box, Lasso, or Full-Screen blur with Smart Edge Capture, Gaussian Blur, and timeline intervals.",
+        f3_t: "Instant Size Forecast",
+        f3_d: "See projected output sizes before pressing Compress — updates immediately as you tune quality, resolution, or codec.",
+        f4_t: "16 Video Formats + MP3",
+        f4_d: "MP4, MOV, MKV, AVI, WebM, FLV, WMV, M4V, 3GP, TS, MPG, MPEG, VOB, OGV, MTS, M2TS — plus mute or extract audio to MP3.",
+        f5_t: "Studio Pro UI & 19 Languages",
+        f5_d: "Dark Sage & Light Sage themes, crisp vector icons, smooth virtual queues for 100+ files, and automatic Windows language detection.",
+        f6_t: "100% Local & Ready",
+        f6_d: "Processing runs strictly on your PC with no cloud uploads. The engine is bundled right inside the package — zero first-run downloads.",
+        section_plans: "Free vs. PRO",
+        free_tag: "Free Forever",
+        free_title: "VREEL Free",
+        free_1: "Single-video compression",
+        free_2: "Full multi-zone Blur & Watermark Editor",
+        free_3: "Hardware GPU acceleration (NVENC / AMF / QSV)",
+        free_4: "Quality, resolution, and custom output folder",
+        free_5: "Audio removal & MP3 extraction",
+        pro_tag: "1 Year or Lifetime",
+        pro_title: "VREEL PRO",
+        pro_1: "Everything in Free",
+        pro_2: "Unlimited batch compression of multiple videos",
+        pro_3: "Whole-folder import and smooth 100+ file queue",
+        pro_4: "Custom output filename suffixes",
+        pro_5: "Secure licensing directly via Microsoft Store",
+        section_faq: "FAQ",
+        q1: "Does VREEL upload my videos to the cloud?",
+        a1: "No. All compression, audio extraction, and blur processing happen 100% locally on your Windows PC. Your videos never leave your computer.",
+        q2: "Which video formats are supported?",
+        a2: "MP4, MOV, MKV, AVI, WebM, FLV, WMV, M4V, 3GP, TS, MPG, MPEG, VOB, OGV, MTS, and M2TS.",
+        q3: "Do I need a dedicated GPU?",
+        a3: "No. VREEL accelerates encoding on NVIDIA (NVENC), AMD (AMF), and Intel (QSV) GPUs, and falls back smoothly to software CPU encoding (H.264) on any PC.",
+        q4: "Can I blur a logo only during part of the video?",
+        a4: "Yes. Add multiple zones (Box, Lasso, or Full-Screen) and restrict each zone to exact start/end intervals on the timeline.",
+        q5: "Are there any ads or first-run downloads?",
+        a5: "No ads ever. All required processing components are bundled directly inside the Microsoft Store package.",
+        q6: "How do I install via winget or contact support?",
+        a6: "Run \"winget install 9P9SKXLPL5RM\" in Windows Terminal, or install from the Microsoft Store. For support, email vireelst@gmail.com.",
+        footer_ffmpeg: "VREEL Video Compressor uses the external FFmpeg executable (GPLv3) to process media locally on the user's device."
+      },
+      pl: {
+        nav_home: "Wszystkie aplikacje",
+        nav_features: "Funkcje",
+        nav_shots: "Zrzuty ekranu",
+        nav_faq: "FAQ",
+        nav_privacy: "Polityka prywatności",
+        badge: "Windows 10 / 11 · v1.4.2 · 100% lokalnie",
+        title: "VREEL Video Compressor",
+        subtitle: "Zmniejszaj nagrania 4K i HD z przyspieszeniem GPU, sprawdzaj prognozę rozmiaru pliku i ukrywaj logo lub datowniki w edytorze rozmycia — bez wysyłania plików do chmury.",
+        cta_store: "Pobierz z Microsoft Store",
+        cta_back: "Wszystkie aplikacje VREEL",
+        copy_btn: "Kopiuj",
+        copied: "Skopiowano!",
+        section_shots: "Zrzuty ekranu",
+        shot_1: "Kompresja wsadowa z natychmiastową prognozą rozmiaru (motyw ciemny)",
+        shot_2: "Przejrzysty motyw Light Sage z postępem w czasie rzeczywistym i rozmyciem",
+        shot_3: "Precyzyjny edytor rozmycia: inteligentny tryb, lasso i strefy na osi czasu",
+        shot_4: "Akceleracja GPU, 19 języków oraz przełącznik motywu ciemnego i jasnego",
+        section_features: "Najważniejsze funkcje",
+        f1_t: "Akceleracja GPU",
+        f1_d: "Obsługa NVIDIA NVENC, AMD AMF, Intel QSV oraz kodowania programowego CPU (H.264).",
+        f2_t: "Edytor rozmycia wielostrefowego",
+        f2_d: "Maskuj logo, daty i twarze prostokątem, lassem lub rozmyciem pełnoekranowym z przedziałami czasowymi.",
+        f3_t: "Szybka prognoza rozmiaru",
+        f3_d: "Sprawdź szacowany rozmiar pliku jeszcze przed startem kompresji — wynik zmienia się na żywo.",
+        f4_t: "16 formatów wideo + MP3",
+        f4_d: "MP4, MOV, MKV, AVI, WebM, FLV, WMV, M4V, 3GP, TS, MPG, MPEG, VOB, OGV, MTS, M2TS — oraz wyciszanie i eksport MP3.",
+        f5_t: "Studio Pro UI i 19 języków",
+        f5_d: "Motywy Dark Sage i Light Sage, ostre ikony wektorowe, płynna kolejka 100+ plików i automatyczne wykrywanie języka Windows.",
+        f6_t: "100% lokalnie i od razu gotowy",
+        f6_d: "Całe przetwarzanie odbywa się na Twoim komputerze. Silnik jest wbudowany w pakiet — bez pobierania przy starcie.",
+        section_plans: "Darmowa vs. PRO",
+        free_tag: "Zawsze darmowa",
+        free_title: "VREEL Free",
+        free_1: "Kompresja pojedynczego wideo",
+        free_2: "Pełny wielostrefowy edytor rozmycia",
+        free_3: "Akceleracja GPU (NVENC / AMF / QSV)",
+        free_4: "Wybór jakości, rozdzielczości i folderu docelowego",
+        free_5: "Usuwanie audio i ekstrakcja MP3",
+        pro_tag: "Rok lub dożywotnio",
+        pro_title: "VREEL PRO",
+        pro_1: "Wszystko z wersji Free",
+        pro_2: "Nielimitowana kompresja wsadowa wielu plików",
+        pro_3: "Import całych folderów i płynna kolejka 100+ plików",
+        pro_4: "Własne sufiksy nazw plików",
+        pro_5: "Bezpieczna licencja przez Microsoft Store",
+        section_faq: "FAQ",
+        q1: "Czy VREEL wysyła moje filmy do chmury?",
+        a1: "Nie. Kompresja, eksport audio i rozmywanie odbywają się w 100% lokalnie na Twoim komputerze.",
+        q2: "Jakie formaty wideo są obsługiwane?",
+        a2: "MP4, MOV, MKV, AVI, WebM, FLV, WMV, M4V, 3GP, TS, MPG, MPEG, VOB, OGV, MTS i M2TS.",
+        q3: "Czy potrzebuję dedykowanej karty graficznej?",
+        a3: "Nie. Program przyspiesza kodowanie na GPU NVIDIA (NVENC), AMD (AMF) i Intel (QSV), a na każdym PC działa również na CPU (H.264).",
+        q4: "Czy mogę rozmyć logo tylko na fragmencie filmu?",
+        a4: "Tak. Dodaj wiele stref (prostokąt, lasso, cały ekran) i ustaw dokładny czas od/do na osi czasu.",
+        q5: "Czy są reklamy lub pobieranie przy pierwszym starcie?",
+        a5: "Brak reklam. Wszystkie wymagane komponenty znajdują się już w pakiecie Microsoft Store.",
+        q6: "Jak zainstalować przez winget lub skontaktować się ze wsparciem?",
+        a6: "Uruchom \"winget install 9P9SKXLPL5RM\" w Windows Terminal lub pobierz z Microsoft Store. Kontakt: vireelst@gmail.com.",
+        footer_ffmpeg: "VREEL Video Compressor korzysta z zewnętrznego pliku wykonywalnego FFmpeg (licencja GPLv3) do lokalnego przetwarzania multimediów na urządzeniu użytkownika."
+      },
+      ru: {
+        nav_home: "Все программы",
+        nav_features: "Возможности",
+        nav_shots: "Скриншоты",
+        nav_faq: "FAQ",
+        nav_privacy: "Конфиденциальность",
+        badge: "Windows 10 / 11 · v1.4.2 · 100% локально",
+        title: "VREEL Video Compressor",
+        subtitle: "Сжимайте видео 4K и HD с ускорением GPU, заранее видите итоговый размер файла и скрывайте логотипы или даты во встроенном редакторе размытия — без загрузки в облако.",
+        cta_store: "Скачать в Microsoft Store",
+        cta_back: "Все приложения VREEL",
+        copy_btn: "Копировать",
+        copied: "Скопировано!",
+        section_shots: "Скриншоты",
+        shot_1: "Пакетное сжатие видео с прогнозом итогового размера (тёмная тема)",
+        shot_2: "Светлая тема Light Sage с плавным прогрессом и карточкой размытия",
+        shot_3: "Редактор размытия: умный захват краёв, лассо и зоны на таймлайне",
+        shot_4: "Ускорение GPU, 19 языков и переключатель тёмной/светлой темы",
+        section_features: "Ключевые возможности",
+        f1_t: "Аппаратное ускорение GPU",
+        f1_d: "Поддержка NVIDIA NVENC, AMD AMF, Intel QSV и программного кодирования CPU (H.264).",
+        f2_t: "Многозонный редактор размытия",
+        f2_d: "Скрывайте логотипы, даты и лица прямоугольником, лассо или замыливанием на весь экран с интервалами времени.",
+        f3_t: "Мгновенный прогноз размера",
+        f3_d: "Заранее видите ожидаемый размер файлов — обновляется сразу при смене качества, разрешения или кодека.",
+        f4_t: "16 форматов видео + MP3",
+        f4_d: "MP4, MOV, MKV, AVI, WebM, FLV, WMV, M4V, 3GP, TS, MPG, MPEG, VOB, OGV, MTS, M2TS — удаление звука и экспорт в MP3.",
+        f5_t: "Studio Pro и 19 языков",
+        f5_d: "Темы Dark Sage и Light Sage, чёткие векторные иконки, плавная очередь 100+ видео и автоопределение языка Windows.",
+        f6_t: "100% локально и сразу готово",
+        f6_d: "Вся обработка идёт строго на вашем ПК. Движок уже встроен в пакет — без докачки при первом запуске.",
+        section_plans: "Free и PRO",
+        free_tag: "Бесплатно навсегда",
+        free_title: "VREEL Free",
+        free_1: "Сжатие одного видео за раз",
+        free_2: "Полный многозонный редактор размытия",
+        free_3: "Аппаратное ускорение GPU (NVENC / AMF / QSV)",
+        free_4: "Выбор качества, разрешения и папки сохранения",
+        free_5: "Удаление аудио и извлечение MP3",
+        pro_tag: "Год или навсегда",
+        pro_title: "VREEL PRO",
+        pro_1: "Всё из версии Free",
+        pro_2: "Неограниченная пакетная обработка видео",
+        pro_3: "Выбор целых папок и плавная очередь 100+ файлов",
+        pro_4: "Свой суффикс имени файла",
+        pro_5: "Безопасная лицензия через Microsoft Store",
+        section_faq: "Частые вопросы",
+        q1: "Загружает ли VREEL мои видео в облако?",
+        a1: "Нет. Сжатие, извлечение звука и размытие выполняются на 100% локально на вашем ПК.",
+        q2: "Какие форматы видео поддерживаются?",
+        a2: "MP4, MOV, MKV, AVI, WebM, FLV, WMV, M4V, 3GP, TS, MPG, MPEG, VOB, OGV, MTS и M2TS.",
+        q3: "Нужна ли отдельная видеокарта?",
+        a3: "Нет. Программа ускоряет обработку на NVIDIA (NVENC), AMD (AMF) и Intel (QSV), а на любом ПК стабильно работает через CPU (H.264).",
+        q4: "Можно ли размыть логотип только на отрезке видео?",
+        a4: "Да. Добавьте несколько зон (рамка, лассо или весь экран) и задайте точное время от/до на таймлайне.",
+        q5: "Есть ли реклама или загрузка при первом запуске?",
+        a5: "Рекламы нет. Все необходимые компоненты уже встроены в пакет Microsoft Store.",
+        q6: "Как установить через winget или написать в поддержку?",
+        a6: "Выполните \"winget install 9P9SKXLPL5RM\" в Windows Terminal или скачайте из Microsoft Store. Почта: vireelst@gmail.com.",
+        footer_ffmpeg: "VREEL Video Compressor использует внешний исполняемый файл FFmpeg (лицензия GPLv3) для локальной обработки медиафайлов на устройстве пользователя."
+      }
+    };
+
+    let currentLang = "en";
+    function setLang(lang) {
+      currentLang = I18N[lang] ? lang : "en";
+      document.documentElement.lang = currentLang;
+      document.getElementById("btn-en").classList.toggle("active", currentLang === "en");
+      document.getElementById("btn-pl").classList.toggle("active", currentLang === "pl");
+      document.getElementById("btn-ru").classList.toggle("active", currentLang === "ru");
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (I18N[currentLang][key]) el.textContent = I18N[currentLang][key];
+      });
+      try { localStorage.setItem("vreel_lang", currentLang); } catch (_) {}
+    }
+
+    function copyWinget() {
+      const text = document.getElementById("winget-cmd").textContent;
+      const btn = document.getElementById("btn-winget");
+      const done = () => {
+        btn.textContent = I18N[currentLang].copied;
+        setTimeout(() => { btn.textContent = I18N[currentLang].copy_btn; }, 1800);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(() => {});
+      } else {
+        const inp = document.createElement("input");
+        inp.value = text;
+        document.body.appendChild(inp);
+        inp.select();
+        document.execCommand("copy");
+        document.body.removeChild(inp);
+        done();
+      }
+    }
+
+    function openLightbox(fig) {
+      const img = fig.querySelector("img");
+      const cap = fig.querySelector("figcaption");
+      document.getElementById("lightbox-img").src = img.src;
+      document.getElementById("lightbox-img").alt = img.alt;
+      document.getElementById("lightbox-caption").textContent = cap ? cap.textContent : "";
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("open");
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLightbox();
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    function detectInitialLang() {
+      const nav = (navigator.language || "").toLowerCase();
+      if (nav.startsWith("pl")) return "pl";
+      if (nav.startsWith("ru")) return "ru";
+      return "en";
+    }
+    let initial = detectInitialLang();
+    try {
+      const saved = localStorage.getItem("vreel_lang");
+      if (saved === "ru" || saved === "en" || saved === "pl") initial = saved;
+    } catch (_) {}
+    setLang(initial);
+  </script>
+</body>
+</html>
