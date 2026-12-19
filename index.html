@@ -417,8 +417,9 @@
       </nav>
 
       <div class="lang-toggle" role="group" aria-label="Language">
-        <button id="btn-ru" class="lang-btn" type="button" onclick="setLang('ru')">RU</button>
         <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
+        <button id="btn-pl" class="lang-btn" type="button" onclick="setLang('pl')">PL</button>
+        <button id="btn-ru" class="lang-btn" type="button" onclick="setLang('ru')">RU</button>
       </div>
     </div>
   </header>
@@ -568,6 +569,37 @@
         sup_btn_copy: "Copy Email",
         sup_copied: "Copied!",
         footer_ffmpeg: "VREEL Compressor uses the external FFmpeg executable (GPLv3) to process media locally on the user's device."
+      },
+      pl: {
+        nav_apps: "Programy",
+        nav_support: "Wsparcie",
+        nav_privacy: "Polityka prywatności",
+        hero_badge: "Narzędzia dla Windows · Działają lokalnie",
+        hero_title: "Wygodne i szybkie narzędzia do wideo bez zbędnego chaosu",
+        hero_desc: "Minimalistyczne aplikacje desktopowe VREEL: wszystko przetwarzane jest lokalnie na Twoim komputerze — szybko, prywatnie i bez wysyłania plików do chmury.",
+        hero_cta_apps: "Zobacz programy",
+        hero_cta_support: "Kontakt ze wsparciem",
+        section_apps: "Programy",
+        comp_platform: "Windows 10 / 11 · Wkrótce w Microsoft Store",
+        comp_desc: "Szybka wsadowa kompresja wideo ze sprzętowym przyspieszeniem GPU oraz wbudowanym edytorem wielostrefowego rozmycia w wybranych przedziałach czasu.",
+        f_gpu: "GPU: NVENC · QSV · AMF",
+        f_blur: "Inteligentne rozmycie i lasso",
+        f_time: "Strefy czasowe maskowania",
+        f_queue: "Płynna kolejka 100+ wideo",
+        f_forecast: "Szybka prognoza rozmiaru",
+        f_mp3: "Ekstrakcja MP3 · faststart MP4",
+        comp_btn_primary: "Microsoft Store · Wkrótce",
+        comp_btn_privacy: "Polityka prywatności",
+        soon_tag: "W przygotowaniu",
+        soon_title: "Kolejne narzędzia VREEL",
+        soon_desc: "Tutaj będą pojawiać się następne aplikacje studia — wszystkie w spójnym stylu Studio Pro i z lokalnym przetwarzaniem na komputerze.",
+        section_support: "Wsparcie",
+        sup_title: "Pytania, sugestie lub znalazłeś błąd?",
+        sup_desc: "Napisz bezpośrednio na e-mail — odpowiadamy osobiście, bez botów i kolejek zgłoszeń.",
+        sup_btn_write: "Napisz e-mail",
+        sup_btn_copy: "Kopiuj e-mail",
+        sup_copied: "Skopiowano!",
+        footer_ffmpeg: "VREEL Compressor korzysta z zewnętrznego pliku wykonywalnego FFmpeg (licencja GPLv3) do lokalnego przetwarzania multimediów na urządzeniu użytkownika."
       }
     };
 
@@ -575,8 +607,9 @@
     function setLang(lang) {
       currentLang = I18N[lang] ? lang : "en";
       document.documentElement.lang = currentLang;
-      document.getElementById("btn-ru").classList.toggle("active", currentLang === "ru");
       document.getElementById("btn-en").classList.toggle("active", currentLang === "en");
+      document.getElementById("btn-pl").classList.toggle("active", currentLang === "pl");
+      document.getElementById("btn-ru").classList.toggle("active", currentLang === "ru");
       document.querySelectorAll("[data-i18n]").forEach((el) => {
         const key = el.getAttribute("data-i18n");
         if (I18N[currentLang][key]) el.textContent = I18N[currentLang][key];
@@ -604,14 +637,17 @@
     }
 
     document.getElementById("year").textContent = new Date().getFullYear();
-    let initial = "en";
+    function detectInitialLang() {
+      const nav = (navigator.language || "").toLowerCase();
+      if (nav.startsWith("pl")) return "pl";
+      if (nav.startsWith("ru")) return "ru";
+      return "en";
+    }
+    let initial = detectInitialLang();
     try {
       const saved = localStorage.getItem("vreel_lang");
-      if (saved === "ru" || saved === "en") initial = saved;
-      else if ((navigator.language || "").toLowerCase().startsWith("ru")) initial = "ru";
-    } catch (_) {
-      if ((navigator.language || "").toLowerCase().startsWith("ru")) initial = "ru";
-    }
+      if (saved === "ru" || saved === "en" || saved === "pl") initial = saved;
+    } catch (_) {}
     setLang(initial);
   </script>
 </body>

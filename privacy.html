@@ -113,8 +113,9 @@
     <div class="container nav">
       <a href="index.html" class="back" data-i18n="back">← На главную VREEL</a>
       <div class="lang-toggle" role="group" aria-label="Language">
-        <button id="btn-ru" class="lang-btn" type="button" onclick="setLang('ru')">RU</button>
         <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
+        <button id="btn-pl" class="lang-btn" type="button" onclick="setLang('pl')">PL</button>
+        <button id="btn-ru" class="lang-btn" type="button" onclick="setLang('ru')">RU</button>
       </div>
     </div>
   </header>
@@ -177,14 +178,31 @@
         p4: "VREEL Compressor invokes the external FFmpeg executable (GPLv3) for local video encoding and processing.",
         h5: "5. Contact",
         p5: "For privacy or support inquiries, please email:"
+      },
+      pl: {
+        back: "← Powrót do strony głównej VREEL",
+        title: "Polityka prywatności",
+        updated: "Ostatnia aktualizacja: grudzień 2026",
+        h1: "1. Lokalne przetwarzanie plików",
+        p1: "Aplikacje desktopowe VREEL Studio (w tym VREEL Compressor) przetwarzają Twoje pliki wideo i audio wyłącznie lokalnie na Twoim komputerze. Pliki multimedialne nie są wysyłane na zewnętrzne serwery ani udostępniane podmiotom trzecim.",
+        h2: "2. Jakie dane są przechowywane lokalnie",
+        l1: "Ustawienia aplikacji (język, jakość kompresji, rozdzielczość, wybrany koder, folder zapisu) są przechowywane lokalnie na Twoim urządzeniu.",
+        l2: "Tymczasowe pliki masek rozmycia są tworzone wyłącznie na czas przetwarzania i automatycznie usuwane po zakończeniu zadania lub zamknięciu programu.",
+        h3: "3. Dane osobowe i podmioty trzecie",
+        p3: "Nie zbieramy, nie sprzedajemy ani nie udostępniamy Twoich danych osobowych ani zawartości Twoich plików. Jeśli dobrowolnie skontaktujesz się ze wsparciem przez e-mail, Twój adres i wiadomość posłużą wyłącznie do udzielenia odpowiedzi.",
+        h4: "4. Komponenty zewnętrzne",
+        p4: "VREEL Compressor uruchamia zewnętrzny plik wykonywalny FFmpeg (licencja GPLv3) do lokalnego kodowania i przetwarzania wideo.",
+        h5: "5. Kontakt",
+        p5: "W sprawach dotyczących prywatności lub wsparcia napisz na adres:"
       }
     };
 
     function setLang(lang) {
       const l = I18N[lang] ? lang : "en";
       document.documentElement.lang = l;
-      document.getElementById("btn-ru").classList.toggle("active", l === "ru");
       document.getElementById("btn-en").classList.toggle("active", l === "en");
+      document.getElementById("btn-pl").classList.toggle("active", l === "pl");
+      document.getElementById("btn-ru").classList.toggle("active", l === "ru");
       document.querySelectorAll("[data-i18n]").forEach((el) => {
         const key = el.getAttribute("data-i18n");
         if (I18N[l][key]) el.textContent = I18N[l][key];
@@ -192,14 +210,17 @@
       try { localStorage.setItem("vreel_lang", l); } catch (_) {}
     }
 
-    let initial = "en";
+    function detectInitialLang() {
+      const nav = (navigator.language || "").toLowerCase();
+      if (nav.startsWith("pl")) return "pl";
+      if (nav.startsWith("ru")) return "ru";
+      return "en";
+    }
+    let initial = detectInitialLang();
     try {
       const saved = localStorage.getItem("vreel_lang");
-      if (saved === "ru" || saved === "en") initial = saved;
-      else if ((navigator.language || "").toLowerCase().startsWith("ru")) initial = "ru";
-    } catch (_) {
-      if ((navigator.language || "").toLowerCase().startsWith("ru")) initial = "ru";
-    }
+      if (saved === "ru" || saved === "en" || saved === "pl") initial = saved;
+    } catch (_) {}
     setLang(initial);
   </script>
 </body>
