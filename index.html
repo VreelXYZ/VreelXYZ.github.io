@@ -310,6 +310,102 @@
       margin-bottom: 14px;
     }
 
+    /* Screenshots Gallery */
+    .shots-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .shot-card {
+      margin: 0;
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: zoom-in;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .shot-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(95, 184, 150, 0.55);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .shot-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: var(--surface-deep);
+    }
+
+    .shot-card figcaption {
+      padding: 12px 15px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: rgba(10, 12, 15, 0.88);
+      backdrop-filter: blur(8px);
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox-inner {
+      position: relative;
+      max-width: min(1240px, 95vw);
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .lightbox-inner img {
+      max-width: 100%;
+      max-height: 82vh;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    }
+
+    .lightbox-caption {
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .lightbox-close {
+      position: fixed;
+      top: 18px;
+      right: 22px;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .lightbox-close:hover { background: var(--btn-hover); }
+
     .card-soon h3 {
       margin: 0 0 8px;
       font-size: 19px;
@@ -397,6 +493,7 @@
 
     @media (max-width: 780px) {
       .apps-grid { grid-template-columns: 1fr; }
+      .shots-grid { grid-template-columns: 1fr; }
       .nav-links { display: none; }
       .hero { padding: 48px 0 28px; }
     }
@@ -412,6 +509,7 @@
 
       <nav class="nav-links">
         <a href="#apps" data-i18n="nav_apps">Программы</a>
+        <a href="#screenshots" data-i18n="nav_shots">Скриншоты</a>
         <a href="#support" data-i18n="nav_support">Поддержка</a>
         <a href="privacy.html" data-i18n="nav_privacy">Конфиденциальность</a>
       </nav>
@@ -444,7 +542,7 @@
             <img src="logo.png" alt="VREEL Compressor" class="app-icon" />
             <div class="app-meta">
               <h2>VREEL Compressor</h2>
-              <span class="app-platform" data-i18n="comp_platform">Windows 10 / 11 · Скоро в Microsoft Store</span>
+              <span class="app-platform" data-i18n="comp_platform">Windows 10 / 11 · Microsoft Store</span>
             </div>
           </div>
 
@@ -459,10 +557,11 @@
             <li data-i18n="f_queue">Плавная очередь 100+ видео</li>
             <li data-i18n="f_forecast">Быстрый прогноз размера</li>
             <li data-i18n="f_mp3">Извлечение MP3 · faststart MP4</li>
+            <li data-i18n="f_themes">Темы Dark &amp; Light · 19 языков</li>
           </ul>
 
           <div class="app-actions">
-            <a href="#support" class="btn btn-primary" data-i18n="comp_btn_primary">Microsoft Store · Скоро</a>
+            <a href="https://apps.microsoft.com/detail/9P9SKXLPL5RM" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="comp_btn_primary">Скачать в Microsoft Store</a>
             <a href="privacy.html" class="btn btn-secondary" data-i18n="comp_btn_privacy">Privacy Policy</a>
           </div>
         </article>
@@ -473,6 +572,28 @@
           <h3 data-i18n="soon_title">Новые утилиты VREEL</h3>
           <p data-i18n="soon_desc">Здесь будут появляться следующие программы студии — все в едином стиле Studio Pro и с локальной обработкой на ПК.</p>
         </article>
+      </div>
+    </section>
+
+    <section id="screenshots">
+      <div class="section-title" data-i18n="section_shots">Скриншоты</div>
+      <div class="shots-grid">
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="screenshots/main_dark.webp" alt="VREEL Compressor Dark Theme" loading="lazy" />
+          <figcaption data-i18n="shot_1">Пакетное сжатие видео с прогнозом итогового размера (тёмная тема)</figcaption>
+        </figure>
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="screenshots/main_light.webp" alt="VREEL Compressor Light Theme" loading="lazy" />
+          <figcaption data-i18n="shot_2">Светлая тема Light Sage с плавным прогрессом и карточкой размытия</figcaption>
+        </figure>
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="screenshots/blur_editor.webp" alt="VREEL Blur Editor" loading="lazy" />
+          <figcaption data-i18n="shot_3">Редактор размытия: умный захват краёв, лассо и зоны на таймлайне</figcaption>
+        </figure>
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="screenshots/settings.webp" alt="VREEL Settings" loading="lazy" />
+          <figcaption data-i18n="shot_4">Ускорение GPU, 19 языков и переключатель тёмной/светлой темы</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -505,11 +626,20 @@
     </p>
   </footer>
 
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" onclick="if (event.target === this) closeLightbox()">
+    <button type="button" class="lightbox-close" aria-label="Close" onclick="closeLightbox()">×</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
   <script>
     const EMAIL = "vireelst@gmail.com";
     const I18N = {
       ru: {
         nav_apps: "Программы",
+        nav_shots: "Скриншоты",
         nav_support: "Поддержка",
         nav_privacy: "Конфиденциальность",
         hero_badge: "Инструменты для Windows · Работают локально",
@@ -518,7 +648,7 @@
         hero_cta_apps: "Смотреть программы",
         hero_cta_support: "Связаться с поддержкой",
         section_apps: "Программы",
-        comp_platform: "Windows 10 / 11 · Скоро в Microsoft Store",
+        comp_platform: "Windows 10 / 11 · Microsoft Store",
         comp_desc: "Быстрое пакетное сжатие видео с аппаратным ускорением и встроенным редактором многозонного размытия по времени для аккуратного скрытия логотипов и лишних деталей.",
         f_gpu: "GPU: NVENC · QSV · AMF",
         f_blur: "Умное размытие и лассо",
@@ -526,8 +656,14 @@
         f_queue: "Плавная очередь 100+ видео",
         f_forecast: "Быстрый прогноз размера",
         f_mp3: "Извлечение MP3 · faststart MP4",
-        comp_btn_primary: "Microsoft Store · Скоро",
+        f_themes: "Темы Dark & Light · 19 языков",
+        comp_btn_primary: "Скачать в Microsoft Store",
         comp_btn_privacy: "Privacy Policy",
+        section_shots: "Скриншоты",
+        shot_1: "Пакетное сжатие видео с прогнозом итогового размера (тёмная тема)",
+        shot_2: "Светлая тема Light Sage с плавным прогрессом и карточкой размытия",
+        shot_3: "Редактор размытия: умный захват краёв, лассо и зоны на таймлайне",
+        shot_4: "Ускорение GPU, 19 языков и переключатель тёмной/светлой темы",
         soon_tag: "В разработке",
         soon_title: "Новые утилиты VREEL",
         soon_desc: "Здесь будут появляться следующие программы студии — все в едином стиле Studio Pro и с локальной обработкой на ПК.",
@@ -541,6 +677,7 @@
       },
       en: {
         nav_apps: "Apps",
+        nav_shots: "Screenshots",
         nav_support: "Support",
         nav_privacy: "Privacy Policy",
         hero_badge: "Windows Desktop Tools · 100% Local",
@@ -549,7 +686,7 @@
         hero_cta_apps: "Explore Apps",
         hero_cta_support: "Contact Support",
         section_apps: "Apps",
-        comp_platform: "Windows 10 / 11 · Coming soon to Microsoft Store",
+        comp_platform: "Windows 10 / 11 · Microsoft Store",
         comp_desc: "Fast batch video compression with hardware GPU acceleration and a built-in multi-zone, time-interval blur editor for clean logo and detail masking.",
         f_gpu: "GPU: NVENC · QSV · AMF",
         f_blur: "Smart Blur & Lasso",
@@ -557,8 +694,14 @@
         f_queue: "Smooth 100+ Video Queue",
         f_forecast: "Fast Size Forecast",
         f_mp3: "MP3 Extract · faststart MP4",
-        comp_btn_primary: "Microsoft Store · Soon",
+        f_themes: "Dark & Light Themes · 19 Languages",
+        comp_btn_primary: "Get on Microsoft Store",
         comp_btn_privacy: "Privacy Policy",
+        section_shots: "Screenshots",
+        shot_1: "Batch video compression with instant output size preview (Dark theme)",
+        shot_2: "Clean Light Sage theme with real-time progress and blur presets",
+        shot_3: "Precision blur editor with smart edge capture, lasso, and timeline zones",
+        shot_4: "Hardware GPU acceleration, 19 languages, and Dark/Light theme switch",
         soon_tag: "Coming Soon",
         soon_title: "More VREEL Utilities",
         soon_desc: "Upcoming desktop tools from our studio will appear here — unified in the Studio Pro design and built for local processing.",
@@ -572,6 +715,7 @@
       },
       pl: {
         nav_apps: "Programy",
+        nav_shots: "Zrzuty ekranu",
         nav_support: "Wsparcie",
         nav_privacy: "Polityka prywatności",
         hero_badge: "Narzędzia dla Windows · Działają lokalnie",
@@ -580,7 +724,7 @@
         hero_cta_apps: "Zobacz programy",
         hero_cta_support: "Kontakt ze wsparciem",
         section_apps: "Programy",
-        comp_platform: "Windows 10 / 11 · Wkrótce w Microsoft Store",
+        comp_platform: "Windows 10 / 11 · Microsoft Store",
         comp_desc: "Szybka wsadowa kompresja wideo ze sprzętowym przyspieszeniem GPU oraz wbudowanym edytorem wielostrefowego rozmycia w wybranych przedziałach czasu.",
         f_gpu: "GPU: NVENC · QSV · AMF",
         f_blur: "Inteligentne rozmycie i lasso",
@@ -588,8 +732,14 @@
         f_queue: "Płynna kolejka 100+ wideo",
         f_forecast: "Szybka prognoza rozmiaru",
         f_mp3: "Ekstrakcja MP3 · faststart MP4",
-        comp_btn_primary: "Microsoft Store · Wkrótce",
+        f_themes: "Motywy Dark & Light · 19 języków",
+        comp_btn_primary: "Pobierz z Microsoft Store",
         comp_btn_privacy: "Polityka prywatności",
+        section_shots: "Zrzuty ekranu",
+        shot_1: "Kompresja wsadowa z natychmiastową prognozą rozmiaru (motyw ciemny)",
+        shot_2: "Przejrzysty motyw Light Sage z postępem w czasie rzeczywistym i rozmyciem",
+        shot_3: "Precyzyjny edytor rozmycia: inteligentny tryb, lasso i strefy na osi czasu",
+        shot_4: "Akceleracja GPU, 19 języków oraz przełącznik motywu ciemnego i jasnego",
         soon_tag: "W przygotowaniu",
         soon_title: "Kolejne narzędzia VREEL",
         soon_desc: "Tutaj będą pojawiać się następne aplikacje studia — wszystkie w spójnym stylu Studio Pro i z lokalnym przetwarzaniem na komputerze.",
@@ -616,6 +766,23 @@
       });
       try { localStorage.setItem("vreel_lang", currentLang); } catch (_) {}
     }
+
+    function openLightbox(fig) {
+      const img = fig.querySelector("img");
+      const cap = fig.querySelector("figcaption");
+      document.getElementById("lightbox-img").src = img.src;
+      document.getElementById("lightbox-img").alt = img.alt;
+      document.getElementById("lightbox-caption").textContent = cap ? cap.textContent : "";
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("open");
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLightbox();
+    });
 
     function copyEmail() {
       const btn = document.getElementById("btn-copy");
