@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — VREEL Studio</title>
-  <meta name="description" content="Privacy Policy for VREEL Studio desktop apps (VREEL Compressor) and browser extensions (LinkSnap PDF). 100% local processing with zero tracking for LinkSnap PDF." />
+  <meta name="description" content="Privacy policies for VREEL Studio applications, including VREEL Compressor (desktop) and links to separate app-specific policies such as LinkSnap PDF." />
   <link rel="canonical" href="https://vreel.xyz/privacy.html" />
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
@@ -23,8 +23,6 @@
       --accent-hover: #70C7A6;
       --accent-text: #0F1E18;
       --coral: #E08A5A;
-      --coral-soft: rgba(224, 138, 90, 0.12);
-      --coral-border: rgba(224, 138, 90, 0.35);
     }
     * { box-sizing: border-box; }
     body {
@@ -97,47 +95,63 @@
     .updated {
       color: var(--muted);
       font-size: 13px;
+      margin: 0 0 22px;
+    }
+    .apps-box {
       margin: 0 0 26px;
-    }
-    h2 {
-      margin: 26px 0 8px;
-      font-size: 17px;
-      color: var(--accent-hover);
-      scroll-margin-top: 24px;
-    }
-    h2.coral {
-      color: var(--coral);
-    }
-    .callout {
-      margin: 12px 0 16px;
       padding: 16px 18px;
       border-radius: 12px;
-      background: var(--coral-soft);
-      border: 1px solid var(--coral-border);
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
     }
-    .callout ul {
-      margin: 8px 0 0;
+    .apps-box-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+    .apps-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .app-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 13px;
+      border-radius: 9px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .app-pill:hover {
+      border-color: var(--coral);
+      text-decoration: none;
+    }
+    .app-pill .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--coral);
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 17px;
+      color: var(--accent-hover);
     }
     p, li {
       color: var(--muted);
       font-size: 14.5px;
       margin: 0 0 10px;
     }
-    p strong, li strong {
-      color: var(--text);
-    }
     ul {
       padding-left: 20px;
       margin: 0 0 12px;
-    }
-    code {
-      font-family: Consolas, ui-monospace, monospace;
-      font-size: 13px;
-      color: var(--text);
-      background: var(--surface-deep);
-      border: 1px solid var(--border);
-      padding: 1px 5px;
-      border-radius: 5px;
     }
   </style>
 </head>
@@ -158,33 +172,32 @@
       <h1 data-i18n="title">Политика конфиденциальности</h1>
       <p class="updated" data-i18n="updated">Последнее обновление: 23 декабря 2026</p>
 
+      <div class="apps-box">
+        <div class="apps-box-title" data-i18n="apps_title">Отдельные политики продуктов</div>
+        <div class="apps-links">
+          <a href="privacy-linksnap.html" class="app-pill">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-i18n="pill_linksnap">LinkSnap PDF (расширение для браузера) →</span>
+          </a>
+        </div>
+      </div>
+
       <h2 data-i18n="h1">1. Локальная обработка файлов (настольные приложения)</h2>
       <p data-i18n="p1">Настольные приложения VREEL Studio (включая VREEL Compressor) обрабатывают ваши видео- и аудиофайлы исключительно локально на вашем компьютере. Медиафайлы не загружаются на внешние серверы и не передаются третьим лицам.</p>
 
-      <h2 id="linksnap" class="coral" data-i18n="h_ls">2. LinkSnap PDF (расширение для браузера)</h2>
-      <div class="callout">
-        <p data-i18n="ls_intro">Расширение LinkSnap PDF (Manifest V3) создано по принципу приватности по умолчанию и работает без собственного сервера:</p>
-        <ul>
-          <li data-i18n="ls_l1">100% локальная обработка: захват всей страницы, выбранной области, выделенного текста/блока, сборка PDF/PNG/HTML/Markdown и экспериментальный OCR (Tesseract WASM) выполняются строго локально в вашем браузере. Содержимое веб-страниц, скриншоты, ссылки и готовые PDF никогда не отправляются на внешние серверы.</li>
-          <li data-i18n="ls_l2">Локальное хранилище: настройки интерфейса (язык, тема, масштаб), счётчик недельного бесплатного лимита, статус напоминания об отзыве и кэш статуса лицензии хранятся исключительно в chrome.storage.local. Временные данные текущего захвата для окна предпросмотра хранятся локально в IndexedDB.</li>
-          <li data-i18n="ls_l3">Нулевая телеметрия и реклама: LinkSnap PDF не использует аналитику, Sentry, трекеры, куки или рекламные сети и не запрашивает разрешение &lt;all_urls&gt;.</li>
-          <li data-i18n="ls_l4">Активация Pro (опционально): только при добровольном вводе лицензионного ключа Pro расширение отправляет минимальный HTTPS-запрос к https://api.polar.sh (Polar — Merchant of Record) с ключом, названием браузера и ID активации для активации, проверки или деактивации лицензии. Платёжные данные обрабатываются напрямую Polar.</li>
-        </ul>
-      </div>
-
-      <h2 data-i18n="h2">3. Какие данные хранятся (настольные приложения)</h2>
+      <h2 data-i18n="h2">2. Какие данные хранятся</h2>
       <ul>
         <li data-i18n="l1">Настройки интерфейса (язык, качество сжатия, разрешение, выбранный кодек, папка сохранения) сохраняются локально на вашем устройстве.</li>
         <li data-i18n="l2">Временные файлы масок размытия создаются на время обработки видео и автоматически удаляются после завершения задачи или закрытия программы.</li>
       </ul>
 
-      <h2 data-i18n="h3">4. Анонимные отчёты об ошибках и диагностика (только настольные приложения)</h2>
-      <p data-i18n="p3">Для исправления ошибок и повышения стабильности настольные приложения (VREEL Compressor) могут отправлять анонимные отчёты о сбоях и базовые технические события (например, открытие разделов меню) в сервис Sentry (серверы в ЕС, Германия). Персональные данные, ваши видеофайлы, их имена и содержимое не собираются и не передаются. Расширение LinkSnap PDF не использует Sentry и не отправляет отчёты об ошибках.</p>
+      <h2 data-i18n="h3">3. Анонимные отчёты об ошибках и диагностика</h2>
+      <p data-i18n="p3">Для исправления ошибок и повышения стабильности настольное приложение (VREEL Compressor) может отправлять анонимные отчёты о сбоях и базовые технические события (например, открытие разделов меню) в сервис Sentry (серверы в ЕС, Германия). Персональные данные, ваши видеофайлы, их имена и содержимое не собираются и не передаются.</p>
 
-      <h2 data-i18n="h4">5. Персональные данные и поддержка</h2>
+      <h2 data-i18n="h4">4. Персональные данные и поддержка</h2>
       <p data-i18n="p4">Мы не собираем, не продаём и не передаём ваши персональные данные. Если вы добровольно пишете в службу поддержки по электронной почте, ваш адрес и сообщение используются только для ответа на ваш запрос.</p>
 
-      <h2 data-i18n="h5">6. Администратор данных и контакты</h2>
+      <h2 data-i18n="h5">5. Администратор данных и контакты</h2>
       <p data-i18n="controller">Администратор данных (разработчик): Vasyl Kolomiiets (VaKo / VREEL Studio), Польша • NIP: 8943265294 • REGON: 542312040.</p>
       <p><span data-i18n="p5">По всем вопросам конфиденциальности и поддержки пишите на:</span> <a href="mailto:vireelst@gmail.com">vireelst@gmail.com</a></p>
     </div>
@@ -196,22 +209,18 @@
         back: "← На главную VREEL",
         title: "Политика конфиденциальности",
         updated: "Последнее обновление: 23 декабря 2026",
+        apps_title: "Отдельные политики продуктов",
+        pill_linksnap: "LinkSnap PDF (расширение для браузера) →",
         h1: "1. Локальная обработка файлов (настольные приложения)",
         p1: "Настольные приложения VREEL Studio (включая VREEL Compressor) обрабатывают ваши видео- и аудиофайлы исключительно локально на вашем компьютере. Медиафайлы не загружаются на внешние серверы и не передаются третьим лицам.",
-        h_ls: "2. LinkSnap PDF (расширение для браузера)",
-        ls_intro: "Расширение LinkSnap PDF (Manifest V3) создано по принципу приватности по умолчанию и работает без собственного сервера:",
-        ls_l1: "100% локальная обработка: захват всей страницы, выбранной области, выделенного текста/блока, сборка PDF/PNG/HTML/Markdown и экспериментальный OCR (Tesseract WASM) выполняются строго локально в вашем браузере. Содержимое веб-страниц, скриншоты, ссылки и готовые PDF никогда не отправляются на внешние серверы.",
-        ls_l2: "Локальное хранилище: настройки интерфейса (язык, тема, масштаб), счётчик недельного бесплатного лимита, статус напоминания об отзыве и кэш статуса лицензии хранятся исключительно в chrome.storage.local. Временные данные текущего захвата для окна предпросмотра хранятся локально в IndexedDB.",
-        ls_l3: "Нулевая телеметрия и реклама: LinkSnap PDF не использует аналитику, Sentry, трекеры, куки или рекламные сети и не запрашивает разрешение <all_urls>.",
-        ls_l4: "Активация Pro (опционально): только при добровольном вводе лицензионного ключа Pro расширение отправляет минимальный HTTPS-запрос к https://api.polar.sh (Polar — Merchant of Record) с ключом, названием браузера и ID активации для активации, проверки или деактивации лицензии. Платёжные данные обрабатываются напрямую Polar.",
-        h2: "3. Какие данные хранятся (настольные приложения)",
+        h2: "2. Какие данные хранятся",
         l1: "Настройки интерфейса (язык, качество сжатия, разрешение, выбранный кодек, папка сохранения) сохраняются локально на вашем устройстве.",
         l2: "Временные файлы масок размытия создаются на время обработки видео и автоматически удаляются после завершения задачи или закрытия программы.",
-        h3: "4. Анонимные отчёты об ошибках и диагностика (только настольные приложения)",
-        p3: "Для исправления ошибок и повышения стабильности настольные приложения (VREEL Compressor) могут отправлять анонимные отчёты о сбоях и базовые технические события (например, открытие разделов меню) в сервис Sentry (серверы в ЕС, Германия). Персональные данные, ваши видеофайлы, их имена и содержимое не собираются и не передаются. Расширение LinkSnap PDF не использует Sentry и не отправляет отчёты об ошибках.",
-        h4: "5. Персональные данные и поддержка",
+        h3: "3. Анонимные отчёты об ошибках и диагностика",
+        p3: "Для исправления ошибок и повышения стабильности настольное приложение (VREEL Compressor) может отправлять анонимные отчёты о сбоях и базовые технические события (например, открытие разделов меню) в сервис Sentry (серверы в ЕС, Германия). Персональные данные, ваши видеофайлы, их имена и содержимое не собираются и не передаются.",
+        h4: "4. Персональные данные и поддержка",
         p4: "Мы не собираем, не продаём и не передаём ваши персональные данные. Если вы добровольно пишете в службу поддержки по электронной почте, ваш адрес и сообщение используются только для ответа на ваш запрос.",
-        h5: "6. Администратор данных и контакты",
+        h5: "5. Администратор данных и контакты",
         controller: "Администратор данных (разработчик): Vasyl Kolomiiets (VaKo / VREEL Studio), Польша • NIP: 8943265294 • REGON: 542312040.",
         p5: "По всем вопросам конфиденциальности и поддержки пишите на:"
       },
@@ -219,22 +228,18 @@
         back: "← Back to VREEL",
         title: "Privacy Policy",
         updated: "Last updated: December 23, 2026",
+        apps_title: "App-Specific Privacy Policies",
+        pill_linksnap: "LinkSnap PDF (Browser Extension) →",
         h1: "1. Local File Processing (Desktop Apps)",
         p1: "VREEL Studio desktop applications (including VREEL Compressor) process your video and audio files strictly locally on your computer. Media files are never uploaded to external servers or shared with third parties.",
-        h_ls: "2. LinkSnap PDF (Browser Extension)",
-        ls_intro: "The LinkSnap PDF browser extension (Manifest V3) is built privacy-first with zero backend servers:",
-        ls_l1: "100% local processing: full-page capture, selected-area capture, clean-print text/block extraction, PDF/PNG/HTML/Markdown generation, and experimental OCR (Tesseract WASM) run strictly locally inside your browser. Webpage content, screenshots, links, and generated PDFs are never uploaded to external servers.",
-        ls_l2: "Local storage only: preferences (language, theme, preview zoom), weekly free PDF counter, review prompt status, and cached license state are stored strictly in chrome.storage.local. Temporary capture data for the preview tab is stored locally in IndexedDB.",
-        ls_l3: "Zero telemetry & zero ads: LinkSnap PDF contains no analytics, no Sentry, no trackers, no cookies, and no advertising SDKs, and does not request <all_urls> permission.",
-        ls_l4: "Optional Pro activation: only when you voluntarily enter a Pro license key does the extension send a minimal HTTPS request to https://api.polar.sh (Polar — Merchant of Record) with the key, browser label, and activation ID to activate, validate, or deactivate your license. Payment details are processed directly by Polar.",
-        h2: "3. Data Stored Locally (Desktop Apps)",
+        h2: "2. Data Stored Locally",
         l1: "Application preferences (language, compression quality, resolution, encoder choice, output folder) are stored locally on your device.",
         l2: "Temporary blur mask files are created only while encoding and are automatically deleted once processing finishes or the app closes.",
-        h3: "4. Anonymous Crash Reports & Diagnostics (Desktop Apps Only)",
-        p3: "To fix bugs and improve stability, VREEL Studio desktop apps (VREEL Compressor) may send anonymous crash reports and basic non-personal diagnostic events (such as menu opens) to Sentry (servers located in the EU, Germany). No personal data, video files, filenames, or file contents are collected or uploaded. The LinkSnap PDF browser extension does not use Sentry and sends no crash reports.",
-        h4: "5. Personal Information & Support",
+        h3: "3. Anonymous Crash Reports & Diagnostics",
+        p3: "To fix bugs and improve stability, our desktop app (VREEL Compressor) may send anonymous crash reports and basic non-personal diagnostic events (such as menu opens) to Sentry (servers located in the EU, Germany). No personal data, video files, filenames, or file contents are collected or uploaded.",
+        h4: "4. Personal Information & Support",
         p4: "We do not collect, sell, or share your personal information. If you voluntarily contact support by email, your address and message are used solely to respond to your inquiry.",
-        h5: "6. Data Controller & Contact",
+        h5: "5. Data Controller & Contact",
         controller: "Data Controller (Developer): Vasyl Kolomiiets (VaKo / VREEL Studio), Poland • NIP: 8943265294 • REGON: 542312040.",
         p5: "For privacy or support inquiries, please email:"
       },
@@ -242,22 +247,18 @@
         back: "← Powrót do strony głównej VREEL",
         title: "Polityka prywatności",
         updated: "Ostatnia aktualizacja: 23 grudnia 2026",
+        apps_title: "Osobne polityki produktów",
+        pill_linksnap: "LinkSnap PDF (rozszerzenie do przeglądarki) →",
         h1: "1. Lokalne przetwarzanie plików (aplikacje desktopowe)",
         p1: "Aplikacje desktopowe VREEL Studio (w tym VREEL Compressor) przetwarzają Twoje pliki wideo i audio wyłącznie lokalnie na Twoim komputerze. Pliki multimedialne nie są wysyłane na zewnętrzne serwery ani udostępniane podmiotom trzecim.",
-        h_ls: "2. LinkSnap PDF (rozszerzenie do przeglądarki)",
-        ls_intro: "Rozszerzenie LinkSnap PDF (Manifest V3) działa w duchu prywatności od podstaw, bez własnego serwera:",
-        ls_l1: "100% lokalnego przetwarzania: zrzuty całej strony, wybranego obszaru, czysty wydruk zaznaczonego tekstu/bloku, generowanie PDF/PNG/HTML/Markdown oraz eksperymentalny OCR (Tesseract WASM) działają wyłącznie lokalnie w Twojej przeglądarce. Treść stron, zrzuty ekranu, linki i pliki PDF nigdy nie są wysyłane na zewnętrzne serwery.",
-        ls_l2: "Wyłącznie pamięć lokalna: ustawienia (język, motyw, powiększenie podglądu), tygodniowy licznik darmowych PDF, stan pytania o ocenę i pamięć podręczna licencji są zapisywane wyłącznie w chrome.storage.local. Tymczasowe dane bieżącego zrzutu dla karty podglądu są przechowywane lokalnie w IndexedDB.",
-        ls_l3: "Zero telemetrii i reklam: LinkSnap PDF nie zawiera analityki, Sentry, trackerów, plików cookie ani sieci reklamowych oraz nie wymaga uprawnienia <all_urls>.",
-        ls_l4: "Opcjonalna aktywacja Pro: wyłącznie po dobrowolnym wpisaniu klucza licencyjnego Pro rozszerzenie wysyła minimalne żądanie HTTPS do https://api.polar.sh (Polar — Merchant of Record) z kluczem, nazwą przeglądarki i identyfikatorem aktywacji w celu aktywacji, weryfikacji lub dezaktywacji licencji. Dane płatnicze są przetwarzane bezpośrednio przez Polar.",
-        h2: "3. Jakie dane są przechowywane lokalnie (aplikacje desktopowe)",
+        h2: "2. Jakie dane są przechowywane lokalnie",
         l1: "Ustawienia aplikacji (język, jakość kompresji, rozdzielczość, wybrany koder, folder zapisu) są przechowywane lokalnie na Twoim urządzeniu.",
         l2: "Tymczasowe pliki masek rozmycia są tworzone wyłącznie na czas przetwarzania i automatycznie usuwane po zakończeniu zadania lub zamknięciu programu.",
-        h3: "4. Anonimowe raporty błędów i diagnostyka (tylko aplikacje desktopowe)",
-        p3: "W celu naprawiania błędów i poprawy stabilności aplikacje desktopowe (VREEL Compressor) mogą wysyłać anonimowe raporty o awariach oraz podstawowe, nieosobowe zdarzenia diagnostyczne (np. otwarcie sekcji menu) do usługi Sentry (serwery w UE, Niemcy). Żadne dane osobowe, pliki wideo, ich nazwy ani zawartość nie są zbierane ani przesyłane. Rozszerzenie LinkSnap PDF nie korzysta z Sentry i nie wysyła raportów błędów.",
-        h4: "5. Dane osobowe i wsparcie",
+        h3: "3. Anonimowe raporty błędów i diagnostyka",
+        p3: "W celu naprawiania błędów i poprawy stabilności aplikacja desktopowa (VREEL Compressor) może wysyłać anonimowe raporty o awariach oraz podstawowe, nieosobowe zdarzenia diagnostyczne (np. otwarcie sekcji menu) do usługi Sentry (serwery w UE, Niemcy). Żadne dane osobowe, pliki wideo, ich nazwy ani zawartość nie są zbierane ani przesyłane.",
+        h4: "4. Dane osobowe i wsparcie",
         p4: "Nie zbieramy, nie sprzedajemy ani nie udostępniamy Twoich danych osobowych. Jeśli dobrowolnie skontaktujesz się ze wsparciem przez e-mail, Twój adres i wiadomość posłużą wyłącznie do udzielenia odpowiedzi.",
-        h5: "6. Administrator danych i kontakt",
+        h5: "5. Administrator danych i kontakt",
         controller: "Administrator danych (Deweloper): Vasyl Kolomiiets (VaKo / VREEL Studio), Polska • NIP: 8943265294 • REGON: 542312040.",
         p5: "W sprawach dotyczących prywatności lub wsparcia napisz na adres:"
       }

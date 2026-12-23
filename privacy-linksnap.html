@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — LinkSnap PDF | VREEL Studio</title>
+  <meta name="description" content="Privacy Policy for the LinkSnap PDF Chromium browser extension (Manifest V3). 100% local processing, zero servers, zero telemetry, zero ads." />
+  <link rel="canonical" href="https://vreel.xyz/privacy-linksnap.html" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <style>
+    :root {
+      --bg: #16191D;
+      --surface: #1F242B;
+      --surface-deep: #121519;
+      --border: #2E3540;
+      --border-subtle: #262C35;
+      --text: #E8ECEF;
+      --muted: #9AA4B2;
+      --accent: #E08A5A;
+      --accent-hover: #E89C71;
+      --accent-text: #1A120D;
+      --accent-soft: rgba(224, 138, 90, 0.12);
+      --accent-border: rgba(224, 138, 90, 0.35);
+      --emerald: #5FB896;
+      --emerald-soft: rgba(95, 184, 150, 0.14);
+      --emerald-border: rgba(95, 184, 150, 0.35);
+      --emerald-text: #7FD4B3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(900px 420px at 50% -120px, rgba(224, 138, 90, 0.10), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--accent-hover); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      border-bottom: 1px solid var(--border-subtle);
+      background: rgba(22, 25, 29, 0.92);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 66px;
+    }
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .back {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .back:hover { color: var(--text); text-decoration: none; }
+    .lang-toggle {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 9px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      gap: 2px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+    main {
+      padding: 40px 0 64px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    .head-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 8px;
+    }
+    .app-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      flex-shrink: 0;
+    }
+    h1 {
+      margin: 0;
+      font-size: 26px;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 2px 0 0;
+    }
+    .summary-pill {
+      display: inline-block;
+      margin: 18px 0 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--emerald-soft);
+      border: 1px solid var(--emerald-border);
+      color: var(--emerald-text);
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 17px;
+      color: var(--accent-hover);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 14.5px;
+      margin: 0 0 10px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 0 0 12px;
+    }
+    code {
+      font-family: Consolas, ui-monospace, monospace;
+      font-size: 13px;
+      color: var(--text);
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+    .note-box {
+      margin-top: 26px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      .nav-left .studio-link { display: none; }
+      .card { padding: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="nav-left">
+        <a href="linksnap.html" class="back" data-i18n="back">← LinkSnap PDF</a>
+        <a href="privacy.html" class="back studio-link" data-i18n="nav_studio_privacy">VREEL Privacy</a>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
+        <button id="btn-pl" class="lang-btn" type="button" onclick="setLang('pl')">PL</button>
+        <button id="btn-ru" class="lang-btn" type="button" onclick="setLang('ru')">RU</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <div class="head-row">
+        <img src="linksnap-logo.png" alt="LinkSnap PDF" class="app-icon" />
+        <div>
+          <h1 data-i18n="title">LinkSnap PDF — Privacy Policy</h1>
+          <p class="updated" data-i18n="updated">Last updated: December 23, 2026</p>
+        </div>
+      </div>
+
+      <div class="summary-pill" data-i18n="badge">100% Local · Zero Servers · Zero Telemetry · Zero Ads</div>
+
+      <h2 data-i18n="h1">1. 100% Local Processing</h2>
+      <p data-i18n="p1">LinkSnap PDF (Chromium Manifest V3 extension) is designed privacy-first with no backend servers. Full-page capture, selected-area capture, clean-print text/block extraction, PDF/PNG/HTML/Markdown generation, and experimental OCR (bundled Tesseract WASM) all execute strictly locally inside your browser. Webpage content, screenshots, extracted text, links, and generated PDF files are never uploaded to external servers or shared with third parties.</p>
+
+      <h2 data-i18n="h2">2. Local Browser Storage</h2>
+      <ul>
+        <li data-i18n="l1">Extension preferences (language, Dark/Light/Auto theme, preview zoom), the weekly Free PDF counter, review prompt status, and cached license state are stored strictly in chrome.storage.local on your device.</li>
+        <li data-i18n="l2">Temporary capture data (images, link coordinates, or extracted HTML passed from the page to the preview tab) is stored locally in IndexedDB and stays on your device.</li>
+      </ul>
+
+      <h2 data-i18n="h3">3. Zero Telemetry, Analytics, or Ads</h2>
+      <p data-i18n="p3">LinkSnap PDF contains no analytics, no crash-reporting SDKs, no trackers, no advertising networks, and no cookies. It uses minimal Manifest V3 permissions (activeTab, scripting, storage, contextMenus) and does not request &lt;all_urls&gt; or debugger access.</p>
+
+      <h2 data-i18n="h4">4. Optional Pro License Activation (Polar)</h2>
+      <p data-i18n="p4">The Free version never contacts any external server. Only when you voluntarily enter a Pro license key does LinkSnap PDF send a minimal HTTPS request to https://api.polar.sh (Polar, our Merchant of Record) containing the license key, browser label (e.g. Chrome/Edge), and activation ID to activate, periodically revalidate, or deactivate your license. Payment details and billing information are handled directly by Polar.</p>
+
+      <h2 data-i18n="h5">5. Personal Information &amp; Support</h2>
+      <p data-i18n="p5">We do not collect, sell, or share your personal information. If you voluntarily contact support by email, your email address and message are used solely to respond to your inquiry.</p>
+
+      <h2 data-i18n="h6">6. Data Controller &amp; Contact</h2>
+      <p data-i18n="controller">Data Controller (Developer): Vasyl Kolomiiets (VaKo / VREEL Studio), Poland • NIP: 8943265294 • REGON: 542312040.</p>
+      <p><span data-i18n="contact_label">For privacy or support inquiries, please email:</span> <a href="mailto:vireelst@gmail.com">vireelst@gmail.com</a></p>
+
+      <div class="note-box">
+        <span data-i18n="other_apps">Looking for privacy policies of other VREEL Studio apps?</span>
+        <a href="privacy.html" data-i18n="other_apps_link">View VREEL Studio Privacy Hub →</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const I18N = {
+      en: {
+        back: "← LinkSnap PDF",
+        nav_studio_privacy: "VREEL Privacy",
+        title: "LinkSnap PDF — Privacy Policy",
+        updated: "Last updated: December 23, 2026",
+        badge: "100% Local · Zero Servers · Zero Telemetry · Zero Ads",
+        h1: "1. 100% Local Processing",
+        p1: "LinkSnap PDF (Chromium Manifest V3 extension) is designed privacy-first with no backend servers. Full-page capture, selected-area capture, clean-print text/block extraction, PDF/PNG/HTML/Markdown generation, and experimental OCR (bundled Tesseract WASM) all execute strictly locally inside your browser. Webpage content, screenshots, extracted text, links, and generated PDF files are never uploaded to external servers or shared with third parties.",
+        h2: "2. Local Browser Storage",
+        l1: "Extension preferences (language, Dark/Light/Auto theme, preview zoom), the weekly Free PDF counter, review prompt status, and cached license state are stored strictly in chrome.storage.local on your device.",
+        l2: "Temporary capture data (images, link coordinates, or extracted HTML passed from the page to the preview tab) is stored locally in IndexedDB and stays on your device.",
+        h3: "3. Zero Telemetry, Analytics, or Ads",
+        p3: "LinkSnap PDF contains no analytics, no crash-reporting SDKs, no trackers, no advertising networks, and no cookies. It uses minimal Manifest V3 permissions (activeTab, scripting, storage, contextMenus) and does not request <all_urls> or debugger access.",
+        h4: "4. Optional Pro License Activation (Polar)",
+        p4: "The Free version never contacts any external server. Only when you voluntarily enter a Pro license key does LinkSnap PDF send a minimal HTTPS request to https://api.polar.sh (Polar, our Merchant of Record) containing the license key, browser label (e.g. Chrome/Edge), and activation ID to activate, periodically revalidate, or deactivate your license. Payment details and billing information are handled directly by Polar.",
+        h5: "5. Personal Information & Support",
+        p5: "We do not collect, sell, or share your personal information. If you voluntarily contact support by email, your email address and message are used solely to respond to your inquiry.",
+        h6: "6. Data Controller & Contact",
+        controller: "Data Controller (Developer): Vasyl Kolomiiets (VaKo / VREEL Studio), Poland • NIP: 8943265294 • REGON: 542312040.",
+        contact_label: "For privacy or support inquiries, please email:",
+        other_apps: "Looking for privacy policies of other VREEL Studio apps?",
+        other_apps_link: "View VREEL Studio Privacy Hub →"
+      },
+      pl: {
+        back: "← LinkSnap PDF",
+        nav_studio_privacy: "Prywatność VREEL",
+        title: "LinkSnap PDF — Polityka prywatności",
+        updated: "Ostatnia aktualizacja: 23 grudnia 2026",
+        badge: "100% lokalnie · 0 serwerów · 0 telemetrii · 0 reklam",
+        h1: "1. 100% lokalnego przetwarzania",
+        p1: "LinkSnap PDF (rozszerzenie Chromium Manifest V3) działa w duchu prywatności od podstaw, bez własnego serwera. Przechwytywanie całej strony, wybranego obszaru, czysty wydruk zaznaczonego tekstu/bloku, generowanie PDF/PNG/HTML/Markdown oraz eksperymentalny OCR (wbudowany Tesseract WASM) działają wyłącznie lokalnie w Twojej przeglądarce. Treść stron, zrzuty ekranu, tekst, linki i pliki PDF nigdy nie są wysyłane na zewnętrzne serwery ani udostępniane podmiotom trzecim.",
+        h2: "2. Lokalna pamięć przeglądarki",
+        l1: "Ustawienia rozszerzenia (język, motyw Dark/Light/Auto, powiększenie podglądu), tygodniowy licznik darmowych PDF, stan pytania o ocenę i pamięć podręczna licencji są zapisywane wyłącznie w chrome.storage.local na Twoim urządzeniu.",
+        l2: "Tymczasowe dane zrzutu (obrazy, współrzędne linków lub wyodrębniony HTML przekazywany do karty podglądu) są przechowywane lokalnie w IndexedDB na Twoim urządzeniu.",
+        h3: "3. Zero telemetrii, analityki i reklam",
+        p3: "LinkSnap PDF nie zawiera analityki, narzędzi do raportowania awarii, trackerów, sieci reklamowych ani plików cookie. Korzysta wyłącznie z minimalnych uprawnień Manifest V3 (activeTab, scripting, storage, contextMenus) i nie wymaga <all_urls> ani debugger.",
+        h4: "4. Opcjonalna aktywacja licencji Pro (Polar)",
+        p4: "Wersja darmowa nigdy nie łączy się z zewnętrznymi serwerami. Wyłącznie po dobrowolnym wpisaniu klucza Pro LinkSnap PDF wysyła minimalne żądanie HTTPS do https://api.polar.sh (Polar — nasz Merchant of Record) z kluczem, nazwą przeglądarki (np. Chrome/Edge) i identyfikatorem aktywacji w celu aktywacji, okresowej weryfikacji lub dezaktywacji licencji. Dane płatnicze są przetwarzane bezpośrednio przez Polar.",
+        h5: "5. Dane osobowe i wsparcie",
+        p5: "Nie zbieramy, nie sprzedajemy ani nie udostępniamy Twoich danych osobowych. Jeśli dobrowolnie skontaktujesz się ze wsparciem przez e-mail, Twój adres i wiadomość posłużą wyłącznie do udzielenia odpowiedzi.",
+        h6: "6. Administrator danych i kontakt",
+        controller: "Administrator danych (Deweloper): Vasyl Kolomiiets (VaKo / VREEL Studio), Polska • NIP: 8943265294 • REGON: 542312040.",
+        contact_label: "W sprawach dotyczących prywatności lub wsparcia napisz na adres:",
+        other_apps: "Szukasz polityk prywatności innych aplikacji VREEL Studio?",
+        other_apps_link: "Otwórz centrum prywatności VREEL →"
+      },
+      ru: {
+        back: "← LinkSnap PDF",
+        nav_studio_privacy: "Политика VREEL",
+        title: "LinkSnap PDF — Политика конфиденциальности",
+        updated: "Последнее обновление: 23 декабря 2026",
+        badge: "100% локально · 0 серверов · 0 телеметрии · 0 рекламы",
+        h1: "1. 100% локальная обработка",
+        p1: "LinkSnap PDF (расширение Chromium Manifest V3) создано по принципу приватности по умолчанию и работает без собственного сервера. Захват всей страницы, выбранной области, чистая печать выделенного текста/блока, сборка PDF/PNG/HTML/Markdown и экспериментальный OCR (встроенный Tesseract WASM) выполняются строго локально в вашем браузере. Содержимое веб-страниц, скриншоты, текст, ссылки и готовые PDF никогда не отправляются на внешние серверы и не передаются третьим лицам.",
+        h2: "2. Локальное хранилище браузера",
+        l1: "Настройки расширения (язык, тема Dark/Light/Auto, масштаб предпросмотра), счётчик недельного бесплатного лимита PDF, статус напоминания об отзыве и кэш статуса лицензии хранятся исключительно в chrome.storage.local на вашем устройстве.",
+        l2: "Временные данные текущего захвата (изображения, координаты ссылок или извлечённый HTML для вкладки предпросмотра) хранятся локально в IndexedDB на вашем устройстве.",
+        h3: "3. Нулевая телеметрия, аналитика и реклама",
+        p3: "LinkSnap PDF не использует аналитику, SDK отчётов о сбоях, трекеры, рекламные сети или cookie. Расширение запрашивает только минимальные разрешения Manifest V3 (activeTab, scripting, storage, contextMenus) и не запрашивает <all_urls> или debugger.",
+        h4: "4. Опциональная активация лицензии Pro (Polar)",
+        p4: "Бесплатная версия никогда не обращается к внешним серверам. Только при добровольном вводе лицензионного ключа Pro расширение отправляет минимальный HTTPS-запрос к https://api.polar.sh (Polar — наш Merchant of Record) с ключом, названием браузера (например, Chrome/Edge) и ID активации для активации, периодической проверки или деактивации лицензии. Платёжные данные обрабатываются напрямую Polar.",
+        h5: "5. Персональные данные и поддержка",
+        p5: "Мы не собираем, не продаём и не передаём ваши персональные данные. Если вы добровольно пишете в службу поддержки по электронной почте, ваш адрес и сообщение используются только для ответа на ваш запрос.",
+        h6: "6. Администратор данных и контакты",
+        controller: "Администратор данных (разработчик): Vasyl Kolomiiets (VaKo / VREEL Studio), Польша • NIP: 8943265294 • REGON: 542312040.",
+        contact_label: "По всем вопросам конфиденциальности и поддержки пишите на:",
+        other_apps: "Ищете политику конфиденциальности других приложений VREEL Studio?",
+        other_apps_link: "Открыть центр политик VREEL →"
+      }
+    };
+
+    function setLang(lang) {
+      const l = I18N[lang] ? lang : "en";
+      document.documentElement.lang = l;
+      document.getElementById("btn-en").classList.toggle("active", l === "en");
+      document.getElementById("btn-pl").classList.toggle("active", l === "pl");
+      document.getElementById("btn-ru").classList.toggle("active", l === "ru");
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (I18N[l][key]) el.textContent = I18N[l][key];
+      });
+      try { localStorage.setItem("vreel_lang", l); } catch (_) {}
+    }
+
+    function detectInitialLang() {
+      const nav = (navigator.language || "").toLowerCase();
+      if (nav.startsWith("pl")) return "pl";
+      if (nav.startsWith("ru")) return "ru";
+      return "en";
+    }
+    let initial = detectInitialLang();
+    try {
+      const saved = localStorage.getItem("vreel_lang");
+      if (saved === "ru" || saved === "en" || saved === "pl") initial = saved;
+    } catch (_) {}
+    setLang(initial);
+  </script>
+</body>
+</html>
