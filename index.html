@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VREEL Studio — Apps for Windows &amp; Android</title>
-  <meta name="description" content="VREEL Studio builds fast, clean, privacy-first apps for Windows and Android — starting with VREEL Video Compressor on Microsoft Store." />
+  <title>VREEL Studio — Apps for Windows, Chrome &amp; Android</title>
+  <meta name="description" content="VREEL Studio builds fast, clean, privacy-first apps for Windows, Chromium browsers, and Android — including VREEL Video Compressor and LinkSnap PDF." />
   <link rel="canonical" href="https://vreel.xyz/" />
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
@@ -15,14 +15,14 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="VREEL Studio" />
   <meta property="og:url" content="https://vreel.xyz/" />
-  <meta property="og:title" content="VREEL Studio — Fast, Privacy-First Apps for Windows &amp; Android" />
-  <meta property="og:description" content="Clean, lightweight tools for Windows and Android with zero clutter and no ads. First release: VREEL Video Compressor on Microsoft Store." />
+  <meta property="og:title" content="VREEL Studio — Fast, Privacy-First Apps for Windows, Chrome &amp; Android" />
+  <meta property="og:description" content="Clean, lightweight tools with zero clutter and no ads: VREEL Video Compressor for Windows and LinkSnap PDF for Chromium browsers." />
   <meta property="og:image" content="https://vreel.xyz/screenshots/main_dark.webp" />
   <meta property="og:image:width" content="1440" />
   <meta property="og:image:height" content="810" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="VREEL Studio — Apps for Windows &amp; Android" />
-  <meta name="twitter:description" content="Fast, clean, privacy-first utilities for Windows and Android." />
+  <meta name="twitter:title" content="VREEL Studio — Apps for Windows, Chrome &amp; Android" />
+  <meta name="twitter:description" content="Fast, clean, privacy-first utilities for Windows, Chromium browsers, and Android." />
   <meta name="twitter:image" content="https://vreel.xyz/screenshots/main_dark.webp" />
 
   <script type="application/ld+json">
@@ -239,6 +239,13 @@
 
     .btn-secondary:hover { background: var(--btn-hover); }
 
+    .btn-coral {
+      background: #E08A5A;
+      color: #1A120D;
+    }
+
+    .btn-coral:hover { background: #E89C71; }
+
     /* Sections */
     section { padding: 28px 0; }
 
@@ -254,7 +261,7 @@
     /* Apps Grid */
     .apps-grid {
       display: grid;
-      grid-template-columns: 1.55fr 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 18px;
     }
 
@@ -263,6 +270,12 @@
       border: 1px solid var(--border-subtle);
       border-radius: 16px;
       padding: 26px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card.card-coral {
+      border-color: rgba(224, 138, 90, 0.28);
     }
 
     .app-head {
@@ -291,6 +304,10 @@
       font-size: 12px;
       color: var(--teal);
       font-weight: 600;
+    }
+
+    .app-platform.coral {
+      color: #E08A5A;
     }
 
     .app-desc {
@@ -322,16 +339,25 @@
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
+      margin-top: auto;
     }
 
     .card-soon {
+      grid-column: 1 / -1;
       display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: flex-start;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
       background: linear-gradient(160deg, rgba(31, 36, 43, 0.72), rgba(18, 21, 25, 0.72));
       border-style: dashed;
       border-color: var(--border);
+    }
+
+    .soon-body {
+      flex: 1;
+      min-width: 240px;
     }
 
     .soon-tag {
@@ -344,7 +370,8 @@
       border: 1px solid var(--border);
       padding: 4px 10px;
       border-radius: 999px;
-      margin-bottom: 14px;
+      display: inline-block;
+      margin-bottom: 10px;
     }
 
     /* Screenshots Gallery */
@@ -561,8 +588,8 @@
 
   <main id="top" class="container">
     <section class="hero">
-      <div class="hero-badge" data-i18n="hero_badge">Windows &amp; Android · Без рекламы</div>
-      <h1 data-i18n="hero_title">Удобные программы для Windows и Android без лишнего шума</h1>
+      <div class="hero-badge" data-i18n="hero_badge">Windows, Chrome &amp; Android · Без рекламы</div>
+      <h1 data-i18n="hero_title">Удобные программы для Windows, браузера и Android без лишнего шума</h1>
       <p data-i18n="hero_desc">Минималистичные утилиты VREEL Studio: быстрые, приватные и понятные — без рекламы, мусора и лишних шагов.</p>
       <div class="hero-actions">
         <a href="#apps" class="btn btn-primary" data-i18n="hero_cta_apps">Смотреть программы</a>
@@ -603,11 +630,43 @@
           </div>
         </article>
 
-        <!-- Placeholder Card for Future Apps (copy this block to add new Windows / Android apps) -->
+        <!-- Featured App: LinkSnap PDF -->
+        <article class="card card-coral">
+          <div class="app-head">
+            <img src="linksnap-logo.png" alt="LinkSnap PDF" class="app-icon" />
+            <div class="app-meta">
+              <h2>LinkSnap PDF</h2>
+              <span class="app-platform coral" data-i18n="ls_platform">Chrome · Edge · Brave · Vivaldi · Opera (MV3)</span>
+            </div>
+          </div>
+
+          <p class="app-desc" data-i18n="ls_desc">
+            Захват всей страницы, многоэкранной области или выделенного текста в чёткий PDF с настоящими кликабельными ссылками, чистой печатью с ластиком и локальным OCR — 100% в браузере.
+          </p>
+
+          <ul class="features">
+            <li data-i18n="ls_f1">Кликабельные ссылки в PDF</li>
+            <li data-i18n="ls_f2">Вся страница и область</li>
+            <li data-i18n="ls_f3">Чистая печать и ластик</li>
+            <li data-i18n="ls_f4">Локальный OCR (WASM)</li>
+            <li data-i18n="ls_f5">PDF без потерь и PNG</li>
+            <li data-i18n="ls_f6">100% локально · 0 серверов</li>
+            <li data-i18n="ls_f7">Dark &amp; Light · 19 языков</li>
+          </ul>
+
+          <div class="app-actions">
+            <a href="linksnap.html" class="btn btn-coral" data-i18n="ls_btn_details">Подробнее и FAQ</a>
+            <a href="https://buy.polar.sh/polar_cl_kauReo1bdz47QM8y4HeGsu3ygPX1KNCpMlv0c03crfC" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="ls_btn_pro">Купить ключ Pro</a>
+          </div>
+        </article>
+
+        <!-- Placeholder Card for Future Apps -->
         <article class="card card-soon">
-          <span class="soon-tag" data-i18n="soon_tag">Windows · Android · Скоро</span>
-          <h3 data-i18n="soon_title">Новые приложения VREEL</h3>
-          <p data-i18n="soon_desc">Готовим следующие утилиты для Windows и Android — каждая получит отдельную страницу, скриншоты и единый чистый стиль VREEL Studio.</p>
+          <div class="soon-body">
+            <span class="soon-tag" data-i18n="soon_tag">Windows · Android · Скоро</span>
+            <h3 data-i18n="soon_title">Новые приложения VREEL</h3>
+            <p data-i18n="soon_desc">Готовим следующие утилиты для Windows и Android — каждая получит отдельную страницу, скриншоты и единый чистый стиль VREEL Studio.</p>
+          </div>
         </article>
       </div>
     </section>
@@ -630,6 +689,14 @@
         <figure class="shot-card" onclick="openLightbox(this)">
           <img src="screenshots/settings.webp" alt="VREEL Settings" loading="lazy" />
           <figcaption data-i18n="shot_4">Ускорение GPU, 19 языков и переключатель тёмной/светлой темы</figcaption>
+        </figure>
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="screenshots/linksnap_fullpage_dark.webp" alt="LinkSnap PDF Full Page Screenshot-PDF" loading="lazy" />
+          <figcaption data-i18n="shot_ls_1">LinkSnap PDF: захват всей страницы в PDF с кликабельными ссылками</figcaption>
+        </figure>
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="screenshots/linksnap_cleanprint_light.webp" alt="LinkSnap PDF Clean Print Light Theme" loading="lazy" />
+          <figcaption data-i18n="shot_ls_2">LinkSnap PDF: чистая печать, векторный PDF с подписями URL и ластик</figcaption>
         </figure>
       </div>
     </section>
@@ -679,8 +746,8 @@
         nav_shots: "Скриншоты",
         nav_support: "Поддержка",
         nav_privacy: "Конфиденциальность",
-        hero_badge: "Windows & Android · Без рекламы",
-        hero_title: "Удобные программы для Windows и Android без лишнего шума",
+        hero_badge: "Windows, Chrome & Android · Без рекламы",
+        hero_title: "Удобные программы для Windows, браузера и Android без лишнего шума",
         hero_desc: "Минималистичные утилиты VREEL Studio: быстрые, приватные и понятные — без рекламы, мусора и лишних шагов.",
         hero_cta_apps: "Смотреть программы",
         hero_cta_support: "Связаться с поддержкой",
@@ -697,11 +764,24 @@
         comp_btn_primary: "Скачать в Microsoft Store",
         comp_btn_details: "Подробнее и FAQ",
         comp_btn_privacy: "Privacy Policy",
+        ls_platform: "Chrome · Edge · Brave · Vivaldi · Opera (MV3)",
+        ls_desc: "Захват всей страницы, многоэкранной области или выделенного текста в чёткий PDF с настоящими кликабельными ссылками, чистой печатью с ластиком и локальным OCR — 100% в браузере.",
+        ls_f1: "Кликабельные ссылки в PDF",
+        ls_f2: "Вся страница и область",
+        ls_f3: "Чистая печать и ластик",
+        ls_f4: "Локальный OCR (WASM)",
+        ls_f5: "PDF без потерь и PNG",
+        ls_f6: "100% локально · 0 серверов",
+        ls_f7: "Dark & Light · 19 языков",
+        ls_btn_details: "Подробнее и FAQ",
+        ls_btn_pro: "Купить ключ Pro",
         section_shots: "Скриншоты",
         shot_1: "Пакетное сжатие видео с прогнозом итогового размера (тёмная тема)",
         shot_2: "Светлая тема Light Sage с плавным прогрессом и карточкой размытия",
         shot_3: "Редактор размытия: умный захват краёв, лассо и зоны на таймлайне",
         shot_4: "Ускорение GPU, 19 языков и переключатель тёмной/светлой темы",
+        shot_ls_1: "LinkSnap PDF: захват всей страницы в PDF с кликабельными ссылками",
+        shot_ls_2: "LinkSnap PDF: чистая печать, векторный PDF с подписями URL и ластик",
         soon_tag: "Windows · Android · Скоро",
         soon_title: "Новые приложения VREEL",
         soon_desc: "Готовим следующие утилиты для Windows и Android — каждая получит отдельную страницу, скриншоты и единый чистый стиль VREEL Studio.",
@@ -718,8 +798,8 @@
         nav_shots: "Screenshots",
         nav_support: "Support",
         nav_privacy: "Privacy Policy",
-        hero_badge: "Windows & Android · Ad-Free",
-        hero_title: "Clean, fast apps for Windows and Android without clutter",
+        hero_badge: "Windows, Chrome & Android · Ad-Free",
+        hero_title: "Clean, fast apps for Windows, browsers, and Android",
         hero_desc: "Minimalist utilities by VREEL Studio: fast, private, and straightforward — built without ads or unnecessary bloat.",
         hero_cta_apps: "Explore Apps",
         hero_cta_support: "Contact Support",
@@ -736,11 +816,24 @@
         comp_btn_primary: "Get on Microsoft Store",
         comp_btn_details: "Details & FAQ",
         comp_btn_privacy: "Privacy Policy",
+        ls_platform: "Chrome · Edge · Brave · Vivaldi · Opera (MV3)",
+        ls_desc: "Capture full pages, multi-screen areas, or highlighted text into crisp PDFs with real clickable links, clean print with smart eraser, and local OCR — 100% in your browser.",
+        ls_f1: "Clickable PDF Links",
+        ls_f2: "Full Page & Selected Area",
+        ls_f3: "Clean Print & Eraser",
+        ls_f4: "Local OCR (WASM)",
+        ls_f5: "Lossless PDF & PNG",
+        ls_f6: "100% Local · Zero Servers",
+        ls_f7: "Dark & Light · 19 Languages",
+        ls_btn_details: "Details & FAQ",
+        ls_btn_pro: "Get Pro License",
         section_shots: "Screenshots",
         shot_1: "Batch video compression with instant output size preview (Dark theme)",
         shot_2: "Clean Light Sage theme with real-time progress and blur presets",
         shot_3: "Precision blur editor with smart edge capture, lasso, and timeline zones",
         shot_4: "Hardware GPU acceleration, 19 languages, and Dark/Light theme switch",
+        shot_ls_1: "LinkSnap PDF: full-page capture to PDF with clickable links highlighted",
+        shot_ls_2: "LinkSnap PDF: Clean Print vector PDF with URL footnotes and Smart Eraser",
         soon_tag: "Windows · Android · Soon",
         soon_title: "More VREEL Apps",
         soon_desc: "Upcoming tools for Windows and Android are on the way — each with its own dedicated page, screenshots, and the clean VREEL Studio design.",
@@ -757,8 +850,8 @@
         nav_shots: "Zrzuty ekranu",
         nav_support: "Wsparcie",
         nav_privacy: "Polityka prywatności",
-        hero_badge: "Windows & Android · Bez reklam",
-        hero_title: "Wygodne i szybkie aplikacje dla Windows i Android",
+        hero_badge: "Windows, Chrome & Android · Bez reklam",
+        hero_title: "Wygodne i szybkie aplikacje dla Windows, przeglądarki i Android",
         hero_desc: "Minimalistyczne narzędzia VREEL Studio: szybkie, prywatne i przejrzyste — bez reklam i zbędnego bałaganu.",
         hero_cta_apps: "Zobacz programy",
         hero_cta_support: "Kontakt ze wsparciem",
@@ -775,11 +868,24 @@
         comp_btn_primary: "Pobierz z Microsoft Store",
         comp_btn_details: "Szczegóły i FAQ",
         comp_btn_privacy: "Polityka prywatności",
+        ls_platform: "Chrome · Edge · Brave · Vivaldi · Opera (MV3)",
+        ls_desc: "Zapisuj całe strony, wieloekranowe obszary lub wybrany tekst w ostre pliki PDF z aktywnymi linkami, czystym wydrukiem z gumką i lokalnym OCR — w 100% w przeglądarce.",
+        ls_f1: "Klikalne linki w PDF",
+        ls_f2: "Cała strona i obszar",
+        ls_f3: "Czysty wydruk i gumka",
+        ls_f4: "Lokalny OCR (WASM)",
+        ls_f5: "Bezstratny PDF i PNG",
+        ls_f6: "100% lokalnie · 0 serwerów",
+        ls_f7: "Dark & Light · 19 języków",
+        ls_btn_details: "Szczegóły i FAQ",
+        ls_btn_pro: "Kup licencję Pro",
         section_shots: "Zrzuty ekranu",
         shot_1: "Kompresja wsadowa z natychmiastową prognozą rozmiaru (motyw ciemny)",
         shot_2: "Przejrzysty motyw Light Sage z postępem w czasie rzeczywistym i rozmyciem",
         shot_3: "Precyzyjny edytor rozmycia: inteligentny tryb, lasso i strefy na osi czasu",
         shot_4: "Akceleracja GPU, 19 języków oraz przełącznik motywu ciemnego i jasnego",
+        shot_ls_1: "LinkSnap PDF: zapis całej strony do PDF z klikalnymi linkami",
+        shot_ls_2: "LinkSnap PDF: czysty wydruk, PDF wektorowy z podpisami URL i gumka",
         soon_tag: "Windows · Android · Wkrótce",
         soon_title: "Kolejne aplikacje VREEL",
         soon_desc: "W przygotowaniu są następne narzędzia dla Windows i Android — każde z własną stroną, zrzutami ekranu i spójnym stylem VREEL Studio.",
