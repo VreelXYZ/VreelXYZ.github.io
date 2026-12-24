@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LinkSnap PDF — Сохраняйте веб-страницы в PDF с кликабельными ссылками (100% локально) | VREEL Studio</title>
+  <meta name="description" content="Захват всей страницы, многоэкранной области или выделенного текста в PDF с кликабельными ссылками, чистой печатью с ластиком и локальным OCR. 100% локальное расширение Chromium MV3 без серверов." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="VREEL Studio" />
+  <meta name="theme-color" content="#16191D" />
+  <link rel="canonical" href="https://vreel.xyz/ru/linksnap.html" />
+  <!-- HREFLANG_START -->
+  <link rel="alternate" hreflang="en" href="https://vreel.xyz/linksnap.html" />
+  <link rel="alternate" hreflang="de" href="https://vreel.xyz/de/linksnap.html" />
+  <link rel="alternate" hreflang="fr" href="https://vreel.xyz/fr/linksnap.html" />
+  <link rel="alternate" hreflang="pl" href="https://vreel.xyz/pl/linksnap.html" />
+  <link rel="alternate" hreflang="ru" href="https://vreel.xyz/ru/linksnap.html" />
+  <link rel="alternate" hreflang="x-default" href="https://vreel.xyz/linksnap.html" />
+  <!-- HREFLANG_END -->
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://vreel.xyz/llms.txt" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <!-- OG_LOCALES_START -->
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="pl_PL" />
+  <!-- OG_LOCALES_END -->
+  <meta property="og:site_name" content="VREEL Studio" />
+  <meta property="og:url" content="https://vreel.xyz/ru/linksnap.html" />
+  <meta property="og:title" content="LinkSnap PDF — Веб-страницы в кликабельные PDF" />
+  <meta property="og:description" content="100% локальное расширение Chromium: захват всей страницы и области в PDF с кликабельными ссылками, чистая печать с ластиком, локальный OCR и 19 языков." />
+  <meta property="og:image" content="https://vreel.xyz/screenshots/linksnap_fullpage_dark.webp" />
+  <meta property="og:image:width" content="1440" />
+  <meta property="og:image:height" content="810" />
+  <meta property="og:image:alt" content="Тёмная тема LinkSnap PDF с захватом всей страницы и кликабельными ссылками" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@vreelst" />
+  <meta name="twitter:title" content="LinkSnap PDF — Веб-страницы в кликабельные PDF (100% локально)" />
+  <meta name="twitter:description" content="PDF всей страницы и области с кликабельными ссылками, векторная чистая печать с ластиком и локальный OCR WASM. Ноль серверов и рекламы." />
+  <meta name="twitter:image" content="https://vreel.xyz/screenshots/linksnap_fullpage_dark.webp" />
+  <meta name="twitter:image:alt" content="Тёмная тема LinkSnap PDF с захватом всей страницы и кликабельными ссылками" />
+
+  <!-- Structured Data: Organization + WebSite + WebPage + BreadcrumbList + SoftwareApplication + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://vreel.xyz/#organization",
+        "name": "VREEL Studio",
+        "alternateName": "VREEL",
+        "url": "https://vreel.xyz/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://vreel.xyz/studio-logo.png",
+          "width": 512,
+          "height": 512
+        },
+        "email": "vireelst@gmail.com",
+        "sameAs": [
+          "https://x.com/vreelst",
+          "https://www.threads.com/@vreelx",
+          "https://www.reddit.com/r/VREELStudio/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://vreel.xyz/#website",
+        "name": "VREEL Studio",
+        "url": "https://vreel.xyz/",
+        "publisher": {
+          "@id": "https://vreel.xyz/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://vreel.xyz/ru/linksnap.html#webpage",
+        "url": "https://vreel.xyz/ru/linksnap.html",
+        "name": "LinkSnap PDF — Сохраняйте веб-страницы в PDF с кликабельными ссылками (100% локально) | VREEL Studio",
+        "description": "Захват всей страницы, многоэкранной области или выделенного текста в PDF с кликабельными ссылками, чистой печатью с ластиком и локальным OCR. 100% локальное расширение Chromium MV3 без серверов.",
+        "dateModified": "2026-12-24",
+        "inLanguage": "ru",
+        "isPartOf": {
+          "@id": "https://vreel.xyz/#website"
+        },
+        "about": {
+          "@id": "https://vreel.xyz/ru/linksnap.html#software"
+        },
+        "breadcrumb": {
+          "@id": "https://vreel.xyz/ru/linksnap.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://vreel.xyz/ru/linksnap.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "VREEL Studio",
+            "item": "https://vreel.xyz/ru/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "LinkSnap PDF",
+            "item": "https://vreel.xyz/ru/linksnap.html"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://vreel.xyz/ru/linksnap.html#software",
+        "name": "LinkSnap PDF",
+        "applicationCategory": "BrowserApplication",
+        "applicationSubCategory": "Webpage to PDF & Screenshot Extension",
+        "operatingSystem": "Windows, macOS, Linux (Chromium Browsers)",
+        "browserRequirements": "Manifest V3 Chromium browser (Chrome, Thorium, Edge, Brave, Vivaldi, or Opera)",
+        "permissions": "activeTab, scripting, storage, contextMenus, https://api.polar.sh/*",
+        "softwareVersion": "0.1.0",
+        "isAccessibleForFree": true,
+        "url": "https://vreel.xyz/ru/linksnap.html",
+        "inLanguage": [
+          "en",
+          "de",
+          "es",
+          "fr",
+          "it",
+          "pt",
+          "ru",
+          "uk",
+          "pl",
+          "ar",
+          "zh",
+          "ja",
+          "ko",
+          "cs",
+          "tr",
+          "nl",
+          "sv",
+          "id",
+          "vi"
+        ],
+        "featureList": [
+          "Нативный экспорт PDF 1.4 с настоящими кликабельными аннотациями /Link",
+          "Режимы сжатия: FlateDecode RGB без потерь, JPEG 96% и JPEG 88%",
+          "Захват всей страницы и многоэкранной области с автоскроллом и скрытием скроллбаров",
+          "Редактор чистой печати / векторный PDF с подписями URL, ластиком, Undo, HTML и Markdown (PRO)",
+          "Экспериментальный офлайн OCR Tesseract.js WASM (rus+eng) для поиска URL на картинках",
+          "100% локальная работа: ноль серверов, ноль телеметрии, ноль рекламы и без <all_urls>",
+          "Темы Auto, Light и Dark и 19 языков с поддержкой арабского RTL"
+        ],
+        "image": "https://vreel.xyz/screenshots/linksnap_fullpage_dark.webp",
+        "screenshot": [
+          "https://vreel.xyz/screenshots/linksnap_fullpage_dark.webp",
+          "https://vreel.xyz/screenshots/linksnap_area_dark.webp",
+          "https://vreel.xyz/screenshots/linksnap_cleanprint_light.webp",
+          "https://vreel.xyz/screenshots/linksnap_ocr_dark.webp"
+        ],
+        "description": "100% локальное расширение Chromium MV3 для захвата целых страниц, многоэкранных областей и выделенного текста в PDF с кликабельными ссылками, чистой печатью с ластиком и офлайн OCR Tesseract WASM.",
+        "author": {
+          "@id": "https://vreel.xyz/#organization"
+        },
+        "publisher": {
+          "@id": "https://vreel.xyz/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "name": "LinkSnap Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "description": "Бесплатно навсегда: 5 кликабельных A4 PDF в неделю, безлимитный PNG/буфер, чистая печать с ластиком, экспорт HTML и локальный OCR. Опциональный Pro (год или навсегда через Polar, до 3 устройств, 30 дней офлайн) открывает безлимитные PDF, единый бесшовный лист PDF и экспорт Markdown.",
+          "url": "https://vreel.xyz/ru/linksnap.html#plans"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://vreel.xyz/ru/linksnap.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Отправляет ли LinkSnap PDF страницы или скриншоты на сервер?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Нет. Захват, склейка, сборка PDF, чистая печать и экспериментальный OCR работают на 100% локально в браузере (chrome.storage.local и IndexedDB). Единственный внешний запрос выполняется при добровольной активации или проверке ключа Pro через api.polar.sh."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Остаются ли ссылки кликабельными в готовом PDF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Да. Режимы «Вся страница» и «Выбранная область» переносят видимые DOM-ссылки в нативные аннотации PDF 1.4 /Link — они работают в Chrome, Adobe Acrobat и Apple Preview."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Какие браузеры поддерживаются?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "LinkSnap PDF построен на Manifest V3 и работает в Chromium-браузерах: Google Chrome, Thorium, Microsoft Edge, Brave, Vivaldi и Opera."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Как работает оплата Pro через Polar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Выберите годовой план или разовую покупку Lifetime на чекауте Polar (USD / EUR / PLN). Вы сразу получите ключ на 3 устройства с 30-дневным офлайн-грейсом."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Как работает экспериментальный OCR ссылок с картинок?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "При включении тумблера в предпросмотре встроенный Tesseract WASM (rus+eng) локально сканирует изображения, находит URL, подсвечивает их цветом Warm Coral с возможностью удалить (Undo/Redo) и добавляет в PDF, не затрагивая существующие DOM-ссылки."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Какие разрешения запрашивает расширение?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Только минимальные: activeTab, scripting, storage, contextMenus и доступ к https://api.polar.sh/* (для опциональной активации Pro). Без <all_urls> и debugger."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Что входит в LinkSnap Free и LinkSnap PRO?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "LinkSnap Free включает 5 кликабельных A4 PDF в неделю, безлимитное сохранение PNG и копирование в буфер, полную чистую печать / векторный PDF с ластиком и экспортом HTML, бесплатный локальный OCR ссылок (эксперимент), темы Dark/Light/Auto и 19 языков. LinkSnap PRO (год или навсегда через Polar, до 3 устройств с 30-дневным офлайн-грейсом) открывает безлимитные кликабельные PDF, единый бесшовный лист PDF без разрывов A4 и экспорт в Markdown в один клик."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Чем LinkSnap PDF отличается от «Печать в PDF» в Chrome или обычных скриншотеров?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "«Печать в PDF» в Chrome часто ломает липкие шапки, тёмные темы и дашборды из-за стилей печати, а обычные скриншотеры сохраняют плоскую картинку без кликабельных ссылок. LinkSnap PDF сохраняет точный вид страницы и переносит видимые DOM-ссылки (и опциональные OCR-ссылки) в нативные аннотации PDF 1.4 /Link, а также включает векторный редактор чистой печати с ластиком и подписями URL — всё на 100% локально."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #16191D;
+      --surface: #1F242B;
+      --surface-deep: #121519;
+      --btn: #282E37;
+      --btn-hover: #323A46;
+      --border: #2E3540;
+      --border-subtle: #262C35;
+      --text: #E8ECEF;
+      --muted: #9AA4B2;
+      --dim: #6B7482;
+      --accent: #E08A5A;
+      --accent-hover: #E89C71;
+      --accent-text: #1A120D;
+      --accent-soft: rgba(224, 138, 90, 0.14);
+      --accent-border: rgba(224, 138, 90, 0.38);
+      --emerald: #5FB896;
+      --emerald-soft: rgba(95, 184, 150, 0.14);
+      --emerald-text: #7FD4B3;
+      --teal: #7EB8C9;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(960px 460px at 50% -130px, rgba(224, 138, 90, 0.12), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, p, td, th, summary, .hero-badge { overflow-wrap: break-word; }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(22, 25, 29, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 70px;
+    }
+
+    .brand {
+      display: inline-flex;
+      flex-direction: column;
+      line-height: 1;
+      user-select: none;
+      flex-shrink: 0;
+    }
+
+    .brand-word {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-word .v { color: var(--accent); }
+
+    .brand-sub {
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.5px;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .nav-links a { white-space: nowrap; }
+    .nav-links a:hover { color: var(--text); }
+
+    .lang-toggle {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 9px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      gap: 2px;
+      flex-shrink: 0;
+    }
+
+    .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 8px;
+      border-radius: 6px;
+      text-decoration: none;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+
+    .lang-btn:hover { color: var(--text); }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 54px 0 34px;
+      text-align: center;
+    }
+
+    .hero-app-icon {
+      width: 78px;
+      height: 78px;
+      border-radius: 18px;
+      margin: 0 auto 18px;
+      display: block;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent-hover);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      max-width: 100%;
+    }
+
+    .hero h1 {
+      margin: 0 auto 12px;
+      max-width: 740px;
+      font-size: clamp(28px, 4.8vw, 46px);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+    }
+
+    .hero p {
+      margin: 0 auto 24px;
+      max-width: 660px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      border: 0;
+      cursor: pointer;
+      max-width: 100%;
+      text-align: center;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+
+    .btn:active { transform: translateY(1px); }
+    .btn-primary { background: var(--accent); color: var(--accent-text); }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: var(--btn); color: var(--text); border: 1px solid var(--border); }
+    .btn-secondary:hover { background: var(--btn-hover); }
+
+    .compat-bar {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 8px 16px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-family: Consolas, ui-monospace, monospace;
+      font-size: 12.5px;
+      color: var(--emerald-text);
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+
+    section { padding: 28px 0; }
+
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin: 0 0 16px;
+    }
+
+    /* Screenshots */
+    .shots-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .shot-card {
+      margin: 0;
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: zoom-in;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .shot-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(224, 138, 90, 0.55);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .shot-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: var(--surface-deep);
+    }
+
+    .shot-card figcaption {
+      padding: 12px 15px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    /* Features Grid */
+    .feat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .feat-card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .feat-card h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+      color: var(--text);
+    }
+
+    .feat-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* Technical Specs Table */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+    }
+
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 520px;
+      font-size: 14px;
+    }
+
+    .spec-table th,
+    .spec-table td {
+      padding: 13px 18px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .spec-table th {
+      width: 30%;
+      color: var(--text);
+      font-weight: 600;
+      background: rgba(18, 21, 25, 0.45);
+    }
+
+    .spec-table td {
+      color: var(--muted);
+    }
+
+    .spec-table tr:last-child th,
+    .spec-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    /* Free vs PRO */
+    .plan-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .plan-card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .plan-card.pro {
+      border-color: rgba(224, 138, 90, 0.55);
+      background: linear-gradient(160deg, rgba(224, 138, 90, 0.12), var(--surface));
+    }
+
+    .plan-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      background: var(--emerald-soft);
+      color: var(--emerald-text);
+    }
+
+    .plan-card.pro .plan-tag {
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+      border: 1px solid var(--accent-border);
+    }
+
+    .plan-card h3 { margin: 0 0 12px; font-size: 20px; }
+
+    .plan-list {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 14px;
+      flex: 1;
+    }
+
+    .plan-list li { margin-bottom: 6px; }
+
+    .plan-cta {
+      margin-top: 18px;
+      align-self: flex-start;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    details.faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 14px 18px;
+    }
+
+    details.faq-item summary {
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: "+";
+      color: var(--accent);
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    details.faq-item[open] summary::after { content: "−"; }
+
+    details.faq-item p {
+      margin: 10px 0 2px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: rgba(10, 12, 15, 0.88);
+      backdrop-filter: blur(8px);
+    }
+
+    .lightbox.open { display: flex; }
+    .lightbox-inner {
+      max-width: min(1240px, 95vw);
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+    }
+    .lightbox-inner img {
+      max-width: 100%;
+      max-height: 82vh;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .lightbox-caption { color: var(--text); font-size: 14px; font-weight: 600; text-align: center; }
+    .lightbox-close {
+      position: fixed;
+      top: 18px;
+      right: 22px;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    footer {
+      margin-top: 38px;
+      padding: 26px 0 42px;
+      border-top: 1px solid var(--border-subtle);
+      color: var(--dim);
+      font-size: 13px;
+    }
+
+    .footer-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .footer-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .footer-links a:hover { color: var(--text); }
+
+    .social-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 18px 26px;
+    }
+    .social-label { font-size: 14px; font-weight: 600; color: var(--muted); }
+    .social-links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 13.5px;
+      font-weight: 600;
+      max-width: 100%;
+      transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+    }
+    .social-btn:hover {
+      background: var(--btn);
+      border-color: var(--accent);
+      color: var(--accent-hover);
+    }
+    .social-btn svg { width: 16px; height: 16px; flex-shrink: 0; }
+    .social-handle { color: var(--muted); font-weight: 500; font-size: 12.5px; }
+    .attribution { font-size: 12px; color: var(--dim); margin: 0; }
+
+    @media (max-width: 960px) {
+      .nav-links { display: none; }
+    }
+
+    @media (max-width: 820px) {
+      .feat-grid { grid-template-columns: 1fr; }
+      .shots-grid { grid-template-columns: 1fr; }
+      .plan-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 0 16px; }
+      .plan-card { padding: 20px; }
+      .social-bar { padding: 16px 20px; }
+      .lang-btn { padding: 4px 7px; font-size: 11px; }
+      .hero-badge { font-size: 11.5px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="/ru/" data-lang-link="home" class="brand" aria-label="VREEL Studio">
+        <span class="brand-word"><span class="v">V</span>REEL</span>
+        <span class="brand-sub" aria-hidden="true"><span>S</span><span>T</span><span>U</span><span>D</span><span>I</span><span>O</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/ru/" data-lang-link="home" data-i18n="nav_home">Программы</a>
+        <a href="#features" data-i18n="nav_features">Функции</a>
+        <a href="#specs" data-i18n="nav_specs">Детали</a>
+        <a href="#screenshots" data-i18n="nav_shots">Скриншоты</a>
+        <a href="#plans" data-i18n="nav_plans">Тарифы</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        <a href="/privacy-linksnap.html" data-i18n="nav_privacy">Политика</a>
+      </nav>
+
+      <!-- LANG_TOGGLE_START -->
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <a class="lang-btn" href="/linksnap.html" hreflang="en">EN</a>
+        <a class="lang-btn" href="/de/linksnap.html" hreflang="de">DE</a>
+        <a class="lang-btn" href="/fr/linksnap.html" hreflang="fr">FR</a>
+        <a class="lang-btn" href="/pl/linksnap.html" hreflang="pl">PL</a>
+        <a class="lang-btn active" href="/ru/linksnap.html" hreflang="ru" aria-current="page">RU</a>
+      </div>
+      <!-- LANG_TOGGLE_END -->
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <img src="/linksnap-logo.png" alt="Иконка LinkSnap PDF" data-i18n-alt="alt_icon" width="78" height="78" class="hero-app-icon" />
+      <div class="hero-badge" data-i18n="badge">Chrome · Edge · Brave · Vivaldi · Opera · v0.1.0 · 100% локально</div>
+      <h1 data-i18n="title">LinkSnap PDF</h1>
+      <p data-i18n="subtitle">Сохраняйте целые страницы, многоэкранные выбранные области или выделенный текст в чёткие PDF с настоящими кликабельными ссылками, чистой печатью с ластиком и локальным OCR WASM — без серверов и рекламы.</p>
+
+      <div class="hero-actions">
+        <a id="cws-cta" href="#plans" class="btn btn-primary" data-cws-placeholder="true" data-i18n="cta_store">Chrome Web Store (скоро)</a>
+        <a href="https://buy.polar.sh/polar_cl_kauReo1bdz47QM8y4HeGsu3ygPX1KNCpMlv0c03crfC" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="cta_pro">Купить ключ Pro (Polar)</a>
+        <a href="/ru/" data-lang-link="home" class="btn btn-secondary" data-i18n="cta_back">Все приложения VREEL</a>
+      </div>
+
+      <div class="compat-bar" data-i18n="compat_bar">Manifest V3 · Chrome · Thorium · Edge · Brave · Vivaldi · Opera · 0 серверов</div>
+    </section>
+
+    <section id="screenshots">
+      <h2 class="section-title" data-i18n="section_shots">Скриншоты</h2>
+      <div class="shots-grid">
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="/screenshots/linksnap_fullpage_dark.webp" alt="LinkSnap PDF захват всей страницы в PDF с кликабельными ссылками" data-i18n-alt="alt_shot_1" width="1440" height="810" loading="lazy" />
+          <figcaption data-i18n="shot_1">Захват всей страницы в PDF без потерь с кликабельными ссылками (тёмная тема)</figcaption>
+        </figure>
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="/screenshots/linksnap_area_dark.webp" alt="LinkSnap PDF многоэкранный выбор области и popup" data-i18n-alt="alt_shot_2" width="1440" height="810" loading="lazy" />
+          <figcaption data-i18n="shot_2">Многоэкранный выбор области с автоскроллом и удобное окно расширения</figcaption>
+        </figure>
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="/screenshots/linksnap_cleanprint_light.webp" alt="LinkSnap PDF чистая печать векторный PDF и ластик" data-i18n-alt="alt_shot_3" width="1440" height="810" loading="lazy" />
+          <figcaption data-i18n="shot_3">Чистая печать / векторный PDF с подписями URL, ластиком и Undo (светлая тема)</figcaption>
+        </figure>
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="/screenshots/linksnap_ocr_dark.webp" alt="LinkSnap PDF локальный OCR ссылок и 19 языков" data-i18n-alt="alt_shot_4" width="1440" height="810" loading="lazy" />
+          <figcaption data-i18n="shot_4">Экспериментальный офлайн OCR-поиск ссылок, 19 языков с RTL и приватность</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2 class="section-title" data-i18n="section_features">Ключевые возможности</h2>
+      <div class="feat-grid">
+        <article class="feat-card">
+          <h3 data-i18n="f1_t">Кликабельные ссылки в PDF</h3>
+          <p data-i18n="f1_d">Создаёт нативный PDF 1.4 с настоящими аннотациями /Link — каждая ссылка остаётся кликабельной. Доступны FlateDecode RGB без потерь и JPEG 96% / 88%.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="f2_t">Многоэкранный выбор области</h3>
+          <p data-i18n="f2_d">Протяните рамку на несколько экранов с автопрокруткой у краёв или колесом мыши. Бесшовная склейка кадров автоматически скрывает системный скроллбар.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="f3_t">Чистая печать, векторный PDF и ластик</h3>
+          <p data-i18n="f3_d">Превращает выделенный текст или выбранный блок страницы в чистый векторный PDF с картинками, подписями URL под ссылками, ластиком с отменой (Undo), HTML и Markdown.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="f4_t">Локальный OCR ссылок (Эксперимент)</h3>
+          <p data-i18n="f4_d">Бесплатный тумблер на встроенном Tesseract WASM (rus+eng) находит URL на фото, подсвечивает их цветом Warm Coral с удалением и Undo/Redo, не трогая DOM-ссылки.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="f5_t">Dark &amp; Light · 19 языков</h3>
+          <p data-i18n="f5_d">Темы Auto, Light и Dark синхронизируются между popup и предпросмотром. Перевод на 19 языков с автоопределением и поддержкой RTL для арабского.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="f6_t">100% локально и минимум прав</h3>
+          <p data-i18n="f6_d">Ноль серверов, ноль телеметрии, ноль рекламы и без разрешения &lt;all_urls&gt;. Только activeTab, scripting, storage, contextMenus и опциональная проверка лицензии Polar.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="use-cases">
+      <h2 class="section-title" data-i18n="section_usecases">Для каких задач подходит</h2>
+      <div class="feat-grid">
+        <article class="feat-card">
+          <h3 data-i18n="uc1_t">Архив статей, документации и чеков</h3>
+          <p data-i18n="uc1_d">Сохраняйте веб-страницы в чёткие визуальные PDF, где все ссылки остаются кликабельными в Chrome, Adobe Acrobat и Apple Preview.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="uc2_t">Чистая печать без рекламы</h3>
+          <p data-i18n="uc2_d">Убирайте лишние блоки, сайдбары и баннеры ластиком с отменой Undo, затем сохраняйте векторный PDF с подписями URL или Markdown (PRO).</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="uc3_t">Приватные панели и длинные страницы</h3>
+          <p data-i18n="uc3_d">Склеивайте многоэкранные фрагменты внутренних дашбордов и чеков на 100% локально в браузере — без облака и &lt;all_urls&gt;.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="specs">
+      <h2 class="section-title" data-i18n="section_specs">Технические характеристики и приватность</h2>
+      <div class="table-wrap">
+        <table class="spec-table">
+          <tbody>
+            <tr>
+              <th data-i18n="sp_plat_k">Манифест и браузеры</th>
+              <td data-i18n="sp_plat_v">Manifest V3 · Google Chrome, Thorium, Microsoft Edge, Brave, Vivaldi, Opera</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_ver_k">Версия</th>
+              <td>v0.1.0</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_cap_k">Режимы захвата</th>
+              <td data-i18n="sp_cap_v">Вся страница · Многоэкранная область (автоскролл и скрытие скроллбаров) · Чистая печать / выделенный текст или блок</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_pdf_k">Движок PDF и сжатие</th>
+              <td data-i18n="sp_pdf_v">Нативный PDF 1.4 с кликабельными аннотациями /Link · FlateDecode RGB без потерь, JPEG 96%, JPEG 88% · A4 или единый лист (PRO)</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_exp_k">Форматы экспорта</th>
+              <td data-i18n="sp_exp_v">Кликабельный PDF, векторный PDF чистой печати (с подписями URL), PNG, буфер обмена, HTML и Markdown (PRO)</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_ocr_k">Локальный движок OCR</th>
+              <td data-i18n="sp_ocr_v">Встроенный Tesseract.js (Apache-2.0) WASM с моделями rus+eng · подсветка Warm Coral и Undo/Redo (эксперимент, бесплатно)</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_perm_k">Необходимые права</th>
+              <td><code>activeTab</code>, <code>scripting</code>, <code>storage</code>, <code>contextMenus</code>, <code>https://api.polar.sh/*</code> <span data-i18n="sp_perm_note">(без &lt;all_urls&gt; и debugger)</span></td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_priv_k">Приватность и хранилище</th>
+              <td data-i18n="sp_priv_v">100% локально в chrome.storage.local и IndexedDB · 0 серверов, 0 телеметрии, 0 рекламы · внешний запрос только при активации ключа Pro</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_ui_k">Интерфейс и локализация</th>
+              <td data-i18n="sp_ui_v">Темы Auto, Light и Dark · 19 языков с поддержкой арабского RTL (EN, DE, ES, FR, IT, PT, RU, UK, PL, AR, ZH, JA, KO, CS, TR, NL, SV, ID, VI)</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_lic_k">Лицензия</th>
+              <td data-i18n="sp_lic_v">Бесплатно навсегда (5 кликабельных PDF/нед. + безлимитный PNG, Clean Print и OCR) · опциональный PRO (год или навсегда через Polar, до 3 устройств, 30 дней офлайн)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="plans">
+      <h2 class="section-title" data-i18n="section_plans">Free и PRO</h2>
+      <div class="plan-grid">
+        <div class="plan-card">
+          <span class="plan-tag" data-i18n="free_tag">Бесплатно навсегда</span>
+          <h3 data-i18n="free_title">LinkSnap Free</h3>
+          <ul class="plan-list">
+            <li data-i18n="free_1">5 бесплатных кликабельных A4 PDF в неделю</li>
+            <li data-i18n="free_2">Безлимитное сохранение PNG и копирование в буфер</li>
+            <li data-i18n="free_3">Полная чистая печать / векторный PDF с ластиком и экспортом HTML</li>
+            <li data-i18n="free_4">Бесплатный локальный OCR ссылок с фото (Эксперимент)</li>
+            <li data-i18n="free_5">Темы Dark / Light / Auto и 19 языков</li>
+          </ul>
+        </div>
+        <div class="plan-card pro">
+          <span class="plan-tag" data-i18n="pro_tag">Год или навсегда</span>
+          <h3 data-i18n="pro_title">LinkSnap PRO</h3>
+          <ul class="plan-list">
+            <li data-i18n="pro_1">Всё из версии Free</li>
+            <li data-i18n="pro_2">Безлимитные скрин-PDF с кликабельными ссылками</li>
+            <li data-i18n="pro_3">Один длинный лист PDF без разрывов A4</li>
+            <li data-i18n="pro_4">Копирование в Markdown в один клик со ссылками и картинками</li>
+            <li data-i18n="pro_5">Мгновенный ключ на 3 устройства через Polar (30 дней офлайн-грейса)</li>
+          </ul>
+          <a href="https://buy.polar.sh/polar_cl_kauReo1bdz47QM8y4HeGsu3ygPX1KNCpMlv0c03crfC" target="_blank" rel="noopener noreferrer" class="btn btn-primary plan-cta" data-i18n="pro_btn">Получить ключ Pro</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2 class="section-title" data-i18n="section_faq">Частые вопросы</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary data-i18n="q1">Отправляет ли LinkSnap PDF страницы или скриншоты на сервер?</summary>
+          <p data-i18n="a1">Нет. Захват, склейка, сборка PDF, чистая печать и экспериментальный OCR работают на 100% локально в браузере (chrome.storage.local и IndexedDB). Единственный внешний запрос выполняется при добровольной активации или проверке ключа Pro через api.polar.sh.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q2">Остаются ли ссылки кликабельными в готовом PDF?</summary>
+          <p data-i18n="a2">Да. Режимы «Вся страница» и «Выбранная область» переносят видимые DOM-ссылки в нативные аннотации PDF 1.4 /Link — они работают в Chrome, Adobe Acrobat и Apple Preview.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q3">Какие браузеры поддерживаются?</summary>
+          <p data-i18n="a3">LinkSnap PDF построен на Manifest V3 и работает в Chromium-браузерах: Google Chrome, Thorium, Microsoft Edge, Brave, Vivaldi и Opera.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q4">Как работает оплата Pro через Polar?</summary>
+          <p data-i18n="a4">Выберите годовой план или разовую покупку Lifetime на чекауте Polar (USD / EUR / PLN). Вы сразу получите ключ на 3 устройства с 30-дневным офлайн-грейсом.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q5">Как работает экспериментальный OCR ссылок с картинок?</summary>
+          <p data-i18n="a5">При включении тумблера в предпросмотре встроенный Tesseract WASM (rus+eng) локально сканирует изображения, находит URL, подсвечивает их цветом Warm Coral с возможностью удалить (Undo/Redo) и добавляет в PDF, не затрагивая существующие DOM-ссылки.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q6">Какие разрешения запрашивает расширение?</summary>
+          <p data-i18n="a6">Только минимальные: activeTab, scripting, storage, contextMenus и доступ к https://api.polar.sh/* (для опциональной активации Pro). Без &lt;all_urls&gt; и debugger.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q7">Что входит в LinkSnap Free и LinkSnap PRO?</summary>
+          <p data-i18n="a7">LinkSnap Free включает 5 кликабельных A4 PDF в неделю, безлимитное сохранение PNG и копирование в буфер, полную чистую печать / векторный PDF с ластиком и экспортом HTML, бесплатный локальный OCR ссылок (эксперимент), темы Dark/Light/Auto и 19 языков. LinkSnap PRO (год или навсегда через Polar, до 3 устройств с 30-дневным офлайн-грейсом) открывает безлимитные кликабельные PDF, единый бесшовный лист PDF без разрывов A4 и экспорт в Markdown в один клик.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q8">Чем LinkSnap PDF отличается от «Печать в PDF» в Chrome или обычных скриншотеров?</summary>
+          <p data-i18n="a8">«Печать в PDF» в Chrome часто ломает липкие шапки, тёмные темы и дашборды из-за стилей печати, а обычные скриншотеры сохраняют плоскую картинку без кликабельных ссылок. LinkSnap PDF сохраняет точный вид страницы и переносит видимые DOM-ссылки (и опциональные OCR-ссылки) в нативные аннотации PDF 1.4 /Link, а также включает векторный редактор чистой печати с ластиком и подписями URL — всё на 100% локально.</p>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <div class="social-bar">
+        <span class="social-label" data-i18n="sup_social_label">Обновления, devlog и сообщество</span>
+        <div class="social-links">
+          <a href="https://x.com/vreelst" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X @vreelst">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            <span>X</span>
+            <span class="social-handle">@vreelst</span>
+          </a>
+          <a href="https://www.threads.com/@vreelx" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Threads @vreelx">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg>
+            <span>Threads</span>
+            <span class="social-handle">@vreelx</span>
+          </a>
+          <a href="https://www.reddit.com/r/VREELStudio/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Reddit r/VREELStudio">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg>
+            <span>Reddit</span>
+            <span class="social-handle">r/VREELStudio</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div class="footer-row">
+      <span>© <span id="year">2026</span> VREEL Studio</span>
+      <div class="footer-links">
+        <a href="/ru/" data-lang-link="home" data-i18n="nav_home">Программы</a>
+        <a href="/ru/compressor.html" data-lang-link="compressor">VREEL Video Compressor</a>
+        <a href="/privacy-linksnap.html" data-i18n="nav_privacy">Политика</a>
+        <a href="mailto:vireelst@gmail.com">vireelst@gmail.com</a>
+      </div>
+    </div>
+    <p class="attribution" data-i18n="footer_note">LinkSnap PDF включает локальный движок Tesseract.js (Apache-2.0) и языковые модели (rus+eng) для опционального офлайн OCR-поиска ссылок.</p>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" onclick="if (event.target === this) closeLightbox()">
+    <button type="button" class="lightbox-close" aria-label="Close" onclick="closeLightbox()">×</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script>
+    const PAGE_LANG = "ru";
+    try { localStorage.setItem("vreel_lang", PAGE_LANG); } catch (_) {}
+
+    function openLightbox(fig) {
+      const img = fig.querySelector("img");
+      const cap = fig.querySelector("figcaption");
+      document.getElementById("lightbox-img").src = img.src;
+      document.getElementById("lightbox-img").alt = img.alt;
+      document.getElementById("lightbox-caption").textContent = cap ? cap.textContent : "";
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("open");
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLightbox();
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

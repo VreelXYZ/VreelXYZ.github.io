@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VREEL Studio — Szybkie, prywatne aplikacje dla Windows, Chrome &amp; Android</title>
+  <meta name="description" content="VREEL Studio tworzy szybkie, czyste, bezreklamowe i w 100% lokalne aplikacje dla Windows, przeglądarek Chromium i Android — w tym VREEL Video Compressor oraz LinkSnap PDF." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="VREEL Studio" />
+  <meta name="theme-color" content="#16191D" />
+  <link rel="canonical" href="https://vreel.xyz/pl/" />
+  <!-- HREFLANG_START -->
+  <link rel="alternate" hreflang="en" href="https://vreel.xyz/" />
+  <link rel="alternate" hreflang="de" href="https://vreel.xyz/de/" />
+  <link rel="alternate" hreflang="fr" href="https://vreel.xyz/fr/" />
+  <link rel="alternate" hreflang="pl" href="https://vreel.xyz/pl/" />
+  <link rel="alternate" hreflang="ru" href="https://vreel.xyz/ru/" />
+  <link rel="alternate" hreflang="x-default" href="https://vreel.xyz/" />
+  <!-- HREFLANG_END -->
+  <script>
+    if (window.location.protocol.startsWith("http") && /^\/pl\/index\.html$/i.test(window.location.pathname)) {
+      window.location.replace("/pl/" + window.location.search + window.location.hash);
+    }
+  </script>
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://vreel.xyz/llms.txt" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <!-- OG_LOCALES_START -->
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="ru_RU" />
+  <!-- OG_LOCALES_END -->
+  <meta property="og:site_name" content="VREEL Studio" />
+  <meta property="og:url" content="https://vreel.xyz/pl/" />
+  <meta property="og:title" content="VREEL Studio — Szybkie, prywatne aplikacje dla Windows, Chrome &amp; Android" />
+  <meta property="og:description" content="Minimalistyczne narzędzia bez reklam i zbędnych dodatków: VREEL Video Compressor dla Windows oraz LinkSnap PDF dla przeglądarek Chromium." />
+  <meta property="og:image" content="https://vreel.xyz/screenshots/main_dark.webp" />
+  <meta property="og:image:width" content="1440" />
+  <meta property="og:image:height" content="810" />
+  <meta property="og:image:alt" content="Podgląd aplikacji VREEL Studio w ciemnym motywie" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@vreelst" />
+  <meta name="twitter:title" content="VREEL Studio — Aplikacje dla Windows, Chrome &amp; Android" />
+  <meta name="twitter:description" content="Szybkie, prywatne i lekkie narzędzia dla Windows, przeglądarek Chromium i Android." />
+  <meta name="twitter:image" content="https://vreel.xyz/screenshots/main_dark.webp" />
+  <meta name="twitter:image:alt" content="Podgląd aplikacji VREEL Studio w ciemnym motywie" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://vreel.xyz/#organization",
+        "name": "VREEL Studio",
+        "alternateName": "VREEL",
+        "url": "https://vreel.xyz/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://vreel.xyz/studio-logo.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Niezależne studio oprogramowania tworzące szybkie, czyste, bezreklamowe i w 100% lokalne narzędzia dla Windows, przeglądarek Chromium i Android.",
+        "email": "vireelst@gmail.com",
+        "founder": {
+          "@type": "Person",
+          "name": "Vasyl Kolomiiets"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "PL"
+        },
+        "sameAs": [
+          "https://x.com/vreelst",
+          "https://www.threads.com/@vreelx",
+          "https://www.reddit.com/r/VREELStudio/"
+        ],
+        "knowsAbout": [
+          "Offline video compression",
+          "GPU video encoding",
+          "Video blur and watermark masking",
+          "Chromium Manifest V3 extensions",
+          "Clickable PDF generation",
+          "Local WASM OCR",
+          "Privacy-first desktop software"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://vreel.xyz/#website",
+        "name": "VREEL Studio",
+        "url": "https://vreel.xyz/",
+        "publisher": {
+          "@id": "https://vreel.xyz/#organization"
+        },
+        "inLanguage": [
+          "en",
+          "de",
+          "fr",
+          "pl",
+          "ru"
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://vreel.xyz/pl/#webpage",
+        "url": "https://vreel.xyz/pl/",
+        "name": "VREEL Studio — Szybkie, prywatne aplikacje dla Windows, Chrome & Android",
+        "description": "VREEL Studio tworzy szybkie, czyste, bezreklamowe i w 100% lokalne aplikacje dla Windows, przeglądarek Chromium i Android — w tym VREEL Video Compressor oraz LinkSnap PDF.",
+        "dateModified": "2026-12-24",
+        "inLanguage": "pl",
+        "isPartOf": {
+          "@id": "https://vreel.xyz/#website"
+        },
+        "about": {
+          "@id": "https://vreel.xyz/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://vreel.xyz/pl/#software-list"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://vreel.xyz/pl/#software-list",
+        "name": "Aplikacje VREEL Studio",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://vreel.xyz/pl/compressor.html#software",
+              "name": "VREEL Video Compressor",
+              "applicationCategory": "MultimediaApplication",
+              "operatingSystem": "Windows 10, Windows 11",
+              "softwareVersion": "1.4.3",
+              "url": "https://vreel.xyz/pl/compressor.html",
+              "downloadUrl": "https://apps.microsoft.com/detail/9P9SKXLPL5RM",
+              "description": "Szybki kompresor wideo offline dla Windows z akceleracją GPU (NVIDIA NVENC, AMD AMF, Intel QSV), prognozą rozmiaru pliku i wielostrefowym edytorem rozmycia.",
+              "author": {
+                "@id": "https://vreel.xyz/#organization"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "url": "https://apps.microsoft.com/detail/9P9SKXLPL5RM"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://vreel.xyz/pl/linksnap.html#software",
+              "name": "LinkSnap PDF",
+              "applicationCategory": "BrowserApplication",
+              "operatingSystem": "Windows, macOS, Linux (Chromium Browsers)",
+              "softwareVersion": "0.1.0",
+              "url": "https://vreel.xyz/pl/linksnap.html",
+              "description": "W 100% lokalne rozszerzenie Chromium Manifest V3 zapisujące całe strony lub obszary do PDF z klikalnymi linkami, Clean Print z gumką i lokalnym OCR WASM.",
+              "author": {
+                "@id": "https://vreel.xyz/#organization"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "url": "https://vreel.xyz/pl/linksnap.html#plans"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://vreel.xyz/pl/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Jakie aplikacje tworzy VREEL Studio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "VREEL Studio rozwija obecnie VREEL Video Compressor (kompresor wideo offline z akceleracją GPU i edytorem rozmycia dla Windows 10/11) oraz LinkSnap PDF (w 100% lokalne rozszerzenie Chromium MV3 do zapisywania stron w PDF z klikalnymi linkami). W planach są kolejne narzędzia dla Windows i Android."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy aplikacje VREEL Studio przetwarzają pliki lokalnie bez reklam?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tak. Obie aplikacje przetwarzają pliki i strony w 100% lokalnie na Twoim urządzeniu — bez reklam i znaków wodnych. LinkSnap PDF nie ma serwerów ani telemetrii (jedynie opcjonalna weryfikacja kluczy Pro przez Polar). VREEL Video Compressor zawiera lokalny silnik przetwarzania i może wysyłać wyłącznie anonimowe raporty awarii do Sentry w UE bez danych wideo i nazw plików."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy aplikacje VREEL Studio są darmowe?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tak. Zarówno VREEL Video Compressor, jak i LinkSnap PDF oferują rozbudowane wersje darmowe bez reklam i znaków wodnych. Opcjonalny PRO (rok lub dożywotnio) odblokowuje m.in. nielimitowaną kompresję wsadową przez Microsoft Store oraz nielimitowane klikalne PDF, ciągły arkusz PDF i eksport Markdown przez Polar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kto tworzy VREEL Studio i jak skontaktować się ze wsparciem?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "VREEL Studio tworzy Vasyl Kolomiiets w Polsce. W sprawach wsparcia, błędów i sugestii napisz na vireelst@gmail.com lub skontaktuj się przez X (@vreelst), Threads (@vreelx) lub Reddit (r/VREELStudio)."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #16191D;
+      --surface: #1F242B;
+      --surface-deep: #121519;
+      --btn: #282E37;
+      --btn-hover: #323A46;
+      --border: #2E3540;
+      --border-subtle: #262C35;
+      --text: #E8ECEF;
+      --muted: #9AA4B2;
+      --dim: #6B7482;
+      --accent: #5FB896;
+      --accent-hover: #70C7A6;
+      --accent-text: #0F1E18;
+      --accent-soft: #1E332D;
+      --teal: #7EB8C9;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(900px 420px at 50% -120px, rgba(95, 184, 150, 0.10), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, p, td, th, summary, .hero-badge { overflow-wrap: break-word; }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(22, 25, 29, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 70px;
+    }
+
+    .brand {
+      display: inline-flex;
+      flex-direction: column;
+      line-height: 1;
+      user-select: none;
+      flex-shrink: 0;
+    }
+
+    .brand-word {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-word .v { color: var(--accent); }
+
+    .brand-sub {
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.5px;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .nav-links a { white-space: nowrap; }
+    .nav-links a:hover { color: var(--text); }
+
+    .lang-toggle {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 9px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      gap: 2px;
+      flex-shrink: 0;
+    }
+
+    .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 8px;
+      border-radius: 6px;
+      text-decoration: none;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn:hover { color: var(--text); }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 68px 0 42px;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(95, 184, 150, 0.35);
+      color: var(--accent-hover);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      max-width: 100%;
+    }
+
+    .hero h1 {
+      margin: 0 auto 14px;
+      max-width: 720px;
+      font-size: clamp(30px, 5vw, 48px);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+    }
+
+    .hero p {
+      margin: 0 auto 28px;
+      max-width: 600px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      border: 0;
+      cursor: pointer;
+      max-width: 100%;
+      text-align: center;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:active { transform: translateY(1px); }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .btn-primary:hover { background: var(--accent-hover); }
+
+    .btn-secondary {
+      background: var(--btn);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover { background: var(--btn-hover); }
+
+    .btn-coral {
+      background: #E08A5A;
+      color: #1A120D;
+    }
+
+    .btn-coral:hover { background: #E89C71; }
+
+    /* Sections */
+    section { padding: 28px 0; }
+
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin: 0 0 16px;
+    }
+
+    /* Apps Grid */
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card.card-coral {
+      border-color: rgba(224, 138, 90, 0.28);
+    }
+
+    .app-head {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .app-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 15px;
+      flex-shrink: 0;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .app-meta { min-width: 0; }
+
+    .app-meta h3 {
+      margin: 0 0 4px;
+      font-size: 22px;
+      line-height: 1.2;
+    }
+
+    .app-platform {
+      display: inline-block;
+      font-size: 12px;
+      color: var(--teal);
+      font-weight: 600;
+    }
+
+    .app-platform.coral {
+      color: #E08A5A;
+    }
+
+    .app-desc {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 22px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .features li {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text);
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 8px;
+      max-width: 100%;
+    }
+
+    .app-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: auto;
+    }
+
+    .card-soon {
+      grid-column: 1 / -1;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      background: linear-gradient(160deg, rgba(31, 36, 43, 0.72), rgba(18, 21, 25, 0.72));
+      border-style: dashed;
+      border-color: var(--border);
+    }
+
+    .soon-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .soon-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    /* Comparison Table */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+    }
+
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 600px;
+      font-size: 14px;
+    }
+
+    .compare-table th,
+    .compare-table td {
+      padding: 13px 18px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .compare-table thead th {
+      background: var(--surface-deep);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .compare-table tbody th {
+      color: var(--text);
+      font-weight: 600;
+      width: 22%;
+      white-space: nowrap;
+    }
+
+    .compare-table tbody td {
+      color: var(--muted);
+      width: 39%;
+    }
+
+    .compare-table tbody tr:last-child th,
+    .compare-table tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    /* Screenshots Gallery */
+    .shots-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .shot-card {
+      margin: 0;
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: zoom-in;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .shot-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(95, 184, 150, 0.55);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .shot-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: var(--surface-deep);
+    }
+
+    .shot-card figcaption {
+      padding: 12px 15px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    details.faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 14px 18px;
+    }
+
+    details.faq-item summary {
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: "+";
+      color: var(--accent);
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    details.faq-item[open] summary::after { content: "−"; }
+
+    details.faq-item p {
+      margin: 10px 0 2px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: rgba(10, 12, 15, 0.88);
+      backdrop-filter: blur(8px);
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox-inner {
+      position: relative;
+      max-width: min(1240px, 95vw);
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .lightbox-inner img {
+      max-width: 100%;
+      max-height: 82vh;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    }
+
+    .lightbox-caption {
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .lightbox-close {
+      position: fixed;
+      top: 18px;
+      right: 22px;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .lightbox-close:hover { background: var(--btn-hover); }
+
+    .card-soon h3 {
+      margin: 0 0 8px;
+      font-size: 19px;
+    }
+
+    .card-soon p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Support */
+    .support-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+    }
+
+    .support-info { min-width: 0; }
+
+    .support-info h3 {
+      margin: 0 0 6px;
+      font-size: 20px;
+    }
+
+    .support-info p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .email-pill {
+      display: inline-block;
+      margin-top: 10px;
+      font-family: Consolas, ui-monospace, monospace;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--accent-hover);
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+
+    .support-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .social-bar {
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 18px 26px;
+    }
+
+    .social-label {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 13.5px;
+      font-weight: 600;
+      max-width: 100%;
+      transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+    }
+
+    .social-btn:hover {
+      background: var(--btn);
+      border-color: rgba(95, 184, 150, 0.55);
+      color: var(--accent-hover);
+    }
+
+    .social-btn svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .social-handle {
+      color: var(--muted);
+      font-weight: 500;
+      font-size: 12.5px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 40px;
+      padding: 26px 0 42px;
+      border-top: 1px solid var(--border-subtle);
+      color: var(--dim);
+      font-size: 13px;
+    }
+
+    .footer-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a:hover { color: var(--text); }
+
+    .attribution {
+      font-size: 12px;
+      color: var(--dim);
+      margin: 0;
+    }
+
+    @media (max-width: 880px) {
+      .nav-links { display: none; }
+    }
+
+    @media (max-width: 780px) {
+      .apps-grid { grid-template-columns: 1fr; }
+      .shots-grid { grid-template-columns: 1fr; }
+      .hero { padding: 48px 0 28px; }
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 0 16px; }
+      .card { padding: 20px; }
+      .support-card { padding: 20px; }
+      .social-bar { padding: 16px 20px; }
+      .lang-btn { padding: 4px 7px; font-size: 11px; }
+      .hero-badge { font-size: 11.5px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand" aria-label="VREEL Studio">
+        <span class="brand-word"><span class="v">V</span>REEL</span>
+        <span class="brand-sub" aria-hidden="true"><span>S</span><span>T</span><span>U</span><span>D</span><span>I</span><span>O</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#apps" data-i18n="nav_apps">Programy</a>
+        <a href="#screenshots" data-i18n="nav_shots">Zrzuty</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        <a href="#support" data-i18n="nav_support">Wsparcie</a>
+        <a href="/privacy.html" data-i18n="nav_privacy">Prywatność</a>
+      </nav>
+
+      <!-- LANG_TOGGLE_START -->
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <a class="lang-btn" href="/" hreflang="en">EN</a>
+        <a class="lang-btn" href="/de/" hreflang="de">DE</a>
+        <a class="lang-btn" href="/fr/" hreflang="fr">FR</a>
+        <a class="lang-btn active" href="/pl/" hreflang="pl" aria-current="page">PL</a>
+        <a class="lang-btn" href="/ru/" hreflang="ru">RU</a>
+      </div>
+      <!-- LANG_TOGGLE_END -->
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="hero-badge" data-i18n="hero_badge">Windows, Chrome &amp; Android · Bez reklam</div>
+      <h1 data-i18n="hero_title">Wygodne i szybkie aplikacje dla Windows, przeglądarki i Android</h1>
+      <p data-i18n="hero_desc">Minimalistyczne narzędzia VREEL Studio: szybkie, prywatne i przejrzyste — bez reklam i zbędnego bałaganu.</p>
+      <div class="hero-actions">
+        <a href="#apps" class="btn btn-primary" data-i18n="hero_cta_apps">Zobacz programy</a>
+        <a href="#support" class="btn btn-secondary" data-i18n="hero_cta_support">Kontakt ze wsparciem</a>
+      </div>
+    </section>
+
+    <section id="apps">
+      <h2 class="section-title" data-i18n="section_apps">Programy</h2>
+      <div class="apps-grid">
+        <!-- Featured App: VREEL Video Compressor -->
+        <article class="card">
+          <div class="app-head">
+            <img src="/logo.png" alt="Ikona VREEL Video Compressor" data-i18n-alt="alt_comp_icon" width="64" height="64" class="app-icon" />
+            <div class="app-meta">
+              <h3>VREEL Video Compressor</h3>
+              <span class="app-platform" data-i18n="comp_platform">Windows 10 / 11 · Microsoft Store</span>
+            </div>
+          </div>
+
+          <p class="app-desc" data-i18n="comp_desc">Szybka wsadowa kompresja wideo ze sprzętowym przyspieszeniem GPU oraz wbudowanym edytorem wielostrefowego rozmycia w wybranych przedziałach czasu.</p>
+
+          <ul class="features">
+            <li data-i18n="f_gpu">GPU: NVENC · QSV · AMF</li>
+            <li data-i18n="f_blur">Inteligentne rozmycie i lasso</li>
+            <li data-i18n="f_time">Strefy czasowe maskowania</li>
+            <li data-i18n="f_queue">Płynna kolejka 100+ wideo</li>
+            <li data-i18n="f_forecast">Szybka prognoza rozmiaru</li>
+            <li data-i18n="f_mp3">Ekstrakcja MP3 · faststart MP4</li>
+            <li data-i18n="f_themes">Motywy Dark &amp; Light · 19 języków</li>
+          </ul>
+
+          <div class="app-actions">
+            <a href="https://apps.microsoft.com/detail/9P9SKXLPL5RM" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="comp_btn_primary">Pobierz z Microsoft Store</a>
+            <a href="/pl/compressor.html" data-lang-link="compressor" class="btn btn-secondary" data-i18n="comp_btn_details">Szczegóły i FAQ</a>
+          </div>
+        </article>
+
+        <!-- Featured App: LinkSnap PDF -->
+        <article class="card card-coral">
+          <div class="app-head">
+            <img src="/linksnap-logo.png" alt="Ikona LinkSnap PDF" data-i18n-alt="alt_ls_icon" width="64" height="64" class="app-icon" />
+            <div class="app-meta">
+              <h3>LinkSnap PDF</h3>
+              <span class="app-platform coral" data-i18n="ls_platform">Chrome · Edge · Brave · Vivaldi · Opera (MV3)</span>
+            </div>
+          </div>
+
+          <p class="app-desc" data-i18n="ls_desc">Zapisuj całe strony, wieloekranowe obszary lub wybrany tekst w ostre pliki PDF z aktywnymi linkami, czystym wydrukiem z gumką i lokalnym OCR — w 100% w przeglądarce.</p>
+
+          <ul class="features">
+            <li data-i18n="ls_f1">Klikalne linki w PDF</li>
+            <li data-i18n="ls_f2">Cała strona i obszar</li>
+            <li data-i18n="ls_f3">Czysty wydruk i gumka</li>
+            <li data-i18n="ls_f4">Lokalny OCR (WASM)</li>
+            <li data-i18n="ls_f5">Bezstratny PDF i PNG</li>
+            <li data-i18n="ls_f6">100% lokalnie · 0 serwerów</li>
+            <li data-i18n="ls_f7">Dark &amp; Light · 19 języków</li>
+          </ul>
+
+          <div class="app-actions">
+            <a href="/pl/linksnap.html" data-lang-link="linksnap" class="btn btn-coral" data-i18n="ls_btn_details">Szczegóły i FAQ</a>
+            <a href="https://buy.polar.sh/polar_cl_kauReo1bdz47QM8y4HeGsu3ygPX1KNCpMlv0c03crfC" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="ls_btn_pro">Kup licencję Pro</a>
+          </div>
+        </article>
+
+        <!-- Placeholder Card for Future Apps -->
+        <article class="card card-soon">
+          <div class="soon-body">
+            <span class="soon-tag" data-i18n="soon_tag">Windows · Android · Wkrótce</span>
+            <h3 data-i18n="soon_title">Kolejne aplikacje VREEL</h3>
+            <p data-i18n="soon_desc">W przygotowaniu są następne narzędzia dla Windows i Android — każde z własną stroną, zrzutami ekranu i spójnym stylem VREEL Studio.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="overview">
+      <h2 class="section-title" data-i18n="section_overview">Szybkie porównanie</h2>
+      <div class="table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th data-i18n="ov_col_feature">Parametr</th>
+              <th>VREEL Video Compressor</th>
+              <th>LinkSnap PDF</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th data-i18n="ov_r_platform">Platforma</th>
+              <td data-i18n="ov_comp_platform">Windows 10 / 11 (x64) · Microsoft Store / winget</td>
+              <td data-i18n="ov_ls_platform">Chrome, Thorium, Edge, Brave, Vivaldi, Opera (MV3)</td>
+            </tr>
+            <tr>
+              <th data-i18n="ov_r_core">Główna funkcja</th>
+              <td data-i18n="ov_comp_core">Kompresja wideo offline GPU (16 formatów), ekstrakcja MP3, wielostrefowy edytor rozmycia</td>
+              <td data-i18n="ov_ls_core">Zapis całej strony i obszaru do PDF 1.4 z klikalnymi linkami, Clean Print + gumka, lokalny OCR</td>
+            </tr>
+            <tr>
+              <th data-i18n="ov_r_privacy">Prywatność / przetwarzanie</th>
+              <td data-i18n="ov_comp_privacy">100% lokalne przetwarzanie plików; wbudowany FFmpeg; brak reklam i chmury</td>
+              <td data-i18n="ov_ls_privacy">100% lokalnie w przeglądarce; 0 serwerów, 0 telemetrii, 0 reklam; minimalne uprawnienia MV3</td>
+            </tr>
+            <tr>
+              <th data-i18n="ov_r_lang">Języki i motywy</th>
+              <td data-i18n="ov_comp_lang">19 języków · Dark Sage i Light Sage</td>
+              <td data-i18n="ov_ls_lang">19 języków (z obsługą RTL dla arabskiego) · Dark, Light i Auto</td>
+            </tr>
+            <tr>
+              <th data-i18n="ov_r_license">Licencja</th>
+              <td data-i18n="ov_comp_license">Darmowa na zawsze (pojedyncze wideo + pełny edytor rozmycia) + opcjonalny PRO (rok / dożywotnio przez Microsoft Store)</td>
+              <td data-i18n="ov_ls_license">Darmowa na zawsze (5 klikalnych PDF/tydz. + nielimitowany PNG/Clean Print/OCR) + opcjonalny PRO (rok / dożywotnio przez Polar)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="screenshots">
+      <h2 class="section-title" data-i18n="section_shots">Zrzuty ekranu</h2>
+      <div class="shots-grid">
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="/screenshots/main_dark.webp" alt="VREEL Video Compressor motyw ciemny" data-i18n-alt="alt_shot_1" width="1440" height="810" loading="lazy" />
+          <figcaption data-i18n="shot_1">Kompresja wsadowa z natychmiastową prognozą rozmiaru (motyw ciemny)</figcaption>
+        </figure>
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="/screenshots/main_light.webp" alt="VREEL Video Compressor motyw jasny" data-i18n-alt="alt_shot_2" width="1440" height="810" loading="lazy" />
+          <figcaption data-i18n="shot_2">Przejrzysty motyw Light Sage z postępem w czasie rzeczywistym i rozmyciem</figcaption>
+        </figure>
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="/screenshots/blur_editor.webp" alt="Wielostrefowy edytor rozmycia VREEL" data-i18n-alt="alt_shot_3" width="1440" height="810" loading="lazy" />
+          <figcaption data-i18n="shot_3">Precyzyjny edytor rozmycia: inteligentny tryb, lasso i strefy na osi czasu</figcaption>
+        </figure>
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="/screenshots/settings.webp" alt="Ustawienia VREEL Video Compressor" data-i18n-alt="alt_shot_4" width="1440" height="810" loading="lazy" />
+          <figcaption data-i18n="shot_4">Akceleracja GPU, 19 języków oraz przełącznik motywu ciemnego i jasnego</figcaption>
+        </figure>
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="/screenshots/linksnap_fullpage_dark.webp" alt="LinkSnap PDF cała strona do PDF z klikalnymi linkami" data-i18n-alt="alt_shot_ls_1" width="1440" height="810" loading="lazy" />
+          <figcaption data-i18n="shot_ls_1">LinkSnap PDF: zapis całej strony do PDF z klikalnymi linkami</figcaption>
+        </figure>
+        <figure class="shot-card" onclick="openLightbox(this)">
+          <img src="/screenshots/linksnap_cleanprint_light.webp" alt="LinkSnap PDF Clean Print motyw jasny" data-i18n-alt="alt_shot_ls_2" width="1440" height="810" loading="lazy" />
+          <figcaption data-i18n="shot_ls_2">LinkSnap PDF: czysty wydruk, PDF wektorowy z podpisami URL i gumka</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2 class="section-title" data-i18n="section_faq">FAQ</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary data-i18n="faq_q1">Jakie aplikacje tworzy VREEL Studio?</summary>
+          <p data-i18n="faq_a1">VREEL Studio rozwija obecnie VREEL Video Compressor (kompresor wideo offline z akceleracją GPU i edytorem rozmycia dla Windows 10/11) oraz LinkSnap PDF (w 100% lokalne rozszerzenie Chromium MV3 do zapisywania stron w PDF z klikalnymi linkami). W planach są kolejne narzędzia dla Windows i Android.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq_q2">Czy aplikacje VREEL Studio przetwarzają pliki lokalnie bez reklam?</summary>
+          <p data-i18n="faq_a2">Tak. Obie aplikacje przetwarzają pliki i strony w 100% lokalnie na Twoim urządzeniu — bez reklam i znaków wodnych. LinkSnap PDF nie ma serwerów ani telemetrii (jedynie opcjonalna weryfikacja kluczy Pro przez Polar). VREEL Video Compressor zawiera lokalny silnik przetwarzania i może wysyłać wyłącznie anonimowe raporty awarii do Sentry w UE bez danych wideo i nazw plików.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq_q3">Czy aplikacje VREEL Studio są darmowe?</summary>
+          <p data-i18n="faq_a3">Tak. Zarówno VREEL Video Compressor, jak i LinkSnap PDF oferują rozbudowane wersje darmowe bez reklam i znaków wodnych. Opcjonalny PRO (rok lub dożywotnio) odblokowuje m.in. nielimitowaną kompresję wsadową przez Microsoft Store oraz nielimitowane klikalne PDF, ciągły arkusz PDF i eksport Markdown przez Polar.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq_q4">Kto tworzy VREEL Studio i jak skontaktować się ze wsparciem?</summary>
+          <p data-i18n="faq_a4">VREEL Studio tworzy Vasyl Kolomiiets w Polsce. W sprawach wsparcia, błędów i sugestii napisz na vireelst@gmail.com lub skontaktuj się przez X (@vreelst), Threads (@vreelx) lub Reddit (r/VREELStudio).</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2 class="section-title" data-i18n="section_support">Wsparcie</h2>
+      <div class="support-card">
+        <div class="support-info">
+          <h3 data-i18n="sup_title">Pytania, sugestie lub znalazłeś błąd?</h3>
+          <p data-i18n="sup_desc">Napisz bezpośrednio na e-mail — odpowiadamy osobiście, bez botów i kolejek zgłoszeń.</p>
+          <span class="email-pill" id="support-email">vireelst@gmail.com</span>
+        </div>
+        <div class="support-actions">
+          <a href="mailto:vireelst@gmail.com" class="btn btn-primary" data-i18n="sup_btn_write">Napisz e-mail</a>
+          <button id="btn-copy" type="button" class="btn btn-secondary" onclick="copyEmail()" data-i18n="sup_btn_copy">Kopiuj e-mail</button>
+        </div>
+      </div>
+      <div class="social-bar">
+        <span class="social-label" data-i18n="sup_social_label">Aktualności, devlog i społeczność</span>
+        <div class="social-links">
+          <a href="https://x.com/vreelst" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X @vreelst">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            <span>X</span>
+            <span class="social-handle">@vreelst</span>
+          </a>
+          <a href="https://www.threads.com/@vreelx" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Threads @vreelx">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg>
+            <span>Threads</span>
+            <span class="social-handle">@vreelx</span>
+          </a>
+          <a href="https://www.reddit.com/r/VREELStudio/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Reddit r/VREELStudio">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg>
+            <span>Reddit</span>
+            <span class="social-handle">r/VREELStudio</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div class="footer-row">
+      <span>© <span id="year">2026</span> VREEL Studio</span>
+      <div class="footer-links">
+        <a href="/pl/compressor.html" data-lang-link="compressor">VREEL Video Compressor</a>
+        <a href="/pl/linksnap.html" data-lang-link="linksnap">LinkSnap PDF</a>
+        <a href="/privacy.html" data-i18n="nav_privacy">Prywatność</a>
+        <a href="mailto:vireelst@gmail.com">vireelst@gmail.com</a>
+      </div>
+    </div>
+    <p class="attribution" data-i18n="footer_ffmpeg">VREEL Compressor korzysta z zewnętrznego pliku wykonywalnego FFmpeg (licencja GPLv3) do lokalnego przetwarzania multimediów na urządzeniu użytkownika.</p>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" onclick="if (event.target === this) closeLightbox()">
+    <button type="button" class="lightbox-close" aria-label="Close" onclick="closeLightbox()">×</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script>
+    const PAGE_LANG = "pl";
+    const EMAIL = "vireelst@gmail.com";
+    const COPY_LABEL = "Kopiuj e-mail";
+    const COPIED_LABEL = "Skopiowano!";
+    try { localStorage.setItem("vreel_lang", PAGE_LANG); } catch (_) {}
+
+    function openLightbox(fig) {
+      const img = fig.querySelector("img");
+      const cap = fig.querySelector("figcaption");
+      document.getElementById("lightbox-img").src = img.src;
+      document.getElementById("lightbox-img").alt = img.alt;
+      document.getElementById("lightbox-caption").textContent = cap ? cap.textContent : "";
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("open");
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLightbox();
+    });
+
+    function copyEmail() {
+      const btn = document.getElementById("btn-copy");
+      const done = () => {
+        btn.textContent = COPIED_LABEL;
+        setTimeout(() => { btn.textContent = COPY_LABEL; }, 1800);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(EMAIL).then(done).catch(() => {});
+      } else {
+        const inp = document.createElement("input");
+        inp.value = EMAIL;
+        document.body.appendChild(inp);
+        inp.select();
+        document.execCommand("copy");
+        document.body.removeChild(inp);
+        done();
+      }
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

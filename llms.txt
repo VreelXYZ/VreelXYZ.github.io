@@ -7,15 +7,22 @@
 - [VREEL Video Compressor](https://vreel.xyz/compressor.html): Offline Windows 10/11 (x64) batch video compressor and multi-zone timeline blur editor with hardware GPU acceleration (NVIDIA NVENC, AMD AMF, Intel QSV), instant file size forecast, 16 input video formats, MP3 extraction, and 19 UI languages. Free + optional PRO (1-Year or Lifetime) via Microsoft Store (`9P9SKXLPL5RM`, `winget install 9P9SKXLPL5RM`).
 - [LinkSnap PDF](https://vreel.xyz/linksnap.html): 100% local Chromium Manifest V3 extension (Chrome, Thorium, Edge, Brave, Vivaldi, Opera) that captures full webpages or multi-screen selected areas into native PDF 1.4 with real clickable `/Link` annotations, Clean Print vector PDF with Smart Eraser and URL footnotes, and offline Tesseract WASM OCR (`rus+eng`). Zero servers, zero telemetry, zero ads, 19 languages.
 
+## Localized Editions (Static SEO Pages)
+
+- English (default): [Home](https://vreel.xyz/) · [Video Compressor](https://vreel.xyz/compressor.html) · [LinkSnap PDF](https://vreel.xyz/linksnap.html)
+- Deutsch (`de`): [Startseite](https://vreel.xyz/de/) · [Video Compressor](https://vreel.xyz/de/compressor.html) · [LinkSnap PDF](https://vreel.xyz/de/linksnap.html)
+- Français (`fr`): [Accueil](https://vreel.xyz/fr/) · [Video Compressor](https://vreel.xyz/fr/compressor.html) · [LinkSnap PDF](https://vreel.xyz/fr/linksnap.html)
+- Polski (`pl`): [Strona główna](https://vreel.xyz/pl/) · [Video Compressor](https://vreel.xyz/pl/compressor.html) · [LinkSnap PDF](https://vreel.xyz/pl/linksnap.html)
+- Русский (`ru`): [Главная](https://vreel.xyz/ru/) · [Video Compressor](https://vreel.xyz/ru/compressor.html) · [LinkSnap PDF](https://vreel.xyz/ru/linksnap.html)
+
 ## Full Technical Reference
 
 - [llms-full.txt](https://vreel.xyz/llms-full.txt): Complete factual technical specifications, feature matrices, supported formats, permissions, Free vs. PRO tiers, use cases, and FAQs for both VREEL Video Compressor and LinkSnap PDF.
 
 ## Legal, Privacy & Support
 
-- [VREEL Studio Homepage](https://vreel.xyz/): Overview of all VREEL Studio apps, screenshots, and support.
-- [Privacy Policy (Desktop Apps / Studio Hub)](https://vreel.xyz/privacy.html): Local processing details, anonymous EU Sentry crash reporting for desktop apps, and GDPR/RODO controller information.
-- [Privacy Policy (LinkSnap PDF)](https://vreel.xyz/privacy-linksnap.html): Zero-server, zero-telemetry extension policy, minimal MV3 permissions, and optional Polar license validation details.
+- [Privacy Policy (Desktop Apps / Studio Hub)](https://vreel.xyz/privacy.html): Local processing details, anonymous EU Sentry crash reporting for desktop apps, and GDPR/RODO controller information (EN/DE/FR/PL/RU).
+- [Privacy Policy (LinkSnap PDF)](https://vreel.xyz/privacy-linksnap.html): Zero-server, zero-telemetry extension policy, minimal MV3 permissions, and optional Polar license validation details (EN/DE/FR/PL/RU).
 - Email support: vireelst@gmail.com
 - X (Twitter): https://x.com/vreelst
 - Threads: https://www.threads.com/@vreelx

@@ -6,10 +6,10 @@
   <title>Privacy Policy — VREEL Studio</title>
   <meta name="description" content="Privacy policies for VREEL Studio applications, including VREEL Compressor (desktop) and links to separate app-specific policies such as LinkSnap PDF." />
   <link rel="canonical" href="https://vreel.xyz/privacy.html" />
-  <link rel="icon" type="image/x-icon" href="favicon.ico" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <style>
     :root {
       --bg: #16191D;
@@ -34,6 +34,7 @@
     }
     a { color: var(--accent-hover); text-decoration: none; }
     a:hover { text-decoration: underline; }
+    h1, h2, p, li { overflow-wrap: break-word; }
     .container {
       max-width: 780px;
       margin: 0 auto;
@@ -47,12 +48,16 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 12px;
       height: 66px;
     }
     .back {
       color: var(--muted);
       font-size: 14px;
       font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .back:hover { color: var(--text); text-decoration: none; }
     .lang-toggle {
@@ -62,6 +67,7 @@
       background: var(--surface-deep);
       border: 1px solid var(--border);
       gap: 2px;
+      flex-shrink: 0;
     }
     .lang-btn {
       border: 0;
@@ -70,7 +76,7 @@
       font-family: inherit;
       font-size: 12px;
       font-weight: 700;
-      padding: 5px 10px;
+      padding: 5px 8px;
       border-radius: 6px;
       cursor: pointer;
     }
@@ -128,6 +134,7 @@
       font-size: 13.5px;
       font-weight: 600;
       color: var(--text);
+      max-width: 100%;
     }
     .app-pill:hover {
       border-color: var(--coral);
@@ -138,6 +145,7 @@
       height: 8px;
       border-radius: 999px;
       background: var(--coral);
+      flex-shrink: 0;
     }
     h2 {
       margin: 24px 0 8px;
@@ -153,14 +161,22 @@
       padding-left: 20px;
       margin: 0 0 12px;
     }
+    @media (max-width: 480px) {
+      .container { padding: 0 16px; }
+      .card { padding: 22px; }
+      .back { font-size: 13px; }
+      .lang-btn { padding: 4px 7px; font-size: 11px; }
+    }
   </style>
 </head>
 <body>
   <header>
     <div class="container nav">
-      <a href="/" class="back" data-i18n="back">← Back to VREEL</a>
+      <a id="back-link" href="/" class="back" data-i18n="back">← Back to VREEL</a>
       <div class="lang-toggle" role="group" aria-label="Language">
         <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
+        <button id="btn-de" class="lang-btn" type="button" onclick="setLang('de')">DE</button>
+        <button id="btn-fr" class="lang-btn" type="button" onclick="setLang('fr')">FR</button>
         <button id="btn-pl" class="lang-btn" type="button" onclick="setLang('pl')">PL</button>
         <button id="btn-ru" class="lang-btn" type="button" onclick="setLang('ru')">RU</button>
       </div>
@@ -175,7 +191,7 @@
       <div class="apps-box">
         <div class="apps-box-title" data-i18n="apps_title">App-Specific Privacy Policies</div>
         <div class="apps-links">
-          <a href="privacy-linksnap.html" class="app-pill">
+          <a href="/privacy-linksnap.html" class="app-pill">
             <span class="dot" aria-hidden="true"></span>
             <span data-i18n="pill_linksnap">LinkSnap PDF (Browser Extension) →</span>
           </a>
@@ -204,28 +220,10 @@
   </main>
 
   <script>
+    const SUPPORTED = ["en", "de", "fr", "pl", "ru"];
     const I18N = {
-      ru: {
-        back: "← На главную VREEL",
-        title: "Политика конфиденциальности",
-        updated: "Последнее обновление: 23 декабря 2026",
-        apps_title: "Отдельные политики продуктов",
-        pill_linksnap: "LinkSnap PDF (расширение для браузера) →",
-        h1: "1. Локальная обработка файлов (настольные приложения)",
-        p1: "Настольные приложения VREEL Studio (включая VREEL Compressor) обрабатывают ваши видео- и аудиофайлы исключительно локально на вашем компьютере. Медиафайлы не загружаются на внешние серверы и не передаются третьим лицам.",
-        h2: "2. Какие данные хранятся",
-        l1: "Настройки интерфейса (язык, качество сжатия, разрешение, выбранный кодек, папка сохранения) сохраняются локально на вашем устройстве.",
-        l2: "Временные файлы масок размытия создаются на время обработки видео и автоматически удаляются после завершения задачи или закрытия программы.",
-        h3: "3. Анонимные отчёты об ошибках и диагностика",
-        p3: "Для исправления ошибок и повышения стабильности настольное приложение (VREEL Compressor) может отправлять анонимные отчёты о сбоях и базовые технические события (например, открытие разделов меню) в сервис Sentry (серверы в ЕС, Германия). Персональные данные, ваши видеофайлы, их имена и содержимое не собираются и не передаются.",
-        h4: "4. Персональные данные и поддержка",
-        p4: "Мы не собираем, не продаём и не передаём ваши персональные данные. Если вы добровольно пишете в службу поддержки по электронной почте, ваш адрес и сообщение используются только для ответа на ваш запрос.",
-        h5: "5. Администратор данных и контакты",
-        controller: "Администратор данных (разработчик): Vasyl Kolomiiets (VaKo / VREEL Studio), Польша • NIP: 8943265294 • REGON: 542312040.",
-        p5: "По всем вопросам конфиденциальности и поддержки пишите на:"
-      },
       en: {
-        back: "← Back to VREEL",
+        back: "← VREEL",
         title: "Privacy Policy",
         updated: "Last updated: December 23, 2026",
         apps_title: "App-Specific Privacy Policies",
@@ -243,8 +241,46 @@
         controller: "Data Controller (Developer): Vasyl Kolomiiets (VaKo / VREEL Studio), Poland • NIP: 8943265294 • REGON: 542312040.",
         p5: "For privacy or support inquiries, please email:"
       },
+      de: {
+        back: "← VREEL",
+        title: "Datenschutzerklärung",
+        updated: "Zuletzt aktualisiert: 23. Dezember 2026",
+        apps_title: "Produktspezifische Richtlinien",
+        pill_linksnap: "LinkSnap PDF (Browser-Erweiterung) →",
+        h1: "1. Lokale Dateiverarbeitung (Desktop-Apps)",
+        p1: "Desktop-Anwendungen von VREEL Studio (einschließlich VREEL Compressor) verarbeiten Ihre Video- und Audiodateien ausschließlich lokal auf Ihrem Computer. Mediendateien werden niemals auf externe Server hochgeladen oder an Dritte weitergegeben.",
+        h2: "2. Lokal gespeicherte Daten",
+        l1: "App-Einstellungen (Sprache, Komprimierungsqualität, Auflösung, Encoder, Ausgabeordner) werden lokal auf Ihrem Gerät gespeichert.",
+        l2: "Temporäre Dateien für Unschärfe-Masken entstehen nur während der Verarbeitung und werden nach Abschluss oder beim Schließen der App automatisch gelöscht.",
+        h3: "3. Anonyme Absturzberichte & Diagnose",
+        p3: "Zur Fehlerbehebung und Stabilitätsverbesserung kann unsere Desktop-App (VREEL Compressor) anonyme Absturzberichte und einfache nicht-personenbezogene Diagnoseereignisse (z. B. das Öffnen von Menüs) an Sentry (Server in der EU, Deutschland) senden. Personenbezogene Daten, Videodateien, Dateinamen oder Dateiinhalte werden nicht erhoben oder übermittelt.",
+        h4: "4. Personenbezogene Daten & Support",
+        p4: "Wir erheben, verkaufen oder teilen keine personenbezogenen Daten. Wenn Sie sich freiwillig per E-Mail an den Support wenden, werden Ihre Adresse und Nachricht ausschließlich zur Beantwortung Ihrer Anfrage verwendet.",
+        h5: "5. Verantwortlicher & Kontakt",
+        controller: "Verantwortlicher (Entwickler): Vasyl Kolomiiets (VaKo / VREEL Studio), Polen • NIP: 8943265294 • REGON: 542312040.",
+        p5: "Bei Fragen zu Datenschutz oder Support schreiben Sie an:"
+      },
+      fr: {
+        back: "← VREEL",
+        title: "Politique de confidentialité",
+        updated: "Dernière mise à jour : 23 décembre 2026",
+        apps_title: "Politiques spécifiques par produit",
+        pill_linksnap: "LinkSnap PDF (extension navigateur) →",
+        h1: "1. Traitement local des fichiers (apps bureau)",
+        p1: "Les applications bureau VREEL Studio (y compris VREEL Compressor) traitent vos fichiers vidéo et audio strictement en local sur votre ordinateur. Aucun fichier média n'est téléversé vers des serveurs externes ni partagé avec des tiers.",
+        h2: "2. Données stockées localement",
+        l1: "Les préférences de l'application (langue, qualité, résolution, encodeur, dossier de sortie) sont stockées localement sur votre appareil.",
+        l2: "Les fichiers temporaires des masques de flou sont créés uniquement pendant l'encodage et supprimés automatiquement à la fin du traitement ou à la fermeture de l'app.",
+        h3: "3. Rapports de plantage anonymes & diagnostic",
+        p3: "Pour corriger les bugs et améliorer la stabilité, notre application bureau (VREEL Compressor) peut envoyer des rapports de plantage anonymes et des événements techniques non personnels (ex. ouverture de menus) à Sentry (serveurs dans l'UE, Allemagne). Aucune donnée personnelle, vidéo, nom de fichier ou contenu n'est collecté ni envoyé.",
+        h4: "4. Données personnelles & support",
+        p4: "Nous ne collectons, ne vendons ni ne partageons vos données personnelles. Si vous contactez volontairement le support par e-mail, votre adresse et votre message servent uniquement à répondre à votre demande.",
+        h5: "5. Responsable des données & contact",
+        controller: "Responsable des données (Développeur) : Vasyl Kolomiiets (VaKo / VREEL Studio), Pologne • NIP : 8943265294 • REGON : 542312040.",
+        p5: "Pour toute question de confidentialité ou de support, écrivez à :"
+      },
       pl: {
-        back: "← Powrót do strony głównej VREEL",
+        back: "← VREEL",
         title: "Polityka prywatności",
         updated: "Ostatnia aktualizacja: 23 grudnia 2026",
         apps_title: "Osobne polityki produktów",
@@ -261,15 +297,35 @@
         h5: "5. Administrator danych i kontakt",
         controller: "Administrator danych (Deweloper): Vasyl Kolomiiets (VaKo / VREEL Studio), Polska • NIP: 8943265294 • REGON: 542312040.",
         p5: "W sprawach dotyczących prywatności lub wsparcia napisz na adres:"
+      },
+      ru: {
+        back: "← VREEL",
+        title: "Политика конфиденциальности",
+        updated: "Последнее обновление: 23 декабря 2026",
+        apps_title: "Отдельные политики продуктов",
+        pill_linksnap: "LinkSnap PDF (расширение для браузера) →",
+        h1: "1. Локальная обработка файлов (настольные приложения)",
+        p1: "Настольные приложения VREEL Studio (включая VREEL Compressor) обрабатывают ваши видео- и аудиофайлы исключительно локально на вашем компьютере. Медиафайлы не загружаются на внешние серверы и не передаются третьим лицам.",
+        h2: "2. Какие данные хранятся",
+        l1: "Настройки интерфейса (язык, качество сжатия, разрешение, выбранный кодек, папка сохранения) сохраняются локально на вашем устройстве.",
+        l2: "Временные файлы масок размытия создаются на время обработки видео и автоматически удаляются после завершения задачи или закрытия программы.",
+        h3: "3. Анонимные отчёты об ошибках и диагностика",
+        p3: "Для исправления ошибок и повышения стабильности настольное приложение (VREEL Compressor) может отправлять анонимные отчёты о сбоях и базовые технические события (например, открытие разделов меню) в сервис Sentry (серверы в ЕС, Германия). Персональные данные, ваши видеофайлы, их имена и содержимое не собираются и не передаются.",
+        h4: "4. Персональные данные и поддержка",
+        p4: "Мы не собираем, не продаём и не передаём ваши персональные данные. Если вы добровольно пишете в службу поддержки по электронной почте, ваш адрес и сообщение используются только для ответа на ваш запрос.",
+        h5: "5. Администратор данных и контакты",
+        controller: "Администратор данных (разработчик): Vasyl Kolomiiets (VaKo / VREEL Studio), Польша • NIP: 8943265294 • REGON: 542312040.",
+        p5: "По всем вопросам конфиденциальности и поддержки пишите на:"
       }
     };
 
     function setLang(lang) {
       const l = I18N[lang] ? lang : "en";
       document.documentElement.lang = l;
-      document.getElementById("btn-en").classList.toggle("active", l === "en");
-      document.getElementById("btn-pl").classList.toggle("active", l === "pl");
-      document.getElementById("btn-ru").classList.toggle("active", l === "ru");
+      SUPPORTED.forEach((code) => {
+        document.getElementById("btn-" + code).classList.toggle("active", l === code);
+      });
+      document.getElementById("back-link").href = l === "en" ? "/" : "/" + l + "/";
       document.querySelectorAll("[data-i18n]").forEach((el) => {
         const key = el.getAttribute("data-i18n");
         if (I18N[l][key]) el.textContent = I18N[l][key];
@@ -279,14 +335,15 @@
 
     function detectInitialLang() {
       const nav = (navigator.language || "").toLowerCase();
-      if (nav.startsWith("pl")) return "pl";
-      if (nav.startsWith("ru")) return "ru";
+      for (const code of ["de", "fr", "pl", "ru"]) {
+        if (nav.startsWith(code)) return code;
+      }
       return "en";
     }
     let initial = detectInitialLang();
     try {
       const saved = localStorage.getItem("vreel_lang");
-      if (saved === "ru" || saved === "en" || saved === "pl") initial = saved;
+      if (SUPPORTED.includes(saved)) initial = saved;
     } catch (_) {}
     setLang(initial);
   </script>

@@ -10,7 +10,13 @@
 - **Developer / Data Controller:** Vasyl Kolomiiets (`VaKo` / `VREEL Studio`), Poland (JDG)
 - **Registration IDs:** NIP `8943265294` • REGON `542312040`
 - **Support Email:** vireelst@gmail.com
-- **Website:** https://vreel.xyz/
+- **Official site:** https://vreel.xyz/
+- **Localized Static Editions (`hreflang`):**
+  - English (`en`): https://vreel.xyz/ · https://vreel.xyz/compressor.html · https://vreel.xyz/linksnap.html
+  - Deutsch (`de`): https://vreel.xyz/de/ · https://vreel.xyz/de/compressor.html · https://vreel.xyz/de/linksnap.html
+  - Français (`fr`): https://vreel.xyz/fr/ · https://vreel.xyz/fr/compressor.html · https://vreel.xyz/fr/linksnap.html
+  - Polski (`pl`): https://vreel.xyz/pl/ · https://vreel.xyz/pl/compressor.html · https://vreel.xyz/pl/linksnap.html
+  - Русский (`ru`): https://vreel.xyz/ru/ · https://vreel.xyz/ru/compressor.html · https://vreel.xyz/ru/linksnap.html
 - **Social Channels:**
   - X (Twitter): https://x.com/vreelst (`@vreelst`)
   - Threads: https://www.threads.com/@vreelx (`@vreelx`)
