@@ -12,11 +12,11 @@
 - **Support Email:** vireelst@gmail.com
 - **Official site:** https://vreel.xyz/
 - **Localized Static Editions (`hreflang`):**
-  - English (`en`): https://vreel.xyz/ · https://vreel.xyz/compressor.html · https://vreel.xyz/linksnap.html
-  - Deutsch (`de`): https://vreel.xyz/de/ · https://vreel.xyz/de/compressor.html · https://vreel.xyz/de/linksnap.html
-  - Français (`fr`): https://vreel.xyz/fr/ · https://vreel.xyz/fr/compressor.html · https://vreel.xyz/fr/linksnap.html
-  - Polski (`pl`): https://vreel.xyz/pl/ · https://vreel.xyz/pl/compressor.html · https://vreel.xyz/pl/linksnap.html
-  - Русский (`ru`): https://vreel.xyz/ru/ · https://vreel.xyz/ru/compressor.html · https://vreel.xyz/ru/linksnap.html
+  - English (`en`): https://vreel.xyz/ · https://vreel.xyz/compressor.html · https://vreel.xyz/linksnap.html · https://vreel.xyz/custom-dev.html
+  - Deutsch (`de`): https://vreel.xyz/de/ · https://vreel.xyz/de/compressor.html · https://vreel.xyz/de/linksnap.html · https://vreel.xyz/de/custom-dev.html
+  - Français (`fr`): https://vreel.xyz/fr/ · https://vreel.xyz/fr/compressor.html · https://vreel.xyz/fr/linksnap.html · https://vreel.xyz/fr/custom-dev.html
+  - Polski (`pl`): https://vreel.xyz/pl/ · https://vreel.xyz/pl/compressor.html · https://vreel.xyz/pl/linksnap.html · https://vreel.xyz/pl/custom-dev.html
+  - Русский (`ru`): https://vreel.xyz/ru/ · https://vreel.xyz/ru/compressor.html · https://vreel.xyz/ru/linksnap.html · https://vreel.xyz/ru/custom-dev.html
 - **Social Channels:**
   - X (Twitter): https://x.com/vreelst (`@vreelst`)
   - Threads: https://www.threads.com/@vreelx (`@vreelx`)
@@ -168,3 +168,26 @@ LinkSnap PDF is a 100% local Chromium Manifest V3 extension that captures full w
    LinkSnap Free includes 5 clickable A4 PDF exports per week, unlimited PNG downloads and clipboard copy, full Clean Print / Vector PDF with Smart Eraser and HTML export, free local OCR links (Experimental), Dark/Light/Auto themes, and 19 languages. LinkSnap PRO (Yearly or Lifetime via Polar, up to 3 devices with 30-day offline grace) unlocks unlimited clickable PDFs, Seamless single-sheet PDFs without A4 page breaks, and one-click Markdown export.
 8. **How is LinkSnap PDF different from Chrome Print to PDF or regular screenshot extensions?**
    Chrome Print to PDF often breaks sticky layouts, dark themes, and dashboards by applying print stylesheets. Regular screenshot extensions capture flat images without clickable URLs. LinkSnap PDF preserves exact visual appearance while mapping visible DOM hyperlinks (and optional local OCR links) into native PDF 1.4 `/Link` annotations, plus provides a Clean Print vector PDF editor with Smart Eraser and URL footnotes — all 100% locally.
+
+---
+
+## 4. Custom Development & Freelance Services
+
+- **Canonical URL:** https://vreel.xyz/custom-dev.html
+- **Contact Email:** vireelst@gmail.com
+- **Languages for Communication:** English, Russian, Polish
+- **Area Served:** Worldwide (remote freelance)
+
+### Overview
+Vasyl Kolomiiets (founder and solo developer of VREEL Studio) is available for freelance commissions to design and build custom Chromium Manifest V3 browser extensions and lightweight, privacy-first Windows desktop utilities tailored to client requirements.
+
+### Services Offered
+- Custom Chromium Manifest V3 extensions (Google Chrome, Microsoft Edge, Brave, Vivaldi, Opera): automation, DOM tools, side panels, content scripts, PDF/CSV/HTML/Markdown export, and Chrome Web Store packaging.
+- Internal business, CRM, and SaaS companion extensions with API integrations and auth flows.
+- Custom Windows 10/11 desktop apps (Python, PySide6/Qt, Cython, bundled FFmpeg/media tools, MSIX / Microsoft Store packaging).
+- 100% local, offline-first utilities using IndexedDB, `chrome.storage.local`, and WebAssembly (WASM) with minimal permissions.
+- Maintenance, bug fixes, Dark/Light UI redesigns, multi-language localization, and Manifest V2 to Manifest V3 migrations.
+
+### Pricing & Workflow
+- **Pricing:** Fair, transparent, and negotiable based on real project scope and complexity (no agency overhead). Fixed price for clear specifications or milestone-based billing for larger builds.
+- **Process:** (1) Email brief idea & target browser/OS to `vireelst@gmail.com` → (2) Free initial feasibility check & fair quote → (3) Fast iterative build with test demos → (4) Delivery with full clean source code ownership and setup support.

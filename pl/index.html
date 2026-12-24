@@ -440,6 +440,59 @@
 
     .btn-coral:hover { background: #E89C71; }
 
+    .btn-freelance {
+      background: linear-gradient(135deg, rgba(95, 184, 150, 0.22), rgba(126, 184, 201, 0.16));
+      color: var(--text);
+      border: 1px solid rgba(95, 184, 150, 0.72);
+      box-shadow: 0 0 22px rgba(95, 184, 150, 0.18);
+    }
+
+    .btn-freelance:hover {
+      background: linear-gradient(135deg, rgba(95, 184, 150, 0.34), rgba(126, 184, 201, 0.24));
+      border-color: var(--accent-hover);
+      box-shadow: 0 4px 26px rgba(95, 184, 150, 0.28);
+      transform: translateY(-1px);
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #5FB896;
+      box-shadow: 0 0 0 3px rgba(95, 184, 150, 0.28);
+      flex-shrink: 0;
+    }
+
+    .card-freelance {
+      grid-column: 1 / -1;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      background: linear-gradient(135deg, rgba(30, 51, 45, 0.62), rgba(31, 36, 43, 0.96));
+      border: 1px solid rgba(95, 184, 150, 0.48);
+    }
+
+    .card-freelance .soon-tag {
+      color: var(--accent-hover);
+      background: var(--accent-soft);
+      border-color: rgba(95, 184, 150, 0.38);
+    }
+
+    .card-freelance h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+
+    .card-freelance p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      max-width: 620px;
+    }
+
     /* Sections */
     section { padding: 28px 0; }
 
@@ -936,6 +989,7 @@
 
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#apps" data-i18n="nav_apps">Programy</a>
+        <a href="/pl/custom-dev.html" data-lang-link="custom-dev" data-i18n="nav_custom">Zlecenia</a>
         <a href="#screenshots" data-i18n="nav_shots">Zrzuty</a>
         <a href="#faq" data-i18n="nav_faq">FAQ</a>
         <a href="#support" data-i18n="nav_support">Wsparcie</a>
@@ -961,6 +1015,10 @@
       <p data-i18n="hero_desc">Minimalistyczne narzędzia VREEL Studio: szybkie, prywatne i przejrzyste — bez reklam i zbędnego bałaganu.</p>
       <div class="hero-actions">
         <a href="#apps" class="btn btn-primary" data-i18n="hero_cta_apps">Zobacz programy</a>
+        <a href="/pl/custom-dev.html" data-lang-link="custom-dev" class="btn btn-freelance">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span data-i18n="hero_cta_custom">Własne rozszerzenie / app (Freelance)</span>
+        </a>
         <a href="#support" class="btn btn-secondary" data-i18n="hero_cta_support">Kontakt ze wsparciem</a>
       </div>
     </section>
@@ -1031,6 +1089,16 @@
             <h3 data-i18n="soon_title">Kolejne aplikacje VREEL</h3>
             <p data-i18n="soon_desc">W przygotowaniu są następne narzędzia dla Windows i Android — każde z własną stroną, zrzutami ekranu i spójnym stylem VREEL Studio.</p>
           </div>
+        </article>
+
+        <!-- Freelance / Custom Development Banner -->
+        <article class="card card-freelance">
+          <div class="soon-body">
+            <span class="soon-tag" data-i18n="fl_tag">Freelance · Przyjmuję zlecenia</span>
+            <h3 data-i18n="fl_title">Potrzebujesz rozszerzenia lub aplikacji na zamówienie?</h3>
+            <p data-i18n="fl_desc">Realizuję też zlecenia freelance na rozszerzenia Chrome/Edge/Brave (MV3) oraz lekkie aplikacje Windows — rozsądne, negocjowalne ceny i bezpośredni kontakt.</p>
+          </div>
+          <a href="/pl/custom-dev.html" data-lang-link="custom-dev" class="btn btn-primary" data-i18n="fl_btn">Na zamówienie</a>
         </article>
       </div>
     </section>
@@ -1171,6 +1239,7 @@
       <div class="footer-links">
         <a href="/pl/compressor.html" data-lang-link="compressor">VREEL Video Compressor</a>
         <a href="/pl/linksnap.html" data-lang-link="linksnap">LinkSnap PDF</a>
+        <a href="/pl/custom-dev.html" data-lang-link="custom-dev" data-i18n="nav_custom">Zlecenia</a>
         <a href="/privacy.html" data-i18n="nav_privacy">Prywatność</a>
         <a href="mailto:vireelst@gmail.com">vireelst@gmail.com</a>
       </div>

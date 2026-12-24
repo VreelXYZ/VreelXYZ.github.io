@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Разработка расширений Chrome и приложений на заказ — Фриланс | VREEL Studio</title>
+  <meta name="description" content="Фриланс-разработка расширений для Chrome, Edge, Brave и Vivaldi (Manifest V3) и лёгких приложений под Windows на заказ. Локальные приватные решения, адекватные договорные цены. Почта: vireelst@gmail.com." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="VREEL Studio" />
+  <meta name="theme-color" content="#16191D" />
+  <link rel="canonical" href="https://vreel.xyz/ru/custom-dev.html" />
+  <!-- HREFLANG_START -->
+  <link rel="alternate" hreflang="en" href="https://vreel.xyz/custom-dev.html" />
+  <link rel="alternate" hreflang="de" href="https://vreel.xyz/de/custom-dev.html" />
+  <link rel="alternate" hreflang="fr" href="https://vreel.xyz/fr/custom-dev.html" />
+  <link rel="alternate" hreflang="pl" href="https://vreel.xyz/pl/custom-dev.html" />
+  <link rel="alternate" hreflang="ru" href="https://vreel.xyz/ru/custom-dev.html" />
+  <link rel="alternate" hreflang="x-default" href="https://vreel.xyz/custom-dev.html" />
+  <!-- HREFLANG_END -->
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://vreel.xyz/llms.txt" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <!-- OG_LOCALES_START -->
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="pl_PL" />
+  <!-- OG_LOCALES_END -->
+  <meta property="og:site_name" content="VREEL Studio" />
+  <meta property="og:url" content="https://vreel.xyz/ru/custom-dev.html" />
+  <meta property="og:title" content="Разработка расширений Chrome и приложений на заказ — Фриланс | VREEL Studio" />
+  <meta property="og:description" content="Работаю на фрилансе: создам любое расширение Chromium MV3 или приложение под ваши задачи. Адекватные договорные цены и прямой контакт." />
+  <meta property="og:image" content="https://vreel.xyz/screenshots/linksnap_fullpage_dark.webp" />
+  <meta property="og:image:width" content="1440" />
+  <meta property="og:image:height" content="810" />
+  <meta property="og:image:alt" content="Разработка браузерных расширений и приложений на заказ от VREEL Studio" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@vreelst" />
+  <meta name="twitter:title" content="Расширения Chrome и приложения на заказ — Фриланс | VREEL Studio" />
+  <meta name="twitter:description" content="Нужно расширение для браузера или утилита Windows под ваши задачи? Прямой контакт, адекватные договорные цены: vireelst@gmail.com." />
+  <meta name="twitter:image" content="https://vreel.xyz/screenshots/linksnap_fullpage_dark.webp" />
+  <meta name="twitter:image:alt" content="Разработка браузерных расширений и приложений на заказ от VREEL Studio" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://vreel.xyz/#organization",
+        "name": "VREEL Studio",
+        "alternateName": "VREEL",
+        "url": "https://vreel.xyz/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://vreel.xyz/studio-logo.png",
+          "width": 512,
+          "height": 512
+        },
+        "email": "vireelst@gmail.com",
+        "founder": {
+          "@type": "Person",
+          "name": "Vasyl Kolomiiets"
+        },
+        "sameAs": [
+          "https://x.com/vreelst",
+          "https://www.threads.com/@vreelx",
+          "https://www.reddit.com/r/VREELStudio/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://vreel.xyz/#website",
+        "name": "VREEL Studio",
+        "url": "https://vreel.xyz/",
+        "publisher": {
+          "@id": "https://vreel.xyz/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://vreel.xyz/ru/custom-dev.html#webpage",
+        "url": "https://vreel.xyz/ru/custom-dev.html",
+        "name": "Разработка расширений Chrome и приложений на заказ — Фриланс | VREEL Studio",
+        "description": "Фриланс-разработка расширений для Chrome, Edge, Brave и Vivaldi (Manifest V3) и лёгких приложений под Windows на заказ. Локальные приватные решения, адекватные договорные цены. Почта: vireelst@gmail.com.",
+        "dateModified": "2026-12-24",
+        "inLanguage": "ru",
+        "isPartOf": {
+          "@id": "https://vreel.xyz/#website"
+        },
+        "about": {
+          "@id": "https://vreel.xyz/ru/custom-dev.html#service"
+        },
+        "breadcrumb": {
+          "@id": "https://vreel.xyz/ru/custom-dev.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://vreel.xyz/ru/custom-dev.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "VREEL Studio",
+            "item": "https://vreel.xyz/ru/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "На заказ",
+            "item": "https://vreel.xyz/ru/custom-dev.html"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://vreel.xyz/ru/custom-dev.html#service",
+        "name": "Разработка расширений Chrome и приложений на заказ",
+        "url": "https://vreel.xyz/ru/custom-dev.html",
+        "provider": {
+          "@id": "https://vreel.xyz/#organization"
+        },
+        "areaServed": "Worldwide",
+        "serviceType": [
+          "Разработка расширений Chrome на заказ",
+          "Расширения Chromium Manifest V3",
+          "Разработка приложений для Windows",
+          "Автоматизация задач и экспорт данных"
+        ],
+        "description": "Фриланс-разработка любых расширений Chromium Manifest V3 (Chrome, Edge, Brave, Vivaldi, Opera) и лёгких приватных программ для Windows под запросы заказчика по адекватным договорным ценам."
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://vreel.xyz/ru/custom-dev.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Какие расширения и приложения вы можете разработать?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Я могу создать практически любое расширение Chromium Manifest V3 (Chrome, Edge, Brave, Vivaldi, Opera) — автоматизация, работа с DOM, экспорт в PDF/CSV/Markdown, боковые панели, расширения для CRM/SaaS, парсинг и локальный WASM/OCR — а также лёгкие десктоп-утилиты для Windows 10/11."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Сколько стоит разработка расширения или приложения?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Цены адекватные, прозрачные и договорные — зависят от реального объёма и сложности задачи. Так как вы работаете напрямую со мной без агентства, нет лишних наценок. Напишите на vireelst@gmail.com для бесплатной оценки — фиксированная цена или оплата по этапам."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Можете сделать 100% локальное и приватное решение без серверов?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Да. Локальная архитектура — моя специализация. Расширения и приложения могут обрабатывать данные строго на устройстве пользователя через IndexedDB, chrome.storage.local, WASM или встроенные движки с минимальными правами и без лишних бэкенд-серверов."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Получу ли я полный исходный код и права?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Да. После завершения и оплаты проекта вы получаете чистый документированный исходный код, инструкции по сборке и полные права на использование, изменение и публикацию внутри компании или в Chrome Web Store."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Можете доработать готовое расширение или перенести на Manifest V3?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Да. Могу исправить баги, добавить новые функции, обновить дизайн в тёмной и светлой темах, добавить локализацию или перенести старое расширение с Manifest V2 на Manifest V3."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Как начать работу и как с вами связаться?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Просто напишите на vireelst@gmail.com: кратко опишите, что нужно сделать, укажите браузер или ОС, а также желаемые сроки или бюджет. Отвечаю лично без ботов на русском, английском или польском языке."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #16191D;
+      --surface: #1F242B;
+      --surface-deep: #121519;
+      --btn: #282E37;
+      --btn-hover: #323A46;
+      --border: #2E3540;
+      --border-subtle: #262C35;
+      --text: #E8ECEF;
+      --muted: #9AA4B2;
+      --dim: #6B7482;
+      --accent: #5FB896;
+      --accent-hover: #70C7A6;
+      --accent-text: #0F1E18;
+      --accent-soft: #1E332D;
+      --teal: #7EB8C9;
+      --coral: #E08A5A;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(940px 440px at 50% -120px, rgba(95, 184, 150, 0.12), transparent 65%),
+        radial-gradient(640px 360px at 85% 18%, rgba(224, 138, 90, 0.06), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, p, summary, .hero-badge { overflow-wrap: break-word; }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(22, 25, 29, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 70px;
+    }
+
+    .brand {
+      display: inline-flex;
+      flex-direction: column;
+      line-height: 1;
+      user-select: none;
+      flex-shrink: 0;
+    }
+
+    .brand-word {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-word .v { color: var(--accent); }
+
+    .brand-sub {
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.5px;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .nav-links a { white-space: nowrap; }
+    .nav-links a:hover { color: var(--text); }
+
+    .lang-toggle {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 9px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      gap: 2px;
+      flex-shrink: 0;
+    }
+
+    .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 8px;
+      border-radius: 6px;
+      text-decoration: none;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn:hover { color: var(--text); }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 56px 0 36px;
+      text-align: center;
+    }
+
+    .hero-logo {
+      width: 72px;
+      height: 72px;
+      border-radius: 18px;
+      margin: 0 auto 18px;
+      display: block;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(95, 184, 150, 0.4);
+      color: var(--accent-hover);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 18px;
+      max-width: 100%;
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #5FB896;
+      box-shadow: 0 0 0 3px rgba(95, 184, 150, 0.25);
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      margin: 0 auto 14px;
+      max-width: 780px;
+      font-size: clamp(28px, 4.8vw, 46px);
+      line-height: 1.13;
+      letter-spacing: -0.03em;
+    }
+
+    .hero p {
+      margin: 0 auto 26px;
+      max-width: 660px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      border: 0;
+      cursor: pointer;
+      max-width: 100%;
+      text-align: center;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:active { transform: translateY(1px); }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .btn-primary:hover { background: var(--accent-hover); }
+
+    .btn-secondary {
+      background: var(--btn);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover { background: var(--btn-hover); }
+
+    .btn-coral {
+      background: var(--coral);
+      color: #1A120D;
+    }
+
+    .btn-coral:hover { background: #E89C71; }
+
+    /* Sections */
+    section { padding: 26px 0; }
+
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin: 0 0 16px;
+    }
+
+    /* Feature Grid */
+    .feat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .feat-card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 22px;
+    }
+
+    .feat-card h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      line-height: 1.3;
+    }
+
+    .feat-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Pricing Grid */
+    .plan-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .plan-card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .plan-card.highlight {
+      border-color: rgba(95, 184, 150, 0.45);
+      background: linear-gradient(160deg, rgba(30, 51, 45, 0.52), rgba(31, 36, 43, 0.96));
+    }
+
+    .plan-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-hover);
+      background: var(--accent-soft);
+      border: 1px solid rgba(95, 184, 150, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .plan-card h3 {
+      margin: 0 0 10px;
+      font-size: 20px;
+    }
+
+    .plan-card p {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .plan-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .plan-list li {
+      position: relative;
+      padding-left: 18px;
+    }
+
+    .plan-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    /* Process Grid */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(95, 184, 150, 0.35);
+      color: var(--accent-hover);
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .step-card h3 {
+      margin: 0 0 6px;
+      font-size: 15.5px;
+    }
+
+    .step-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+
+    /* Work Examples */
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .work-card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .work-card.coral {
+      border-color: rgba(224, 138, 90, 0.28);
+    }
+
+    .work-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .work-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 13px;
+      flex-shrink: 0;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    .work-meta { min-width: 0; }
+
+    .work-meta h3 {
+      margin: 0 0 3px;
+      font-size: 18px;
+    }
+
+    .work-tag {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--teal);
+    }
+
+    .work-tag.coral { color: var(--coral); }
+
+    .work-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .work-actions {
+      margin-top: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    details.faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 14px 18px;
+    }
+
+    details.faq-item summary {
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: "+";
+      color: var(--accent);
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    details.faq-item[open] summary::after { content: "−"; }
+
+    details.faq-item p {
+      margin: 10px 0 2px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Contact */
+    .support-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      background: linear-gradient(155deg, rgba(30, 51, 45, 0.45), var(--surface));
+      border: 1px solid rgba(95, 184, 150, 0.35);
+      border-radius: 16px;
+      padding: 26px;
+    }
+
+    .support-info {
+      min-width: 0;
+      flex: 1 1 320px;
+    }
+
+    .support-info h3 {
+      margin: 0 0 6px;
+      font-size: 20px;
+    }
+
+    .support-info p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .email-pill {
+      display: inline-block;
+      margin-top: 12px;
+      font-family: Consolas, ui-monospace, monospace;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--accent-hover);
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      padding: 7px 13px;
+      border-radius: 8px;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+
+    .support-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .social-bar {
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 18px 26px;
+    }
+
+    .social-label {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 13.5px;
+      font-weight: 600;
+      max-width: 100%;
+      transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+    }
+
+    .social-btn:hover {
+      background: var(--btn);
+      border-color: rgba(95, 184, 150, 0.55);
+      color: var(--accent-hover);
+    }
+
+    .social-btn svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .social-handle {
+      color: var(--muted);
+      font-weight: 500;
+      font-size: 12.5px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 38px;
+      padding: 26px 0 42px;
+      border-top: 1px solid var(--border-subtle);
+      color: var(--dim);
+      font-size: 13px;
+    }
+
+    .footer-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a:hover { color: var(--text); }
+
+    @media (max-width: 880px) {
+      .nav-links { display: none; }
+      .steps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 780px) {
+      .feat-grid { grid-template-columns: 1fr; }
+      .plan-grid { grid-template-columns: 1fr; }
+      .work-grid { grid-template-columns: 1fr; }
+      .hero { padding: 42px 0 24px; }
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 0 16px; }
+      .steps-grid { grid-template-columns: 1fr; }
+      .feat-card, .plan-card, .work-card, .support-card { padding: 20px; }
+      .social-bar { padding: 16px 20px; }
+      .lang-btn { padding: 4px 7px; font-size: 11px; }
+      .hero-badge { font-size: 11.5px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="/ru/" data-lang-link="home" class="brand" aria-label="VREEL Studio">
+        <span class="brand-word"><span class="v">V</span>REEL</span>
+        <span class="brand-sub" aria-hidden="true"><span>S</span><span>T</span><span>U</span><span>D</span><span>I</span><span>O</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/ru/" data-lang-link="home" data-i18n="nav_home">Программы</a>
+        <a href="#services" data-i18n="nav_services">Услуги</a>
+        <a href="#process" data-i18n="nav_process">Процесс</a>
+        <a href="#work" data-i18n="nav_work">Примеры</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        <a href="#contact" data-i18n="nav_contact">Контакты</a>
+      </nav>
+
+      <!-- LANG_TOGGLE_START -->
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <a class="lang-btn" href="/custom-dev.html" hreflang="en">EN</a>
+        <a class="lang-btn" href="/de/custom-dev.html" hreflang="de">DE</a>
+        <a class="lang-btn" href="/fr/custom-dev.html" hreflang="fr">FR</a>
+        <a class="lang-btn" href="/pl/custom-dev.html" hreflang="pl">PL</a>
+        <a class="lang-btn active" href="/ru/custom-dev.html" hreflang="ru" aria-current="page">RU</a>
+      </div>
+      <!-- LANG_TOGGLE_END -->
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <img src="/studio-logo.png" alt="Логотип VREEL Studio" data-i18n-alt="alt_studio_logo" width="72" height="72" class="hero-logo" />
+      <div class="hero-badge">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span data-i18n="badge">Доступен для фриланса · Адекватные договорные цены</span>
+      </div>
+      <h1 data-i18n="title">Разработка расширений Chrome и приложений на заказ</h1>
+      <p data-i18n="subtitle">Я независимый разработчик VREEL Studio и также работаю на фрилансе. Готов создать практически любое расширение для браузера (Chrome, Edge, Brave, Vivaldi, Opera) или лёгкую утилиту для Windows/Android под ваши задачи — по адекватным, договорным ценам и напрямую без посредников.</p>
+      <div class="hero-actions">
+        <a href="mailto:vireelst@gmail.com?subject=Custom%20Development%20Inquiry" class="btn btn-primary" data-i18n="cta_email">Обсудить задачу</a>
+        <a href="#contact" class="btn btn-secondary" data-i18n="cta_contact">Почта и копирование</a>
+        <a href="#work" class="btn btn-secondary" data-i18n="cta_work">Живые примеры</a>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2 class="section-title" data-i18n="section_services">Что я разрабатываю</h2>
+      <div class="feat-grid">
+        <article class="feat-card">
+          <h3 data-i18n="s1_t">Любые расширения для браузера (MV3)</h3>
+          <p data-i18n="s1_d">Расширения Manifest V3 для Chrome, Edge, Brave, Vivaldi и Opera — автоматизация, работа с DOM, боковые панели, content scripts, экспорт в PDF/данные и подготовка к Chrome Web Store.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="s2_t">Бизнес-, CRM- и SaaS-расширения</h3>
+          <p data-i18n="s2_d">Расширения-компаньоны для ваших внутренних панелей, CRM или SaaS-сервиса — интеграции по API, авторизация, быстрые действия и инструменты для команды.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="s3_t">Десктоп-приложения для Windows</h3>
+          <p data-i18n="s3_d">Быстрые и аккуратные утилиты для Windows 10/11 на Python, PySide6/Qt, Cython со встроенным FFmpeg и медиа-инструментами — при необходимости с упаковкой MSIX / Microsoft Store.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="s4_t">100% локальные и приватные решения</h3>
+          <p data-i18n="s4_d">Офлайн-расширения и программы на IndexedDB, chrome.storage.local и WebAssembly (WASM) — минимум разрешений и без лишних серверов.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="s5_t">Автоматизация, экспорт и парсинг</h3>
+          <p data-i18n="s5_d">Экспорт веб-страниц в PDF, CSV, HTML или Markdown, пакетная обработка файлов, OCR-инструменты и автоматизация рутинных действий.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="s6_t">Чистый UI, доработки и миграция MV3</h3>
+          <p data-i18n="s6_d">Аккуратные тёмная и светлая темы, мультиязычность, исправление багов, добавление новых функций и перенос старых расширений с Manifest V2 на Manifest V3.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2 class="section-title" data-i18n="section_pricing">Адекватные договорные цены</h2>
+      <div class="plan-grid">
+        <article class="plan-card highlight">
+          <span class="plan-tag" data-i18n="pr1_tag">Без наценок агентств</span>
+          <h3 data-i18n="pr1_t">Гибкая и честная оценка</h3>
+          <p data-i18n="pr1_d">Вы общаетесь напрямую с разработчиком, который пишет код — без менеджеров, раздутых тарифов и скрытых доплат.</p>
+          <ul class="plan-list">
+            <li data-i18n="pr1_l1">Цена обсуждается заранее и согласовывается адекватно</li>
+            <li data-i18n="pr1_l2">Беру как небольшие скрипты и правки, так и полноценные проекты</li>
+            <li data-i18n="pr1_l3">Честно подскажу по объёму, чтобы вы не переплачивали</li>
+          </ul>
+        </article>
+        <article class="plan-card">
+          <span class="plan-tag" data-i18n="pr2_tag">Прозрачный объём</span>
+          <h3 data-i18n="pr2_t">Бесплатная оценка и полный код</h3>
+          <p data-i18n="pr2_d">Опишите задачу в паре предложений и получите понятный план до любых обязательств.</p>
+          <ul class="plan-list">
+            <li data-i18n="pr2_l1">Фиксированная цена при чётком ТЗ или по этапам для крупных задач</li>
+            <li data-i18n="pr2_l2">Бесплатная предварительная оценка сроков и стоимости</li>
+            <li data-i18n="pr2_l3">Чистый исходный код и полные права после сдачи проекта</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="process">
+      <h2 class="section-title" data-i18n="section_process">Как строится работа</h2>
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-num">1</span>
+          <h3 data-i18n="st1_t">Опишите задачу</h3>
+          <p data-i18n="st1_d">Пришлите на почту краткое описание идеи, нужный браузер или ОС и примеры, если есть.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">2</span>
+          <h3 data-i18n="st2_t">Объём и честная цена</h3>
+          <p data-i18n="st2_d">Уточняем детали, договариваемся об адекватной цене и реальных сроках.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">3</span>
+          <h3 data-i18n="st3_t">Разработка и демо</h3>
+          <p data-i18n="st3_d">Быстрая работа с промежуточными сборками, чтобы вы могли сразу тестировать и давать правки.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">4</span>
+          <h3 data-i18n="st4_t">Сдача и поддержка</h3>
+          <p data-i18n="st4_d">Передаю готовое расширение или приложение, весь исходный код и помогаю с запуском.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2 class="section-title" data-i18n="section_work">Примеры готовых проектов</h2>
+      <div class="work-grid">
+        <article class="work-card coral">
+          <div class="work-head">
+            <img src="/linksnap-logo.png" alt="Иконка LinkSnap PDF" data-i18n-alt="alt_ls_icon" width="56" height="56" class="work-icon" />
+            <div class="work-meta">
+              <h3>LinkSnap PDF</h3>
+              <span class="work-tag coral" data-i18n="wk_ls_tag">Расширение Chromium Manifest V3</span>
+            </div>
+          </div>
+          <p data-i18n="wk_ls_d">100% локальное расширение с многоэкранным захватом, нативным PDF 1.4 с кликабельными ссылками, чистой печатью с ластиком, локальным OCR WASM и 19 языками.</p>
+          <div class="work-actions">
+            <a href="/ru/linksnap.html" data-lang-link="linksnap" class="btn btn-coral" data-i18n="wk_btn">Смотреть проект</a>
+          </div>
+        </article>
+        <article class="work-card">
+          <div class="work-head">
+            <img src="/logo.png" alt="Иконка VREEL Video Compressor" data-i18n-alt="alt_comp_icon" width="56" height="56" class="work-icon" />
+            <div class="work-meta">
+              <h3>VREEL Video Compressor</h3>
+              <span class="work-tag" data-i18n="wk_comp_tag">Приложение Windows 10 / 11</span>
+            </div>
+          </div>
+          <p data-i18n="wk_comp_d">Офлайн GPU-компрессор видео с многозонным редактором размытия в Microsoft Store — рассчитан на плавные очереди из 100+ файлов и мгновенный прогноз размера.</p>
+          <div class="work-actions">
+            <a href="/ru/compressor.html" data-lang-link="compressor" class="btn btn-primary" data-i18n="wk_btn">Смотреть проект</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2 class="section-title" data-i18n="section_faq">Частые вопросы</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary data-i18n="q1">Какие расширения и приложения вы можете разработать?</summary>
+          <p data-i18n="a1">Я могу создать практически любое расширение Chromium Manifest V3 (Chrome, Edge, Brave, Vivaldi, Opera) — автоматизация, работа с DOM, экспорт в PDF/CSV/Markdown, боковые панели, расширения для CRM/SaaS, парсинг и локальный WASM/OCR — а также лёгкие десктоп-утилиты для Windows 10/11.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q2">Сколько стоит разработка расширения или приложения?</summary>
+          <p data-i18n="a2">Цены адекватные, прозрачные и договорные — зависят от реального объёма и сложности задачи. Так как вы работаете напрямую со мной без агентства, нет лишних наценок. Напишите на vireelst@gmail.com для бесплатной оценки — фиксированная цена или оплата по этапам.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q3">Можете сделать 100% локальное и приватное решение без серверов?</summary>
+          <p data-i18n="a3">Да. Локальная архитектура — моя специализация. Расширения и приложения могут обрабатывать данные строго на устройстве пользователя через IndexedDB, chrome.storage.local, WASM или встроенные движки с минимальными правами и без лишних бэкенд-серверов.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q4">Получу ли я полный исходный код и права?</summary>
+          <p data-i18n="a4">Да. После завершения и оплаты проекта вы получаете чистый документированный исходный код, инструкции по сборке и полные права на использование, изменение и публикацию внутри компании или в Chrome Web Store.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q5">Можете доработать готовое расширение или перенести на Manifest V3?</summary>
+          <p data-i18n="a5">Да. Могу исправить баги, добавить новые функции, обновить дизайн в тёмной и светлой темах, добавить локализацию или перенести старое расширение с Manifest V2 на Manifest V3.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q6">Как начать работу и как с вами связаться?</summary>
+          <p data-i18n="a6">Просто напишите на vireelst@gmail.com: кратко опишите, что нужно сделать, укажите браузер или ОС, а также желаемые сроки или бюджет. Отвечаю лично без ботов на русском, английском или польском языке.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title" data-i18n="section_contact">Связаться для бесплатной оценки</h2>
+      <div class="support-card">
+        <div class="support-info">
+          <h3 data-i18n="con_title">Расскажите, что нужно разработать</h3>
+          <p data-i18n="con_desc">Напишите кратко цель проекта, браузер или ОС и примерные сроки. Отвечаю лично — без ботов и посредников.</p>
+          <span class="email-pill" id="support-email">vireelst@gmail.com</span>
+        </div>
+        <div class="support-actions">
+          <a href="mailto:vireelst@gmail.com?subject=Custom%20Development%20Inquiry" class="btn btn-primary" data-i18n="con_btn_write">Написать письмо</a>
+          <button id="btn-copy" type="button" class="btn btn-secondary" onclick="copyEmail()" data-i18n="con_btn_copy">Скопировать почту</button>
+        </div>
+      </div>
+      <div class="social-bar">
+        <span class="social-label" data-i18n="sup_social_label">Обновления, devlog и сообщество</span>
+        <div class="social-links">
+          <a href="https://x.com/vreelst" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X @vreelst">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            <span>X</span>
+            <span class="social-handle">@vreelst</span>
+          </a>
+          <a href="https://www.threads.com/@vreelx" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Threads @vreelx">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg>
+            <span>Threads</span>
+            <span class="social-handle">@vreelx</span>
+          </a>
+          <a href="https://www.reddit.com/r/VREELStudio/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Reddit r/VREELStudio">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg>
+            <span>Reddit</span>
+            <span class="social-handle">r/VREELStudio</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div class="footer-row">
+      <span>© <span id="year">2026</span> VREEL Studio</span>
+      <div class="footer-links">
+        <a href="/ru/" data-lang-link="home" data-i18n="nav_home">Программы</a>
+        <a href="/ru/compressor.html" data-lang-link="compressor">VREEL Video Compressor</a>
+        <a href="/ru/linksnap.html" data-lang-link="linksnap">LinkSnap PDF</a>
+        <a href="/privacy.html" data-i18n="nav_privacy">Политика</a>
+        <a href="mailto:vireelst@gmail.com">vireelst@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const PAGE_LANG = "ru";
+    const EMAIL = "vireelst@gmail.com";
+    const COPY_LABEL = "Скопировать почту";
+    const COPIED_LABEL = "Скопировано!";
+    try { localStorage.setItem("vreel_lang", PAGE_LANG); } catch (_) {}
+
+    function copyEmail() {
+      const btn = document.getElementById("btn-copy");
+      const done = () => {
+        btn.textContent = COPIED_LABEL;
+        setTimeout(() => { btn.textContent = COPY_LABEL; }, 1800);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(EMAIL).then(done).catch(() => {});
+      } else {
+        const inp = document.createElement("input");
+        inp.value = EMAIL;
+        document.body.appendChild(inp);
+        inp.select();
+        document.execCommand("copy");
+        document.body.removeChild(inp);
+        done();
+      }
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

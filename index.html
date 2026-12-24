@@ -422,6 +422,59 @@
 
     .btn-coral:hover { background: #E89C71; }
 
+    .btn-freelance {
+      background: linear-gradient(135deg, rgba(95, 184, 150, 0.22), rgba(126, 184, 201, 0.16));
+      color: var(--text);
+      border: 1px solid rgba(95, 184, 150, 0.72);
+      box-shadow: 0 0 22px rgba(95, 184, 150, 0.18);
+    }
+
+    .btn-freelance:hover {
+      background: linear-gradient(135deg, rgba(95, 184, 150, 0.34), rgba(126, 184, 201, 0.24));
+      border-color: var(--accent-hover);
+      box-shadow: 0 4px 26px rgba(95, 184, 150, 0.28);
+      transform: translateY(-1px);
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #5FB896;
+      box-shadow: 0 0 0 3px rgba(95, 184, 150, 0.28);
+      flex-shrink: 0;
+    }
+
+    .card-freelance {
+      grid-column: 1 / -1;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      background: linear-gradient(135deg, rgba(30, 51, 45, 0.62), rgba(31, 36, 43, 0.96));
+      border: 1px solid rgba(95, 184, 150, 0.48);
+    }
+
+    .card-freelance .soon-tag {
+      color: var(--accent-hover);
+      background: var(--accent-soft);
+      border-color: rgba(95, 184, 150, 0.38);
+    }
+
+    .card-freelance h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+
+    .card-freelance p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      max-width: 620px;
+    }
+
     /* Sections */
     section { padding: 28px 0; }
 
@@ -918,6 +971,7 @@
 
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#apps" data-i18n="nav_apps">Apps</a>
+        <a href="/custom-dev.html" data-lang-link="custom-dev" data-i18n="nav_custom">Custom Dev</a>
         <a href="#screenshots" data-i18n="nav_shots">Screenshots</a>
         <a href="#faq" data-i18n="nav_faq">FAQ</a>
         <a href="#support" data-i18n="nav_support">Support</a>
@@ -943,6 +997,10 @@
       <p data-i18n="hero_desc">Minimalist utilities by VREEL Studio: fast, private, and straightforward — built without ads or unnecessary bloat.</p>
       <div class="hero-actions">
         <a href="#apps" class="btn btn-primary" data-i18n="hero_cta_apps">Explore Apps</a>
+        <a href="/custom-dev.html" data-lang-link="custom-dev" class="btn btn-freelance">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span data-i18n="hero_cta_custom">Custom Extensions &amp; Apps (Freelance)</span>
+        </a>
         <a href="#support" class="btn btn-secondary" data-i18n="hero_cta_support">Contact Support</a>
       </div>
     </section>
@@ -1013,6 +1071,16 @@
             <h3 data-i18n="soon_title">More VREEL Apps</h3>
             <p data-i18n="soon_desc">Upcoming tools for Windows and Android are on the way — each with its own dedicated page, screenshots, and the clean VREEL Studio design.</p>
           </div>
+        </article>
+
+        <!-- Freelance / Custom Development Banner -->
+        <article class="card card-freelance">
+          <div class="soon-body">
+            <span class="soon-tag" data-i18n="fl_tag">Freelance · Open for Projects</span>
+            <h3 data-i18n="fl_title">Need a Custom Browser Extension or App?</h3>
+            <p data-i18n="fl_desc">I also take freelance commissions to build custom Chrome/Edge/Brave Manifest V3 extensions and lightweight Windows apps to order — fair, negotiable pricing and direct contact.</p>
+          </div>
+          <a href="/custom-dev.html" data-lang-link="custom-dev" class="btn btn-primary" data-i18n="fl_btn">Custom Development</a>
         </article>
       </div>
     </section>
@@ -1153,6 +1221,7 @@
       <div class="footer-links">
         <a href="/compressor.html" data-lang-link="compressor">VREEL Video Compressor</a>
         <a href="/linksnap.html" data-lang-link="linksnap">LinkSnap PDF</a>
+        <a href="/custom-dev.html" data-lang-link="custom-dev" data-i18n="nav_custom">Custom Dev</a>
         <a href="/privacy.html" data-i18n="nav_privacy">Privacy Policy</a>
         <a href="mailto:vireelst@gmail.com">vireelst@gmail.com</a>
       </div>

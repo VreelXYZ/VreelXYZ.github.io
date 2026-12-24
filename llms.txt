@@ -7,13 +7,17 @@
 - [VREEL Video Compressor](https://vreel.xyz/compressor.html): Offline Windows 10/11 (x64) batch video compressor and multi-zone timeline blur editor with hardware GPU acceleration (NVIDIA NVENC, AMD AMF, Intel QSV), instant file size forecast, 16 input video formats, MP3 extraction, and 19 UI languages. Free + optional PRO (1-Year or Lifetime) via Microsoft Store (`9P9SKXLPL5RM`, `winget install 9P9SKXLPL5RM`).
 - [LinkSnap PDF](https://vreel.xyz/linksnap.html): 100% local Chromium Manifest V3 extension (Chrome, Thorium, Edge, Brave, Vivaldi, Opera) that captures full webpages or multi-screen selected areas into native PDF 1.4 with real clickable `/Link` annotations, Clean Print vector PDF with Smart Eraser and URL footnotes, and offline Tesseract WASM OCR (`rus+eng`). Zero servers, zero telemetry, zero ads, 19 languages.
 
+## Custom Development (Freelance)
+
+- [Custom Chrome Extensions & Desktop Apps](https://vreel.xyz/custom-dev.html): Vasyl Kolomiiets (VREEL Studio) is also available for freelance commissions — building custom Chromium Manifest V3 browser extensions (Chrome, Edge, Brave, Vivaldi, Opera) and lightweight privacy-first Windows desktop apps tailored to client requirements. Fair, negotiable pricing with direct developer contact and full source code ownership. Inquiries: `vireelst@gmail.com`.
+
 ## Localized Editions (Static SEO Pages)
 
-- English (default): [Home](https://vreel.xyz/) · [Video Compressor](https://vreel.xyz/compressor.html) · [LinkSnap PDF](https://vreel.xyz/linksnap.html)
-- Deutsch (`de`): [Startseite](https://vreel.xyz/de/) · [Video Compressor](https://vreel.xyz/de/compressor.html) · [LinkSnap PDF](https://vreel.xyz/de/linksnap.html)
-- Français (`fr`): [Accueil](https://vreel.xyz/fr/) · [Video Compressor](https://vreel.xyz/fr/compressor.html) · [LinkSnap PDF](https://vreel.xyz/fr/linksnap.html)
-- Polski (`pl`): [Strona główna](https://vreel.xyz/pl/) · [Video Compressor](https://vreel.xyz/pl/compressor.html) · [LinkSnap PDF](https://vreel.xyz/pl/linksnap.html)
-- Русский (`ru`): [Главная](https://vreel.xyz/ru/) · [Video Compressor](https://vreel.xyz/ru/compressor.html) · [LinkSnap PDF](https://vreel.xyz/ru/linksnap.html)
+- English (default): [Home](https://vreel.xyz/) · [Video Compressor](https://vreel.xyz/compressor.html) · [LinkSnap PDF](https://vreel.xyz/linksnap.html) · [Custom Dev](https://vreel.xyz/custom-dev.html)
+- Deutsch (`de`): [Startseite](https://vreel.xyz/de/) · [Video Compressor](https://vreel.xyz/de/compressor.html) · [LinkSnap PDF](https://vreel.xyz/de/linksnap.html) · [Auftragsentwicklung](https://vreel.xyz/de/custom-dev.html)
+- Français (`fr`): [Accueil](https://vreel.xyz/fr/) · [Video Compressor](https://vreel.xyz/fr/compressor.html) · [LinkSnap PDF](https://vreel.xyz/fr/linksnap.html) · [Sur mesure](https://vreel.xyz/fr/custom-dev.html)
+- Polski (`pl`): [Strona główna](https://vreel.xyz/pl/) · [Video Compressor](https://vreel.xyz/pl/compressor.html) · [LinkSnap PDF](https://vreel.xyz/pl/linksnap.html) · [Na zamówienie](https://vreel.xyz/pl/custom-dev.html)
+- Русский (`ru`): [Главная](https://vreel.xyz/ru/) · [Video Compressor](https://vreel.xyz/ru/compressor.html) · [LinkSnap PDF](https://vreel.xyz/ru/linksnap.html) · [На заказ](https://vreel.xyz/ru/custom-dev.html)
 
 ## Full Technical Reference
 
