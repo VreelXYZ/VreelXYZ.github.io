@@ -5,7 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LinkSnap PDF — Capture Webpages into Clickable PDFs (100% Local) | VREEL Studio</title>
   <meta name="description" content="Capture full webpages, multi-screen selected areas, or highlighted text into PDFs with real clickable links, clean print view, smart eraser, and local OCR. 100% local Chromium MV3 extension with zero servers." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="VREEL Studio" />
+  <meta name="theme-color" content="#16191D" />
   <link rel="canonical" href="https://vreel.xyz/linksnap.html" />
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://vreel.xyz/llms.txt" />
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
@@ -13,6 +17,7 @@
 
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="VREEL Studio" />
   <meta property="og:url" content="https://vreel.xyz/linksnap.html" />
   <meta property="og:title" content="LinkSnap PDF — Capture Webpages into Clickable PDFs" />
@@ -20,24 +25,97 @@
   <meta property="og:image" content="https://vreel.xyz/screenshots/linksnap_fullpage_dark.webp" />
   <meta property="og:image:width" content="1440" />
   <meta property="og:image:height" content="810" />
+  <meta property="og:image:alt" content="LinkSnap PDF dark theme preview showing full-page capture with clickable PDF links" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@vreelst" />
   <meta name="twitter:title" content="LinkSnap PDF — Webpages to Clickable PDFs (100% Local)" />
   <meta name="twitter:description" content="Full-page &amp; selected-area PDFs with clickable links, vector Clean Print with Eraser, and local WASM OCR. Zero servers, zero ads." />
   <meta name="twitter:image" content="https://vreel.xyz/screenshots/linksnap_fullpage_dark.webp" />
+  <meta name="twitter:image:alt" content="LinkSnap PDF dark theme preview showing full-page capture with clickable PDF links" />
 
-  <!-- Structured Data: SoftwareApplication + FAQPage -->
+  <!-- Structured Data: Organization + WebSite + WebPage + BreadcrumbList + SoftwareApplication + FAQPage -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": "https://vreel.xyz/#organization",
+        "name": "VREEL Studio",
+        "alternateName": "VREEL",
+        "url": "https://vreel.xyz/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://vreel.xyz/studio-logo.png",
+          "width": 512,
+          "height": 512
+        },
+        "email": "vireelst@gmail.com",
+        "sameAs": [
+          "https://x.com/vreelst",
+          "https://www.threads.com/@vreelx",
+          "https://www.reddit.com/r/VREELStudio/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://vreel.xyz/#website",
+        "name": "VREEL Studio",
+        "url": "https://vreel.xyz/",
+        "publisher": { "@id": "https://vreel.xyz/#organization" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://vreel.xyz/linksnap.html#webpage",
+        "url": "https://vreel.xyz/linksnap.html",
+        "name": "LinkSnap PDF — Capture Webpages into Clickable PDFs (100% Local) | VREEL Studio",
+        "description": "Capture full webpages, multi-screen selected areas, or highlighted text into PDFs with real clickable links, clean print view, smart eraser, and local OCR. 100% local Chromium MV3 extension with zero servers.",
+        "dateModified": "2026-12-24",
+        "inLanguage": "en",
+        "isPartOf": { "@id": "https://vreel.xyz/#website" },
+        "about": { "@id": "https://vreel.xyz/linksnap.html#software" },
+        "breadcrumb": { "@id": "https://vreel.xyz/linksnap.html#breadcrumb" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://vreel.xyz/linksnap.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "VREEL Studio",
+            "item": "https://vreel.xyz/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "LinkSnap PDF",
+            "item": "https://vreel.xyz/linksnap.html"
+          }
+        ]
+      },
+      {
         "@type": "SoftwareApplication",
+        "@id": "https://vreel.xyz/linksnap.html#software",
         "name": "LinkSnap PDF",
         "applicationCategory": "BrowserApplication",
-        "operatingSystem": "Chrome, Edge, Brave, Vivaldi, Opera (Chromium MV3)",
+        "applicationSubCategory": "Webpage to PDF & Screenshot Extension",
+        "operatingSystem": "Windows, macOS, Linux (Chromium Browsers)",
+        "browserRequirements": "Manifest V3 Chromium browser (Chrome, Thorium, Edge, Brave, Vivaldi, or Opera)",
+        "permissions": "activeTab, scripting, storage, contextMenus, https://api.polar.sh/*",
         "softwareVersion": "0.1.0",
+        "isAccessibleForFree": true,
         "url": "https://vreel.xyz/linksnap.html",
+        "inLanguage": ["en", "de", "es", "fr", "it", "pt", "ru", "uk", "pl", "ar", "zh", "ja", "ko", "cs", "tr", "nl", "sv", "id", "vi"],
+        "featureList": [
+          "Native PDF 1.4 export with real clickable /Link annotations",
+          "Lossless FlateDecode RGB, JPEG 96%, and JPEG 88% compression modes",
+          "Full-page and multi-screen selected-area capture with auto-scroll and scrollbar hiding",
+          "Clean Print / Vector PDF editor with URL footnotes, Smart Eraser, Undo, HTML, and Markdown export (PRO)",
+          "Experimental offline Tesseract.js WASM OCR (rus+eng) for detecting URLs inside images",
+          "100% local processing with zero backend servers, zero telemetry, zero ads, and no <all_urls> permission",
+          "Auto, Light, and Dark themes and 19 languages with Arabic RTL support"
+        ],
         "image": "https://vreel.xyz/screenshots/linksnap_fullpage_dark.webp",
         "screenshot": [
           "https://vreel.xyz/screenshots/linksnap_fullpage_dark.webp",
@@ -46,35 +124,21 @@
           "https://vreel.xyz/screenshots/linksnap_ocr_dark.webp"
         ],
         "description": "100% local Chromium MV3 extension that captures full pages, multi-screen selected areas, or highlighted text into PDFs with clickable links, Clean Print with Eraser, and offline Tesseract WASM OCR.",
-        "author": {
-          "@type": "Organization",
-          "name": "VREEL Studio",
-          "url": "https://vreel.xyz/",
-          "sameAs": [
-            "https://x.com/vreelst",
-            "https://www.threads.com/@vreelx",
-            "https://www.reddit.com/r/VREELStudio/"
-          ]
-        },
-        "offers": [
-          {
-            "@type": "Offer",
-            "name": "LinkSnap Free",
-            "price": "0",
-            "priceCurrency": "USD",
-            "availability": "https://schema.org/InStock",
-            "url": "https://vreel.xyz/linksnap.html#plans"
-          },
-          {
-            "@type": "Offer",
-            "name": "LinkSnap Pro (Yearly / Lifetime)",
-            "availability": "https://schema.org/InStock",
-            "url": "https://buy.polar.sh/polar_cl_kauReo1bdz47QM8y4HeGsu3ygPX1KNCpMlv0c03crfC"
-          }
-        ]
+        "author": { "@id": "https://vreel.xyz/#organization" },
+        "publisher": { "@id": "https://vreel.xyz/#organization" },
+        "offers": {
+          "@type": "Offer",
+          "name": "LinkSnap Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "description": "Free forever tier with 5 clickable A4 PDF exports per week, unlimited PNG/clipboard, Clean Print with Smart Eraser, HTML export, and local OCR links. Optional Pro (Yearly or Lifetime via Polar, up to 3 devices with 30-day offline grace) unlocks unlimited PDFs, Seamless single-sheet PDFs, and Markdown export.",
+          "url": "https://vreel.xyz/linksnap.html#plans"
+        }
       },
       {
         "@type": "FAQPage",
+        "@id": "https://vreel.xyz/linksnap.html#faq",
         "mainEntity": [
           {
             "@type": "Question",
@@ -102,10 +166,10 @@
           },
           {
             "@type": "Question",
-            "name": "What is included in Free vs. PRO?",
+            "name": "How does Pro licensing work with Polar?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Free includes 5 clickable A4 PDF exports per week, unlimited PNG and clipboard exports, full Clean Print / Vector PDF with Smart Eraser and HTML export, free local OCR links (Experimental), Dark/Light themes, and 19 languages. Pro (Yearly or Lifetime via Polar) unlocks unlimited PDF exports, Seamless single-sheet PDFs without A4 page breaks, and one-click Markdown export."
+              "text": "Choose a Yearly or one-time Lifetime license on Polar checkout (USD / EUR / PLN). You receive a license key immediately that activates up to 3 devices inside the extension with a 30-day offline grace period."
             }
           },
           {
@@ -122,6 +186,22 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Only minimal permissions: activeTab, scripting, storage, contextMenus, and host permission solely for https://api.polar.sh/* (for optional Pro license activation). It does not request <all_urls> or debugger access."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is included in LinkSnap Free vs. LinkSnap PRO?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "LinkSnap Free includes 5 clickable A4 PDF exports per week, unlimited PNG downloads and clipboard copy, full Clean Print / Vector PDF with Smart Eraser and HTML export, free local OCR links (Experimental), Dark/Light/Auto themes, and 19 languages. LinkSnap PRO (Yearly or Lifetime via Polar, up to 3 devices with 30-day offline grace) unlocks unlimited clickable PDFs, Seamless single-sheet PDFs without A4 page breaks, and one-click Markdown export."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is LinkSnap PDF different from Chrome Print to PDF or regular screenshot extensions?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Chrome Print to PDF often breaks sticky layouts, dark themes, and dashboards with print stylesheets, while regular screenshot extensions save flat images without clickable URLs. LinkSnap PDF preserves exact visual appearance while mapping visible DOM hyperlinks (and optional local OCR links) into native PDF 1.4 /Link annotations, plus includes a Clean Print vector PDF editor with Smart Eraser and URL footnotes — all 100% locally."
             }
           }
         ]
@@ -418,6 +498,46 @@
       color: var(--muted);
     }
 
+    /* Technical Specs Table */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+    }
+
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 520px;
+      font-size: 14px;
+    }
+
+    .spec-table th,
+    .spec-table td {
+      padding: 13px 18px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .spec-table th {
+      width: 30%;
+      color: var(--text);
+      font-weight: 600;
+      background: rgba(18, 21, 25, 0.45);
+    }
+
+    .spec-table td {
+      color: var(--muted);
+    }
+
+    .spec-table tr:last-child th,
+    .spec-table tr:last-child td {
+      border-bottom: 0;
+    }
+
     /* Free vs PRO */
     .plan-grid {
       display: grid;
@@ -626,14 +746,15 @@
 <body>
   <header>
     <div class="container nav">
-      <a href="index.html" class="brand" aria-label="VREEL Studio">
+      <a href="/" class="brand" aria-label="VREEL Studio">
         <span class="brand-word"><span class="v">V</span>REEL</span>
         <span class="brand-sub" aria-hidden="true"><span>S</span><span>T</span><span>U</span><span>D</span><span>I</span><span>O</span></span>
       </a>
 
-      <nav class="nav-links">
-        <a href="index.html" data-i18n="nav_home">All Apps</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/" data-i18n="nav_home">All Apps</a>
         <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#specs" data-i18n="nav_specs">Specs</a>
         <a href="#screenshots" data-i18n="nav_shots">Screenshots</a>
         <a href="#plans" data-i18n="nav_plans">Plans</a>
         <a href="#faq" data-i18n="nav_faq">FAQ</a>
@@ -650,7 +771,7 @@
 
   <main class="container">
     <section class="hero">
-      <img src="linksnap-logo.png" alt="LinkSnap PDF" class="hero-app-icon" />
+      <img src="linksnap-logo.png" alt="LinkSnap PDF icon" width="78" height="78" class="hero-app-icon" />
       <div class="hero-badge" data-i18n="badge">Chrome · Edge · Brave · Vivaldi · Opera · v0.1.0 · 100% Local</div>
       <h1 data-i18n="title">LinkSnap PDF</h1>
       <p data-i18n="subtitle">Capture full webpages, multi-screen selected areas, or highlighted text into crisp PDFs with real clickable links, clean print view with smart eraser, and local WASM OCR — with zero servers and zero ads.</p>
@@ -658,36 +779,36 @@
       <div class="hero-actions">
         <a id="cws-cta" href="#plans" class="btn btn-primary" data-cws-placeholder="true" data-i18n="cta_store">Chrome Web Store (Coming Soon)</a>
         <a href="https://buy.polar.sh/polar_cl_kauReo1bdz47QM8y4HeGsu3ygPX1KNCpMlv0c03crfC" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="cta_pro">Get Pro License (Polar)</a>
-        <a href="index.html" class="btn btn-secondary" data-i18n="cta_back">All VREEL Apps</a>
+        <a href="/" class="btn btn-secondary" data-i18n="cta_back">All VREEL Apps</a>
       </div>
 
       <div class="compat-bar" data-i18n="compat_bar">Manifest V3 · Chrome · Thorium · Edge · Brave · Vivaldi · Opera · 0 Servers</div>
     </section>
 
     <section id="screenshots">
-      <div class="section-title" data-i18n="section_shots">Screenshots</div>
+      <h2 class="section-title" data-i18n="section_shots">Screenshots</h2>
       <div class="shots-grid">
         <figure class="shot-card" onclick="openLightbox(this)">
-          <img src="screenshots/linksnap_fullpage_dark.webp" alt="LinkSnap PDF Full Page Screenshot-PDF with clickable links" loading="lazy" />
+          <img src="screenshots/linksnap_fullpage_dark.webp" alt="LinkSnap PDF Full Page Screenshot-PDF with clickable links" width="1440" height="810" loading="lazy" />
           <figcaption data-i18n="shot_1">Full-page capture to lossless PDF with clickable links highlighted (Dark theme)</figcaption>
         </figure>
         <figure class="shot-card" onclick="openLightbox(this)">
-          <img src="screenshots/linksnap_area_dark.webp" alt="LinkSnap PDF Multi-Screen Selected Area and Popup" loading="lazy" />
+          <img src="screenshots/linksnap_area_dark.webp" alt="LinkSnap PDF Multi-Screen Selected Area and Popup" width="1440" height="810" loading="lazy" />
           <figcaption data-i18n="shot_2">Multi-screen selected area capture with auto-scroll &amp; clean popup launcher</figcaption>
         </figure>
         <figure class="shot-card" onclick="openLightbox(this)">
-          <img src="screenshots/linksnap_cleanprint_light.webp" alt="LinkSnap PDF Clean Print Vector PDF and Smart Eraser" loading="lazy" />
+          <img src="screenshots/linksnap_cleanprint_light.webp" alt="LinkSnap PDF Clean Print Vector PDF and Smart Eraser" width="1440" height="810" loading="lazy" />
           <figcaption data-i18n="shot_3">Clean Print / Vector PDF with URL footnotes, Smart Eraser &amp; Undo (Light theme)</figcaption>
         </figure>
         <figure class="shot-card" onclick="openLightbox(this)">
-          <img src="screenshots/linksnap_ocr_dark.webp" alt="LinkSnap PDF Local OCR Links and 19 Languages" loading="lazy" />
+          <img src="screenshots/linksnap_ocr_dark.webp" alt="LinkSnap PDF Local OCR Links and 19 Languages" width="1440" height="810" loading="lazy" />
           <figcaption data-i18n="shot_4">Experimental offline WASM OCR links, 19 languages with RTL, and local privacy</figcaption>
         </figure>
       </div>
     </section>
 
     <section id="features">
-      <div class="section-title" data-i18n="section_features">Key Features</div>
+      <h2 class="section-title" data-i18n="section_features">Key Features</h2>
       <div class="feat-grid">
         <article class="feat-card">
           <h3 data-i18n="f1_t">Clickable Links in PDF</h3>
@@ -716,8 +837,76 @@
       </div>
     </section>
 
+    <section id="use-cases">
+      <h2 class="section-title" data-i18n="section_usecases">Best For</h2>
+      <div class="feat-grid">
+        <article class="feat-card">
+          <h3 data-i18n="uc1_t">Archiving Docs, Articles &amp; Receipts</h3>
+          <p data-i18n="uc1_d">Save webpages as sharp visual PDFs where every hyperlink stays clickable in Chrome, Adobe Acrobat, and Apple Preview.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="uc2_t">Clean Printing Without Ads</h3>
+          <p data-i18n="uc2_d">Remove clutter, sidebars, and popups with Smart Eraser and Undo, then export a vector PDF with printed URL footnotes or Markdown (PRO).</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="uc3_t">Private Dashboards &amp; Long Pages</h3>
+          <p data-i18n="uc3_d">Stitch multi-screen selections of internal tools or receipts 100% locally in your browser — zero cloud uploads and no &lt;all_urls&gt; permission.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="specs">
+      <h2 class="section-title" data-i18n="section_specs">Technical Specifications &amp; Privacy</h2>
+      <div class="table-wrap">
+        <table class="spec-table">
+          <tbody>
+            <tr>
+              <th data-i18n="sp_plat_k">Manifest &amp; Supported Browsers</th>
+              <td data-i18n="sp_plat_v">Manifest V3 · Google Chrome, Thorium, Microsoft Edge, Brave, Vivaldi, Opera</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_ver_k">Version</th>
+              <td>v0.1.0</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_cap_k">Capture Modes</th>
+              <td data-i18n="sp_cap_v">Full Page · Multi-Screen Selected Area (edge auto-scroll &amp; scrollbar hiding) · Clean Print / Highlighted Text or Picked Block</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_pdf_k">PDF Engine &amp; Compression</th>
+              <td data-i18n="sp_pdf_v">Native PDF 1.4 with real clickable /Link annotations · Lossless FlateDecode RGB, JPEG 96%, JPEG 88% · A4 or Seamless single-sheet (PRO)</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_exp_k">Export Formats</th>
+              <td data-i18n="sp_exp_v">Clickable PDF, Vector Clean Print PDF (with URL footnotes), PNG, Clipboard Copy, HTML, and Markdown (PRO)</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_ocr_k">Local OCR Engine</th>
+              <td data-i18n="sp_ocr_v">Bundled Tesseract.js (Apache-2.0) WASM with rus+eng models · Warm Coral highlights &amp; Undo/Redo (Experimental, free)</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_perm_k">Required Permissions</th>
+              <td><code>activeTab</code>, <code>scripting</code>, <code>storage</code>, <code>contextMenus</code>, <code>https://api.polar.sh/*</code> <span data-i18n="sp_perm_note">(no &lt;all_urls&gt;, no debugger)</span></td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_priv_k">Privacy &amp; Storage</th>
+              <td data-i18n="sp_priv_v">100% local in browser via chrome.storage.local and IndexedDB · zero servers, zero telemetry, zero ads · external call only if activating a Pro key</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_ui_k">UI &amp; Localization</th>
+              <td data-i18n="sp_ui_v">Auto, Light &amp; Dark themes · 19 languages with Arabic RTL layout support (EN, DE, ES, FR, IT, PT, RU, UK, PL, AR, ZH, JA, KO, CS, TR, NL, SV, ID, VI)</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_lic_k">Licensing</th>
+              <td data-i18n="sp_lic_v">Free forever (5 clickable PDFs/week + unlimited PNG, Clean Print &amp; OCR) · optional PRO (Yearly or Lifetime via Polar, up to 3 devices, 30-day offline grace)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
     <section id="plans">
-      <div class="section-title" data-i18n="section_plans">Free vs. PRO</div>
+      <h2 class="section-title" data-i18n="section_plans">Free vs. PRO</h2>
       <div class="plan-grid">
         <div class="plan-card">
           <span class="plan-tag" data-i18n="free_tag">Free Forever</span>
@@ -746,7 +935,7 @@
     </section>
 
     <section id="faq">
-      <div class="section-title" data-i18n="section_faq">FAQ</div>
+      <h2 class="section-title" data-i18n="section_faq">FAQ</h2>
       <div class="faq-list">
         <details class="faq-item" open>
           <summary data-i18n="q1">Does LinkSnap PDF upload webpages or screenshots to any server?</summary>
@@ -771,6 +960,14 @@
         <details class="faq-item">
           <summary data-i18n="q6">Which permissions does the extension require?</summary>
           <p data-i18n="a6">Only minimal permissions: activeTab, scripting, storage, contextMenus, and host permission solely for https://api.polar.sh/* (for optional Pro license activation). It does not request &lt;all_urls&gt; or debugger access.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q7">What is included in LinkSnap Free vs. LinkSnap PRO?</summary>
+          <p data-i18n="a7">LinkSnap Free includes 5 clickable A4 PDF exports per week, unlimited PNG downloads and clipboard copy, full Clean Print / Vector PDF with Smart Eraser and HTML export, free local OCR links (Experimental), Dark/Light/Auto themes, and 19 languages. LinkSnap PRO (Yearly or Lifetime via Polar, up to 3 devices with 30-day offline grace) unlocks unlimited clickable PDFs, Seamless single-sheet PDFs without A4 page breaks, and one-click Markdown export.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q8">How is LinkSnap PDF different from Chrome Print to PDF or regular screenshot extensions?</summary>
+          <p data-i18n="a8">Chrome Print to PDF often breaks sticky layouts, dark themes, and dashboards with print stylesheets, while regular screenshot extensions save flat images without clickable URLs. LinkSnap PDF preserves exact visual appearance while mapping visible DOM hyperlinks (and optional local OCR links) into native PDF 1.4 /Link annotations, plus includes a Clean Print vector PDF editor with Smart Eraser and URL footnotes — all 100% locally.</p>
         </details>
       </div>
     </section>
@@ -803,7 +1000,8 @@
     <div class="footer-row">
       <span>© <span id="year">2026</span> VREEL Studio</span>
       <div class="footer-links">
-        <a href="index.html" data-i18n="nav_home">All Apps</a>
+        <a href="/" data-i18n="nav_home">All Apps</a>
+        <a href="compressor.html">VREEL Video Compressor</a>
         <a href="privacy-linksnap.html" data-i18n="nav_privacy">Privacy Policy</a>
         <a href="mailto:vireelst@gmail.com">vireelst@gmail.com</a>
       </div>
@@ -826,6 +1024,7 @@
       en: {
         nav_home: "All Apps",
         nav_features: "Features",
+        nav_specs: "Specs",
         nav_shots: "Screenshots",
         nav_plans: "Plans",
         nav_faq: "FAQ",
@@ -855,6 +1054,33 @@
         f5_d: "Auto, Light, and Dark themes synced between popup and preview. Localized into 19 languages with auto-detection and Arabic RTL layout support.",
         f6_t: "100% Local & Minimal Permissions",
         f6_d: "Zero backend servers, zero telemetry, zero ads, and no <all_urls> permission. Only activeTab, scripting, storage, contextMenus, and optional Polar license validation.",
+        section_usecases: "Best For",
+        uc1_t: "Archiving Docs, Articles & Receipts",
+        uc1_d: "Save webpages as sharp visual PDFs where every hyperlink stays clickable in Chrome, Adobe Acrobat, and Apple Preview.",
+        uc2_t: "Clean Printing Without Ads",
+        uc2_d: "Remove clutter, sidebars, and popups with Smart Eraser and Undo, then export a vector PDF with printed URL footnotes or Markdown (PRO).",
+        uc3_t: "Private Dashboards & Long Pages",
+        uc3_d: "Stitch multi-screen selections of internal tools or receipts 100% locally in your browser — zero cloud uploads and no <all_urls> permission.",
+        section_specs: "Technical Specifications & Privacy",
+        sp_plat_k: "Manifest & Supported Browsers",
+        sp_plat_v: "Manifest V3 · Google Chrome, Thorium, Microsoft Edge, Brave, Vivaldi, Opera",
+        sp_ver_k: "Version",
+        sp_cap_k: "Capture Modes",
+        sp_cap_v: "Full Page · Multi-Screen Selected Area (edge auto-scroll & scrollbar hiding) · Clean Print / Highlighted Text or Picked Block",
+        sp_pdf_k: "PDF Engine & Compression",
+        sp_pdf_v: "Native PDF 1.4 with real clickable /Link annotations · Lossless FlateDecode RGB, JPEG 96%, JPEG 88% · A4 or Seamless single-sheet (PRO)",
+        sp_exp_k: "Export Formats",
+        sp_exp_v: "Clickable PDF, Vector Clean Print PDF (with URL footnotes), PNG, Clipboard Copy, HTML, and Markdown (PRO)",
+        sp_ocr_k: "Local OCR Engine",
+        sp_ocr_v: "Bundled Tesseract.js (Apache-2.0) WASM with rus+eng models · Warm Coral highlights & Undo/Redo (Experimental, free)",
+        sp_perm_k: "Required Permissions",
+        sp_perm_note: "(no <all_urls>, no debugger)",
+        sp_priv_k: "Privacy & Storage",
+        sp_priv_v: "100% local in browser via chrome.storage.local and IndexedDB · zero servers, zero telemetry, zero ads · external call only if activating a Pro key",
+        sp_ui_k: "UI & Localization",
+        sp_ui_v: "Auto, Light & Dark themes · 19 languages with Arabic RTL layout support (EN, DE, ES, FR, IT, PT, RU, UK, PL, AR, ZH, JA, KO, CS, TR, NL, SV, ID, VI)",
+        sp_lic_k: "Licensing",
+        sp_lic_v: "Free forever (5 clickable PDFs/week + unlimited PNG, Clean Print & OCR) · optional PRO (Yearly or Lifetime via Polar, up to 3 devices, 30-day offline grace)",
         section_plans: "Free vs. PRO",
         free_tag: "Free Forever",
         free_title: "LinkSnap Free",
@@ -884,12 +1110,17 @@
         a5: "When toggled on in the preview toolbar, bundled Tesseract WASM (rus+eng) scans images locally in your browser, detects printed URLs, highlights them in Warm Coral with Undo/Redo removal controls, and adds them to your exported PDF without modifying existing DOM links.",
         q6: "Which permissions does the extension require?",
         a6: "Only minimal permissions: activeTab, scripting, storage, contextMenus, and host permission solely for https://api.polar.sh/* (for optional Pro license activation). It does not request <all_urls> or debugger access.",
+        q7: "What is included in LinkSnap Free vs. LinkSnap PRO?",
+        a7: "LinkSnap Free includes 5 clickable A4 PDF exports per week, unlimited PNG downloads and clipboard copy, full Clean Print / Vector PDF with Smart Eraser and HTML export, free local OCR links (Experimental), Dark/Light/Auto themes, and 19 languages. LinkSnap PRO (Yearly or Lifetime via Polar, up to 3 devices with 30-day offline grace) unlocks unlimited clickable PDFs, Seamless single-sheet PDFs without A4 page breaks, and one-click Markdown export.",
+        q8: "How is LinkSnap PDF different from Chrome Print to PDF or regular screenshot extensions?",
+        a8: "Chrome Print to PDF often breaks sticky layouts, dark themes, and dashboards with print stylesheets, while regular screenshot extensions save flat images without clickable URLs. LinkSnap PDF preserves exact visual appearance while mapping visible DOM hyperlinks (and optional local OCR links) into native PDF 1.4 /Link annotations, plus includes a Clean Print vector PDF editor with Smart Eraser and URL footnotes — all 100% locally.",
         footer_note: "LinkSnap PDF bundles Tesseract.js (Apache-2.0) and language models (rus+eng) locally for optional offline OCR link detection.",
         sup_social_label: "Updates, devlog & community"
       },
       pl: {
         nav_home: "Wszystkie aplikacje",
         nav_features: "Funkcje",
+        nav_specs: "Specyfikacja",
         nav_shots: "Zrzuty ekranu",
         nav_plans: "Plany",
         nav_faq: "FAQ",
@@ -919,6 +1150,33 @@
         f5_d: "Motywy Auto, Light i Dark synchronizowane między popupem i podglądem. 19 języków z automatycznym wykrywaniem i obsługą RTL dla języka arabskiego.",
         f6_t: "100% lokalnie i minimum uprawnień",
         f6_d: "Zero serwerów, zero telemetrii, zero reklam i brak uprawnienia <all_urls>. Tylko activeTab, scripting, storage, contextMenus oraz opcjonalna weryfikacja licencji Polar.",
+        section_usecases: "Najlepsze zastosowania",
+        uc1_t: "Archiwizacja dokumentacji i artykułów",
+        uc1_d: "Zapisuj strony jako ostre wizualne pliki PDF, w których każdy link pozostaje klikalny w Chrome, Adobe Acrobat i Apple Preview.",
+        uc2_t: "Czysty wydruk bez reklam",
+        uc2_d: "Usuwaj panele boczne i popupy za pomocą gumki i Cofnij, a następnie eksportuj wektorowy PDF z podpisami URL lub Markdown (PRO).",
+        uc3_t: "Prywatne panele i długie strony",
+        uc3_d: "Łącz wieloekranowe zaznaczenia wewnętrznych narzędzi i potwierdzeń w 100% lokalnie — zero chmury i brak <all_urls>.",
+        section_specs: "Specyfikacja techniczna i prywatność",
+        sp_plat_k: "Manifest i przeglądarki",
+        sp_plat_v: "Manifest V3 · Google Chrome, Thorium, Microsoft Edge, Brave, Vivaldi, Opera",
+        sp_ver_k: "Wersja",
+        sp_cap_k: "Tryby przechwytywania",
+        sp_cap_v: "Cała strona · Wieloekranowy obszar (auto-przewijanie i ukrywanie pasków) · Czysty wydruk / zaznaczony tekst lub blok",
+        sp_pdf_k: "Silnik PDF i kompresja",
+        sp_pdf_v: "Natywny PDF 1.4 z klikalnymi adnotacjami /Link · Bezstratny FlateDecode RGB, JPEG 96%, JPEG 88% · A4 lub ciągły arkusz (PRO)",
+        sp_exp_k: "Formaty eksportu",
+        sp_exp_v: "Klikalny PDF, wektorowy PDF do druku (z podpisami URL), PNG, schowek, HTML i Markdown (PRO)",
+        sp_ocr_k: "Lokalny silnik OCR",
+        sp_ocr_v: "Wbudowany Tesseract.js (Apache-2.0) WASM z modelami rus+eng · Warm Coral i Cofnij/Ponów (eksperyment, za darmo)",
+        sp_perm_k: "Wymagane uprawnienia",
+        sp_perm_note: "(bez <all_urls> i debugger)",
+        sp_priv_k: "Prywatność i pamięć",
+        sp_priv_v: "100% lokalnie w chrome.storage.local i IndexedDB · 0 serwerów, 0 telemetrii, 0 reklam · połączenie tylko przy aktywacji Pro",
+        sp_ui_k: "Interfejs i języki",
+        sp_ui_v: "Motywy Auto, Light i Dark · 19 języków z obsługą arabskiego RTL (EN, DE, ES, FR, IT, PT, RU, UK, PL, AR, ZH, JA, KO, CS, TR, NL, SV, ID, VI)",
+        sp_lic_k: "Licencja",
+        sp_lic_v: "Darmowa na zawsze (5 klikalnych PDF/tydz. + nielimitowany PNG, Clean Print i OCR) · opcjonalny PRO (rok lub dożywotnio przez Polar, 3 urządzenia, 30 dni offline)",
         section_plans: "Darmowa vs. PRO",
         free_tag: "Zawsze darmowa",
         free_title: "LinkSnap Free",
@@ -948,12 +1206,17 @@
         a5: "Po włączeniu przełącznika na pasku podglądu wbudowany Tesseract WASM (rus+eng) lokalnie skanuje obrazy, wykrywa adresy URL, podświetla je kolorem Warm Coral z opcją usunięcia (Cofnij/Ponów) i dodaje do eksportowanego PDF bez naruszania linków DOM.",
         q6: "Jakich uprawnień wymaga rozszerzenie?",
         a6: "Wyłącznie minimalnych: activeTab, scripting, storage, contextMenus oraz dostępu do https://api.polar.sh/* (dla opcjonalnej aktywacji Pro). Brak <all_urls> i debugger.",
+        q7: "Co zawiera LinkSnap Free, a co LinkSnap PRO?",
+        a7: "LinkSnap Free obejmuje 5 klikalnych eksportów PDF A4 tygodniowo, nielimitowany PNG i schowek, pełny czysty wydruk / PDF wektorowy z gumką i eksportem HTML, darmowy lokalny OCR linków (eksperyment), motywy Dark/Light/Auto i 19 języków. LinkSnap PRO (rok lub dożywotnio przez Polar, maks. 3 urządzenia, 30 dni offline) odblokowuje nielimitowane klikalne PDF, ciągły arkusz PDF bez podziału A4 oraz eksport Markdown jednym kliknięciem.",
+        q8: "Czym LinkSnap PDF różni się od Drukuj do PDF w Chrome lub zwykłych zrzutów ekranu?",
+        a8: "Drukowanie do PDF w Chrome często psuje przyklejone nagłówki, ciemne motywy i panele przez style wydruku, a zwykłe rozszerzenia do zrzutów zapisują płaskie obrazy bez klikalnych linków. LinkSnap PDF zachowuje dokładny wygląd strony i przenosi linki DOM (oraz opcjonalne linki OCR) jako natywne adnotacje PDF 1.4 /Link, a dodatkowo oferuje czysty wektorowy PDF z gumką i podpisami URL — w 100% lokalnie.",
         footer_note: "LinkSnap PDF zawiera lokalnie Tesseract.js (Apache-2.0) oraz modele językowe (rus+eng) do opcjonalnego wykrywania linków OCR offline.",
         sup_social_label: "Aktualności, devlog i społeczność"
       },
       ru: {
         nav_home: "Все программы",
         nav_features: "Возможности",
+        nav_specs: "Характеристики",
         nav_shots: "Скриншоты",
         nav_plans: "Тарифы",
         nav_faq: "FAQ",
@@ -983,6 +1246,33 @@
         f5_d: "Темы Auto, Light и Dark синхронизируются между popup и предпросмотром. Перевод на 19 языков с автоопределением и поддержкой RTL для арабского.",
         f6_t: "100% локально и минимум прав",
         f6_d: "Ноль серверов, ноль телеметрии, ноль рекламы и без разрешения <all_urls>. Только activeTab, scripting, storage, contextMenus и опциональная проверка лицензии Polar.",
+        section_usecases: "Для каких задач подходит",
+        uc1_t: "Архив статей, документации и чеков",
+        uc1_d: "Сохраняйте веб-страницы в чёткие визуальные PDF, где все ссылки остаются кликабельными в Chrome, Adobe Acrobat и Apple Preview.",
+        uc2_t: "Чистая печать без рекламы",
+        uc2_d: "Убирайте лишние блоки, сайдбары и баннеры ластиком с отменой Undo, затем сохраняйте векторный PDF с подписями URL или Markdown (PRO).",
+        uc3_t: "Приватные панели и длинные страницы",
+        uc3_d: "Склеивайте многоэкранные фрагменты внутренних дашбордов и чеков на 100% локально в браузере — без облака и <all_urls>.",
+        section_specs: "Технические характеристики и приватность",
+        sp_plat_k: "Манифест и браузеры",
+        sp_plat_v: "Manifest V3 · Google Chrome, Thorium, Microsoft Edge, Brave, Vivaldi, Opera",
+        sp_ver_k: "Версия",
+        sp_cap_k: "Режимы захвата",
+        sp_cap_v: "Вся страница · Многоэкранная область (автоскролл и скрытие скроллбаров) · Чистая печать / выделенный текст или блок",
+        sp_pdf_k: "Движок PDF и сжатие",
+        sp_pdf_v: "Нативный PDF 1.4 с кликабельными аннотациями /Link · FlateDecode RGB без потерь, JPEG 96%, JPEG 88% · A4 или единый лист (PRO)",
+        sp_exp_k: "Форматы экспорта",
+        sp_exp_v: "Кликабельный PDF, векторный PDF чистой печати (с подписями URL), PNG, буфер обмена, HTML и Markdown (PRO)",
+        sp_ocr_k: "Локальный движок OCR",
+        sp_ocr_v: "Встроенный Tesseract.js (Apache-2.0) WASM с моделями rus+eng · подсветка Warm Coral и Undo/Redo (эксперимент, бесплатно)",
+        sp_perm_k: "Необходимые права",
+        sp_perm_note: "(без <all_urls> и debugger)",
+        sp_priv_k: "Приватность и хранилище",
+        sp_priv_v: "100% локально в chrome.storage.local и IndexedDB · 0 серверов, 0 телеметрии, 0 рекламы · внешний запрос только при активации ключа Pro",
+        sp_ui_k: "Интерфейс и локализация",
+        sp_ui_v: "Темы Auto, Light и Dark · 19 языков с поддержкой арабского RTL (EN, DE, ES, FR, IT, PT, RU, UK, PL, AR, ZH, JA, KO, CS, TR, NL, SV, ID, VI)",
+        sp_lic_k: "Лицензия",
+        sp_lic_v: "Бесплатно навсегда (5 кликабельных PDF/нед. + безлимитный PNG, Clean Print и OCR) · опциональный PRO (год или навсегда через Polar, до 3 устройств, 30 дней офлайн)",
         section_plans: "Free и PRO",
         free_tag: "Бесплатно навсегда",
         free_title: "LinkSnap Free",
@@ -1012,6 +1302,10 @@
         a5: "При включении тумблера в предпросмотре встроенный Tesseract WASM (rus+eng) локально сканирует изображения, находит URL, подсвечивает их цветом Warm Coral с возможностью удалить (Undo/Redo) и добавляет в PDF, не затрагивая существующие DOM-ссылки.",
         q6: "Какие разрешения запрашивает расширение?",
         a6: "Только минимальные: activeTab, scripting, storage, contextMenus и доступ к https://api.polar.sh/* (для опциональной активации Pro). Без <all_urls> и debugger.",
+        q7: "Что входит в LinkSnap Free и LinkSnap PRO?",
+        a7: "LinkSnap Free включает 5 кликабельных A4 PDF в неделю, безлимитное сохранение PNG и копирование в буфер, полную чистую печать / векторный PDF с ластиком и экспортом HTML, бесплатный локальный OCR ссылок (эксперимент), темы Dark/Light/Auto и 19 языков. LinkSnap PRO (год или навсегда через Polar, до 3 устройств с 30-дневным офлайн-грейсом) открывает безлимитные кликабельные PDF, единый бесшовный лист PDF без разрывов A4 и экспорт в Markdown в один клик.",
+        q8: "Чем LinkSnap PDF отличается от «Печать в PDF» в Chrome или обычных скриншотеров?",
+        a8: "«Печать в PDF» в Chrome часто ломает липкие шапки, тёмные темы и дашборды из-за стилей печати, а обычные скриншотеры сохраняют плоскую картинку без кликабельных ссылок. LinkSnap PDF сохраняет точный вид страницы и переносит видимые DOM-ссылки (и опциональные OCR-ссылки) в нативные аннотации PDF 1.4 /Link, а также включает векторный редактор чистой печати с ластиком и подписями URL — всё на 100% локально.",
         footer_note: "LinkSnap PDF включает локальный движок Tesseract.js (Apache-2.0) и языковые модели (rus+eng) для опционального офлайн OCR-поиска ссылок.",
         sup_social_label: "Обновления, devlog и сообщество"
       }

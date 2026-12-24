@@ -1,11 +1,20 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VREEL Studio — Apps for Windows, Chrome &amp; Android</title>
-  <meta name="description" content="VREEL Studio builds fast, clean, privacy-first apps for Windows, Chromium browsers, and Android — including VREEL Video Compressor and LinkSnap PDF." />
+  <title>VREEL Studio — Fast, Privacy-First Apps for Windows, Chrome &amp; Android</title>
+  <meta name="description" content="VREEL Studio builds fast, clean, ad-free, 100% local apps for Windows, Chromium browsers, and Android — including VREEL Video Compressor (GPU offline compression &amp; blur editor) and LinkSnap PDF (clickable PDF extension)." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="VREEL Studio" />
+  <meta name="theme-color" content="#16191D" />
   <link rel="canonical" href="https://vreel.xyz/" />
+  <script>
+    if (window.location.protocol.startsWith("http") && /\/index\.html$/i.test(window.location.pathname)) {
+      window.location.replace("/" + window.location.search + window.location.hash);
+    }
+  </script>
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://vreel.xyz/llms.txt" />
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
@@ -13,6 +22,7 @@
 
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="VREEL Studio" />
   <meta property="og:url" content="https://vreel.xyz/" />
   <meta property="og:title" content="VREEL Studio — Fast, Privacy-First Apps for Windows, Chrome &amp; Android" />
@@ -20,11 +30,13 @@
   <meta property="og:image" content="https://vreel.xyz/screenshots/main_dark.webp" />
   <meta property="og:image:width" content="1440" />
   <meta property="og:image:height" content="810" />
+  <meta property="og:image:alt" content="VREEL Studio apps dark theme preview" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@vreelst" />
   <meta name="twitter:title" content="VREEL Studio — Apps for Windows, Chrome &amp; Android" />
   <meta name="twitter:description" content="Fast, clean, privacy-first utilities for Windows, Chromium browsers, and Android." />
   <meta name="twitter:image" content="https://vreel.xyz/screenshots/main_dark.webp" />
+  <meta name="twitter:image:alt" content="VREEL Studio apps dark theme preview" />
 
   <script type="application/ld+json">
   {
@@ -32,20 +44,150 @@
     "@graph": [
       {
         "@type": "Organization",
+        "@id": "https://vreel.xyz/#organization",
         "name": "VREEL Studio",
+        "alternateName": "VREEL",
         "url": "https://vreel.xyz/",
-        "logo": "https://vreel.xyz/studio-logo.png",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://vreel.xyz/studio-logo.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Independent software studio building fast, clean, ad-free, 100% local utilities for Windows, Chromium browsers, and Android.",
         "email": "vireelst@gmail.com",
+        "founder": {
+          "@type": "Person",
+          "name": "Vasyl Kolomiiets"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "PL"
+        },
         "sameAs": [
           "https://x.com/vreelst",
           "https://www.threads.com/@vreelx",
           "https://www.reddit.com/r/VREELStudio/"
+        ],
+        "knowsAbout": [
+          "Offline video compression",
+          "GPU video encoding",
+          "Video blur and watermark masking",
+          "Chromium Manifest V3 extensions",
+          "Clickable PDF generation",
+          "Local WASM OCR",
+          "Privacy-first desktop software"
         ]
       },
       {
         "@type": "WebSite",
+        "@id": "https://vreel.xyz/#website",
         "name": "VREEL Studio",
-        "url": "https://vreel.xyz/"
+        "url": "https://vreel.xyz/",
+        "publisher": { "@id": "https://vreel.xyz/#organization" },
+        "inLanguage": ["en", "pl", "ru"]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://vreel.xyz/#webpage",
+        "url": "https://vreel.xyz/",
+        "name": "VREEL Studio — Fast, Privacy-First Apps for Windows, Chrome & Android",
+        "description": "VREEL Studio builds fast, clean, ad-free, 100% local apps for Windows, Chromium browsers, and Android — including VREEL Video Compressor and LinkSnap PDF.",
+        "dateModified": "2026-12-24",
+        "inLanguage": "en",
+        "isPartOf": { "@id": "https://vreel.xyz/#website" },
+        "about": { "@id": "https://vreel.xyz/#organization" },
+        "mainEntity": { "@id": "https://vreel.xyz/#software-list" }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://vreel.xyz/#software-list",
+        "name": "VREEL Studio Applications",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://vreel.xyz/compressor.html#software",
+              "name": "VREEL Video Compressor",
+              "applicationCategory": "MultimediaApplication",
+              "operatingSystem": "Windows 10, Windows 11",
+              "softwareVersion": "1.4.3",
+              "url": "https://vreel.xyz/compressor.html",
+              "downloadUrl": "https://apps.microsoft.com/detail/9P9SKXLPL5RM",
+              "description": "Fast offline Windows video compressor and multi-zone timeline blur editor with GPU acceleration (NVIDIA NVENC, AMD AMF, Intel QSV) and instant output size forecast.",
+              "author": { "@id": "https://vreel.xyz/#organization" },
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "url": "https://apps.microsoft.com/detail/9P9SKXLPL5RM"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://vreel.xyz/linksnap.html#software",
+              "name": "LinkSnap PDF",
+              "applicationCategory": "BrowserApplication",
+              "operatingSystem": "Windows, macOS, Linux (Chromium Browsers)",
+              "softwareVersion": "0.1.0",
+              "url": "https://vreel.xyz/linksnap.html",
+              "description": "100% local Chromium Manifest V3 extension that captures full webpages or multi-screen areas into PDFs with real clickable links, Clean Print with Smart Eraser, and local WASM OCR.",
+              "author": { "@id": "https://vreel.xyz/#organization" },
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "url": "https://vreel.xyz/linksnap.html#plans"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://vreel.xyz/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What apps does VREEL Studio make?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "VREEL Studio currently develops VREEL Video Compressor (an offline GPU-accelerated video compressor and multi-zone blur editor for Windows 10/11) and LinkSnap PDF (a 100% local Chromium MV3 extension for capturing webpages into PDFs with clickable links). Additional utilities for Windows and Android are in development."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do VREEL Studio apps process files locally without ads or uploads?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Both apps process media files and webpages 100% locally on your device with zero ads and zero watermarks. LinkSnap PDF has zero backend servers or telemetry (only optional Polar license checks for Pro keys). VREEL Video Compressor bundles its processing engine locally and may send only anonymous crash diagnostics to EU-hosted Sentry without any video data or filenames."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are VREEL Studio apps free to use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Both VREEL Video Compressor and LinkSnap PDF offer generous free tiers with no ads or watermarks. Optional PRO upgrades (1-Year or Lifetime) unlock power features such as unlimited batch video compression via Microsoft Store and unlimited clickable PDFs, seamless single-sheet PDFs, and Markdown export via Polar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who develops VREEL Studio and how can I contact support?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "VREEL Studio is developed by Vasyl Kolomiiets in Poland. For support, bug reports, or feedback, email vireelst@gmail.com or reach out on X (@vreelst), Threads (@vreelx), or Reddit (r/VREELStudio)."
+            }
+          }
+        ]
       }
     ]
   }
@@ -299,7 +441,7 @@
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
     }
 
-    .app-meta h2 {
+    .app-meta h3 {
       margin: 0 0 4px;
       font-size: 22px;
       line-height: 1.2;
@@ -380,6 +522,54 @@
       margin-bottom: 10px;
     }
 
+    /* Comparison Table */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+    }
+
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 600px;
+      font-size: 14px;
+    }
+
+    .compare-table th,
+    .compare-table td {
+      padding: 13px 18px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .compare-table thead th {
+      background: var(--surface-deep);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .compare-table tbody th {
+      color: var(--text);
+      font-weight: 600;
+      width: 22%;
+      white-space: nowrap;
+    }
+
+    .compare-table tbody td {
+      color: var(--muted);
+      width: 39%;
+    }
+
+    .compare-table tbody tr:last-child th,
+    .compare-table tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
     /* Screenshots Gallery */
     .shots-grid {
       display: grid;
@@ -418,6 +608,47 @@
       font-weight: 600;
       color: var(--muted);
       border-top: 1px solid var(--border-subtle);
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    details.faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 14px 18px;
+    }
+
+    details.faq-item summary {
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: "+";
+      color: var(--accent);
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+    }
+    details.faq-item[open] summary::after { content: "−"; }
+
+    details.faq-item p {
+      margin: 10px 0 2px;
+      color: var(--muted);
+      font-size: 14px;
     }
 
     .lightbox {
@@ -636,11 +867,12 @@
         <span class="brand-sub" aria-hidden="true"><span>S</span><span>T</span><span>U</span><span>D</span><span>I</span><span>O</span></span>
       </a>
 
-      <nav class="nav-links">
-        <a href="#apps" data-i18n="nav_apps">Программы</a>
-        <a href="#screenshots" data-i18n="nav_shots">Скриншоты</a>
-        <a href="#support" data-i18n="nav_support">Поддержка</a>
-        <a href="privacy.html" data-i18n="nav_privacy">Конфиденциальность</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#apps" data-i18n="nav_apps">Apps</a>
+        <a href="#screenshots" data-i18n="nav_shots">Screenshots</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        <a href="#support" data-i18n="nav_support">Support</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Privacy Policy</a>
       </nav>
 
       <div class="lang-toggle" role="group" aria-label="Language">
@@ -653,134 +885,198 @@
 
   <main id="top" class="container">
     <section class="hero">
-      <div class="hero-badge" data-i18n="hero_badge">Windows, Chrome &amp; Android · Без рекламы</div>
-      <h1 data-i18n="hero_title">Удобные программы для Windows, браузера и Android без лишнего шума</h1>
-      <p data-i18n="hero_desc">Минималистичные утилиты VREEL Studio: быстрые, приватные и понятные — без рекламы, мусора и лишних шагов.</p>
+      <div class="hero-badge" data-i18n="hero_badge">Windows, Chrome &amp; Android · Ad-Free</div>
+      <h1 data-i18n="hero_title">Clean, fast apps for Windows, browsers, and Android</h1>
+      <p data-i18n="hero_desc">Minimalist utilities by VREEL Studio: fast, private, and straightforward — built without ads or unnecessary bloat.</p>
       <div class="hero-actions">
-        <a href="#apps" class="btn btn-primary" data-i18n="hero_cta_apps">Смотреть программы</a>
-        <a href="#support" class="btn btn-secondary" data-i18n="hero_cta_support">Связаться с поддержкой</a>
+        <a href="#apps" class="btn btn-primary" data-i18n="hero_cta_apps">Explore Apps</a>
+        <a href="#support" class="btn btn-secondary" data-i18n="hero_cta_support">Contact Support</a>
       </div>
     </section>
 
     <section id="apps">
-      <div class="section-title" data-i18n="section_apps">Программы</div>
+      <h2 class="section-title" data-i18n="section_apps">Apps</h2>
       <div class="apps-grid">
-        <!-- Featured App: VREEL Compressor -->
+        <!-- Featured App: VREEL Video Compressor -->
         <article class="card">
           <div class="app-head">
-            <img src="logo.png" alt="VREEL Compressor" class="app-icon" />
+            <img src="logo.png" alt="VREEL Video Compressor icon" width="64" height="64" class="app-icon" />
             <div class="app-meta">
-              <h2>VREEL Compressor</h2>
+              <h3>VREEL Video Compressor</h3>
               <span class="app-platform" data-i18n="comp_platform">Windows 10 / 11 · Microsoft Store</span>
             </div>
           </div>
 
           <p class="app-desc" data-i18n="comp_desc">
-            Быстрое пакетное сжатие видео с аппаратным ускорением и встроенным редактором многозонного размытия по времени для аккуратного скрытия логотипов и лишних деталей.
+            Fast batch video compression with hardware GPU acceleration and a built-in multi-zone, time-interval blur editor for clean logo and detail masking.
           </p>
 
           <ul class="features">
             <li data-i18n="f_gpu">GPU: NVENC · QSV · AMF</li>
-            <li data-i18n="f_blur">Умное размытие и лассо</li>
-            <li data-i18n="f_time">Зоны по отрезкам времени</li>
-            <li data-i18n="f_queue">Плавная очередь 100+ видео</li>
-            <li data-i18n="f_forecast">Быстрый прогноз размера</li>
-            <li data-i18n="f_mp3">Извлечение MP3 · faststart MP4</li>
-            <li data-i18n="f_themes">Темы Dark &amp; Light · 19 языков</li>
+            <li data-i18n="f_blur">Smart Blur &amp; Lasso</li>
+            <li data-i18n="f_time">Timed Mask Intervals</li>
+            <li data-i18n="f_queue">Smooth 100+ Video Queue</li>
+            <li data-i18n="f_forecast">Fast Size Forecast</li>
+            <li data-i18n="f_mp3">MP3 Extract · faststart MP4</li>
+            <li data-i18n="f_themes">Dark &amp; Light Themes · 19 Languages</li>
           </ul>
 
           <div class="app-actions">
-            <a href="https://apps.microsoft.com/detail/9P9SKXLPL5RM" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="comp_btn_primary">Скачать в Microsoft Store</a>
-            <a href="compressor.html" class="btn btn-secondary" data-i18n="comp_btn_details">Подробнее и FAQ</a>
+            <a href="https://apps.microsoft.com/detail/9P9SKXLPL5RM" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="comp_btn_primary">Get on Microsoft Store</a>
+            <a href="compressor.html" class="btn btn-secondary" data-i18n="comp_btn_details">Details &amp; FAQ</a>
           </div>
         </article>
 
         <!-- Featured App: LinkSnap PDF -->
         <article class="card card-coral">
           <div class="app-head">
-            <img src="linksnap-logo.png" alt="LinkSnap PDF" class="app-icon" />
+            <img src="linksnap-logo.png" alt="LinkSnap PDF icon" width="64" height="64" class="app-icon" />
             <div class="app-meta">
-              <h2>LinkSnap PDF</h2>
+              <h3>LinkSnap PDF</h3>
               <span class="app-platform coral" data-i18n="ls_platform">Chrome · Edge · Brave · Vivaldi · Opera (MV3)</span>
             </div>
           </div>
 
           <p class="app-desc" data-i18n="ls_desc">
-            Захват всей страницы, многоэкранной области или выделенного текста в чёткий PDF с настоящими кликабельными ссылками, чистой печатью с ластиком и локальным OCR — 100% в браузере.
+            Capture full pages, multi-screen areas, or highlighted text into crisp PDFs with real clickable links, clean print with smart eraser, and local OCR — 100% in your browser.
           </p>
 
           <ul class="features">
-            <li data-i18n="ls_f1">Кликабельные ссылки в PDF</li>
-            <li data-i18n="ls_f2">Вся страница и область</li>
-            <li data-i18n="ls_f3">Чистая печать и ластик</li>
-            <li data-i18n="ls_f4">Локальный OCR (WASM)</li>
-            <li data-i18n="ls_f5">PDF без потерь и PNG</li>
-            <li data-i18n="ls_f6">100% локально · 0 серверов</li>
-            <li data-i18n="ls_f7">Dark &amp; Light · 19 языков</li>
+            <li data-i18n="ls_f1">Clickable PDF Links</li>
+            <li data-i18n="ls_f2">Full Page &amp; Selected Area</li>
+            <li data-i18n="ls_f3">Clean Print &amp; Eraser</li>
+            <li data-i18n="ls_f4">Local OCR (WASM)</li>
+            <li data-i18n="ls_f5">Lossless PDF &amp; PNG</li>
+            <li data-i18n="ls_f6">100% Local · Zero Servers</li>
+            <li data-i18n="ls_f7">Dark &amp; Light · 19 Languages</li>
           </ul>
 
           <div class="app-actions">
-            <a href="linksnap.html" class="btn btn-coral" data-i18n="ls_btn_details">Подробнее и FAQ</a>
-            <a href="https://buy.polar.sh/polar_cl_kauReo1bdz47QM8y4HeGsu3ygPX1KNCpMlv0c03crfC" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="ls_btn_pro">Купить ключ Pro</a>
+            <a href="linksnap.html" class="btn btn-coral" data-i18n="ls_btn_details">Details &amp; FAQ</a>
+            <a href="https://buy.polar.sh/polar_cl_kauReo1bdz47QM8y4HeGsu3ygPX1KNCpMlv0c03crfC" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="ls_btn_pro">Get Pro License</a>
           </div>
         </article>
 
         <!-- Placeholder Card for Future Apps -->
         <article class="card card-soon">
           <div class="soon-body">
-            <span class="soon-tag" data-i18n="soon_tag">Windows · Android · Скоро</span>
-            <h3 data-i18n="soon_title">Новые приложения VREEL</h3>
-            <p data-i18n="soon_desc">Готовим следующие утилиты для Windows и Android — каждая получит отдельную страницу, скриншоты и единый чистый стиль VREEL Studio.</p>
+            <span class="soon-tag" data-i18n="soon_tag">Windows · Android · Soon</span>
+            <h3 data-i18n="soon_title">More VREEL Apps</h3>
+            <p data-i18n="soon_desc">Upcoming tools for Windows and Android are on the way — each with its own dedicated page, screenshots, and the clean VREEL Studio design.</p>
           </div>
         </article>
       </div>
     </section>
 
+    <section id="overview">
+      <h2 class="section-title" data-i18n="section_overview">Apps at a Glance</h2>
+      <div class="table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th data-i18n="ov_col_feature">Feature</th>
+              <th>VREEL Video Compressor</th>
+              <th>LinkSnap PDF</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th data-i18n="ov_r_platform">Platform</th>
+              <td data-i18n="ov_comp_platform">Windows 10 / 11 (x64) · Microsoft Store / winget</td>
+              <td data-i18n="ov_ls_platform">Chrome, Thorium, Edge, Brave, Vivaldi, Opera (MV3)</td>
+            </tr>
+            <tr>
+              <th data-i18n="ov_r_core">Core Function</th>
+              <td data-i18n="ov_comp_core">Offline GPU video compression (16 formats), MP3 extraction, multi-zone timeline blur editor</td>
+              <td data-i18n="ov_ls_core">Full-page &amp; area capture to PDF 1.4 with clickable links, Clean Print + Smart Eraser, local OCR</td>
+            </tr>
+            <tr>
+              <th data-i18n="ov_r_privacy">Privacy / Processing</th>
+              <td data-i18n="ov_comp_privacy">100% local media processing; bundled FFmpeg; no ads or cloud uploads</td>
+              <td data-i18n="ov_ls_privacy">100% local in browser; zero servers, zero telemetry, zero ads; minimal MV3 permissions</td>
+            </tr>
+            <tr>
+              <th data-i18n="ov_r_lang">Languages &amp; Themes</th>
+              <td data-i18n="ov_comp_lang">19 languages · Dark Sage &amp; Light Sage</td>
+              <td data-i18n="ov_ls_lang">19 languages (with Arabic RTL) · Dark, Light &amp; Auto</td>
+            </tr>
+            <tr>
+              <th data-i18n="ov_r_license">Licensing</th>
+              <td data-i18n="ov_comp_license">Free forever (single video + full blur editor) + optional PRO (1-Year / Lifetime via Microsoft Store)</td>
+              <td data-i18n="ov_ls_license">Free forever (5 clickable PDFs/week + unlimited PNG/Clean Print/OCR) + optional PRO (Yearly / Lifetime via Polar)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
     <section id="screenshots">
-      <div class="section-title" data-i18n="section_shots">Скриншоты</div>
+      <h2 class="section-title" data-i18n="section_shots">Screenshots</h2>
       <div class="shots-grid">
         <figure class="shot-card" onclick="openLightbox(this)">
-          <img src="screenshots/main_dark.webp" alt="VREEL Compressor Dark Theme" loading="lazy" />
-          <figcaption data-i18n="shot_1">Пакетное сжатие видео с прогнозом итогового размера (тёмная тема)</figcaption>
+          <img src="screenshots/main_dark.webp" alt="VREEL Video Compressor Dark Theme" width="1440" height="810" loading="lazy" />
+          <figcaption data-i18n="shot_1">Batch video compression with instant output size preview (Dark theme)</figcaption>
         </figure>
         <figure class="shot-card" onclick="openLightbox(this)">
-          <img src="screenshots/main_light.webp" alt="VREEL Compressor Light Theme" loading="lazy" />
-          <figcaption data-i18n="shot_2">Светлая тема Light Sage с плавным прогрессом и карточкой размытия</figcaption>
+          <img src="screenshots/main_light.webp" alt="VREEL Video Compressor Light Theme" width="1440" height="810" loading="lazy" />
+          <figcaption data-i18n="shot_2">Clean Light Sage theme with real-time progress and blur presets</figcaption>
         </figure>
         <figure class="shot-card" onclick="openLightbox(this)">
-          <img src="screenshots/blur_editor.webp" alt="VREEL Blur Editor" loading="lazy" />
-          <figcaption data-i18n="shot_3">Редактор размытия: умный захват краёв, лассо и зоны на таймлайне</figcaption>
+          <img src="screenshots/blur_editor.webp" alt="VREEL Multi-Zone Blur Editor" width="1440" height="810" loading="lazy" />
+          <figcaption data-i18n="shot_3">Precision blur editor with smart edge capture, lasso, and timeline zones</figcaption>
         </figure>
         <figure class="shot-card" onclick="openLightbox(this)">
-          <img src="screenshots/settings.webp" alt="VREEL Settings" loading="lazy" />
-          <figcaption data-i18n="shot_4">Ускорение GPU, 19 языков и переключатель тёмной/светлой темы</figcaption>
+          <img src="screenshots/settings.webp" alt="VREEL Video Compressor Settings" width="1440" height="810" loading="lazy" />
+          <figcaption data-i18n="shot_4">Hardware GPU acceleration, 19 languages, and Dark/Light theme switch</figcaption>
         </figure>
         <figure class="shot-card" onclick="openLightbox(this)">
-          <img src="screenshots/linksnap_fullpage_dark.webp" alt="LinkSnap PDF Full Page Screenshot-PDF" loading="lazy" />
-          <figcaption data-i18n="shot_ls_1">LinkSnap PDF: захват всей страницы в PDF с кликабельными ссылками</figcaption>
+          <img src="screenshots/linksnap_fullpage_dark.webp" alt="LinkSnap PDF Full Page Screenshot-PDF" width="1440" height="810" loading="lazy" />
+          <figcaption data-i18n="shot_ls_1">LinkSnap PDF: full-page capture to PDF with clickable links highlighted</figcaption>
         </figure>
         <figure class="shot-card" onclick="openLightbox(this)">
-          <img src="screenshots/linksnap_cleanprint_light.webp" alt="LinkSnap PDF Clean Print Light Theme" loading="lazy" />
-          <figcaption data-i18n="shot_ls_2">LinkSnap PDF: чистая печать, векторный PDF с подписями URL и ластик</figcaption>
+          <img src="screenshots/linksnap_cleanprint_light.webp" alt="LinkSnap PDF Clean Print Light Theme" width="1440" height="810" loading="lazy" />
+          <figcaption data-i18n="shot_ls_2">LinkSnap PDF: Clean Print vector PDF with URL footnotes and Smart Eraser</figcaption>
         </figure>
       </div>
     </section>
 
+    <section id="faq">
+      <h2 class="section-title" data-i18n="section_faq">FAQ</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary data-i18n="faq_q1">What apps does VREEL Studio make?</summary>
+          <p data-i18n="faq_a1">VREEL Studio currently develops VREEL Video Compressor (an offline GPU-accelerated video compressor and multi-zone blur editor for Windows 10/11) and LinkSnap PDF (a 100% local Chromium MV3 extension for capturing webpages into PDFs with clickable links). Additional utilities for Windows and Android are in development.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq_q2">Do VREEL Studio apps process files locally without ads or uploads?</summary>
+          <p data-i18n="faq_a2">Yes. Both apps process media files and webpages 100% locally on your device with zero ads and zero watermarks. LinkSnap PDF has zero backend servers or telemetry (only optional Polar license checks for Pro keys). VREEL Video Compressor bundles its processing engine locally and may send only anonymous crash diagnostics to EU-hosted Sentry without any video data or filenames.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq_q3">Are VREEL Studio apps free to use?</summary>
+          <p data-i18n="faq_a3">Yes. Both VREEL Video Compressor and LinkSnap PDF offer generous free tiers with no ads or watermarks. Optional PRO upgrades (1-Year or Lifetime) unlock power features such as unlimited batch video compression via Microsoft Store and unlimited clickable PDFs, seamless single-sheet PDFs, and Markdown export via Polar.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq_q4">Who develops VREEL Studio and how can I contact support?</summary>
+          <p data-i18n="faq_a4">VREEL Studio is developed by Vasyl Kolomiiets in Poland. For support, bug reports, or feedback, email vireelst@gmail.com or reach out on X (@vreelst), Threads (@vreelx), or Reddit (r/VREELStudio).</p>
+        </details>
+      </div>
+    </section>
+
     <section id="support">
-      <div class="section-title" data-i18n="section_support">Поддержка</div>
+      <h2 class="section-title" data-i18n="section_support">Support</h2>
       <div class="support-card">
         <div class="support-info">
-          <h3 data-i18n="sup_title">Вопросы, идеи или нашли баг?</h3>
-          <p data-i18n="sup_desc">Напишите на почту — отвечаем напрямую без ботов и тикет-систем.</p>
+          <h3 data-i18n="sup_title">Questions, feedback, or found a bug?</h3>
+          <p data-i18n="sup_desc">Send us an email directly — no bots or ticket queues.</p>
           <span class="email-pill" id="support-email">vireelst@gmail.com</span>
         </div>
         <div class="support-actions">
-          <a href="mailto:vireelst@gmail.com" class="btn btn-primary" data-i18n="sup_btn_write">Написать письмо</a>
-          <button id="btn-copy" type="button" class="btn btn-secondary" onclick="copyEmail()" data-i18n="sup_btn_copy">Скопировать почту</button>
+          <a href="mailto:vireelst@gmail.com" class="btn btn-primary" data-i18n="sup_btn_write">Write Email</a>
+          <button id="btn-copy" type="button" class="btn btn-secondary" onclick="copyEmail()" data-i18n="sup_btn_copy">Copy Email</button>
         </div>
       </div>
       <div class="social-bar">
-        <span class="social-label" data-i18n="sup_social_label">Обновления, devlog и сообщество</span>
+        <span class="social-label" data-i18n="sup_social_label">Updates, devlog &amp; community</span>
         <div class="social-links">
           <a href="https://x.com/vreelst" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X @vreelst">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
@@ -806,12 +1102,14 @@
     <div class="footer-row">
       <span>© <span id="year">2026</span> VREEL Studio</span>
       <div class="footer-links">
-        <a href="privacy.html" data-i18n="nav_privacy">Конфиденциальность</a>
+        <a href="compressor.html">VREEL Video Compressor</a>
+        <a href="linksnap.html">LinkSnap PDF</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Privacy Policy</a>
         <a href="mailto:vireelst@gmail.com">vireelst@gmail.com</a>
       </div>
     </div>
     <p class="attribution" data-i18n="footer_ffmpeg">
-      VREEL Compressor использует внешний исполняемый файл FFmpeg (лицензия GPLv3) для локальной обработки медиафайлов на устройстве пользователя.
+      VREEL Compressor uses the external FFmpeg executable (GPLv3) to process media locally on the user's device.
     </p>
   </footer>
 
@@ -829,6 +1127,7 @@
       ru: {
         nav_apps: "Программы",
         nav_shots: "Скриншоты",
+        nav_faq: "FAQ",
         nav_support: "Поддержка",
         nav_privacy: "Конфиденциальность",
         hero_badge: "Windows, Chrome & Android · Без рекламы",
@@ -848,7 +1147,6 @@
         f_themes: "Темы Dark & Light · 19 языков",
         comp_btn_primary: "Скачать в Microsoft Store",
         comp_btn_details: "Подробнее и FAQ",
-        comp_btn_privacy: "Privacy Policy",
         ls_platform: "Chrome · Edge · Brave · Vivaldi · Opera (MV3)",
         ls_desc: "Захват всей страницы, многоэкранной области или выделенного текста в чёткий PDF с настоящими кликабельными ссылками, чистой печатью с ластиком и локальным OCR — 100% в браузере.",
         ls_f1: "Кликабельные ссылки в PDF",
@@ -860,6 +1158,23 @@
         ls_f7: "Dark & Light · 19 языков",
         ls_btn_details: "Подробнее и FAQ",
         ls_btn_pro: "Купить ключ Pro",
+        section_overview: "Краткое сравнение",
+        ov_col_feature: "Параметр",
+        ov_r_platform: "Платформа",
+        ov_r_core: "Основная функция",
+        ov_r_privacy: "Приватность / обработка",
+        ov_r_lang: "Языки и темы",
+        ov_r_license: "Лицензия",
+        ov_comp_platform: "Windows 10 / 11 (x64) · Microsoft Store / winget",
+        ov_ls_platform: "Chrome, Thorium, Edge, Brave, Vivaldi, Opera (MV3)",
+        ov_comp_core: "Офлайн GPU-сжатие видео (16 форматов), извлечение MP3, многозонное размытие по времени",
+        ov_ls_core: "Захват всей страницы и области в PDF 1.4 с кликабельными ссылками, Clean Print + ластик, локальный OCR",
+        ov_comp_privacy: "100% локальная обработка файлов; встроенный FFmpeg; без рекламы и загрузки в облако",
+        ov_ls_privacy: "100% локально в браузере; 0 серверов, 0 телеметрии, 0 рекламы; минимальные права MV3",
+        ov_comp_lang: "19 языков · Dark Sage и Light Sage",
+        ov_ls_lang: "19 языков (с поддержкой RTL для арабского) · Dark, Light и Auto",
+        ov_comp_license: "Бесплатно навсегда (одиночное видео + весь редактор размытия) + опциональный PRO (год / навсегда через Microsoft Store)",
+        ov_ls_license: "Бесплатно навсегда (5 кликабельных PDF/нед. + безлимитный PNG/Clean Print/OCR) + опциональный PRO (год / навсегда через Polar)",
         section_shots: "Скриншоты",
         shot_1: "Пакетное сжатие видео с прогнозом итогового размера (тёмная тема)",
         shot_2: "Светлая тема Light Sage с плавным прогрессом и карточкой размытия",
@@ -870,6 +1185,15 @@
         soon_tag: "Windows · Android · Скоро",
         soon_title: "Новые приложения VREEL",
         soon_desc: "Готовим следующие утилиты для Windows и Android — каждая получит отдельную страницу, скриншоты и единый чистый стиль VREEL Studio.",
+        section_faq: "Частые вопросы",
+        faq_q1: "Какие программы делает VREEL Studio?",
+        faq_a1: "Сейчас VREEL Studio разрабатывает VREEL Video Compressor (офлайн GPU-сжатие видео и многозонный редактор размытия для Windows 10/11) и LinkSnap PDF (100% локальное расширение Chromium MV3 для сохранения веб-страниц в PDF с кликабельными ссылками). В разработке также новые утилиты для Windows и Android.",
+        faq_q2: "Обрабатывают ли программы VREEL Studio файлы локально без рекламы и загрузок?",
+        faq_a2: "Да. Обе программы обрабатывают медиафайлы и страницы на 100% локально на вашем устройстве — без рекламы и водяных знаков. LinkSnap PDF работает без собственных серверов и телеметрии (только опциональная проверка ключей Pro через Polar). VREEL Video Compressor включает встроенный движок локально и может отправлять только анонимные отчёты о сбоях в Sentry (ЕС) без видео и имён файлов.",
+        faq_q3: "Можно ли пользоваться программами VREEL Studio бесплатно?",
+        faq_a3: "Да. И VREEL Video Compressor, и LinkSnap PDF предлагают полноценные бесплатные версии без рекламы и водяных знаков. Опциональный PRO (на год или навсегда) открывает расширенные возможности: безлимитное пакетное сжатие видео через Microsoft Store и безлимитные кликабельные PDF, единый бесшовный лист PDF и экспорт в Markdown через Polar.",
+        faq_q4: "Кто разрабатывает VREEL Studio и как связаться с поддержкой?",
+        faq_a4: "VREEL Studio разрабатывается Василием Коломийцем (Vasyl Kolomiiets) в Польше. По вопросам поддержки, багов и предложений пишите на vireelst@gmail.com или в X (@vreelst), Threads (@vreelx) и Reddit (r/VREELStudio).",
         section_support: "Поддержка",
         sup_title: "Вопросы, идеи или нашли баг?",
         sup_desc: "Напишите на почту — отвечаем напрямую без ботов и тикет-систем.",
@@ -882,6 +1206,7 @@
       en: {
         nav_apps: "Apps",
         nav_shots: "Screenshots",
+        nav_faq: "FAQ",
         nav_support: "Support",
         nav_privacy: "Privacy Policy",
         hero_badge: "Windows, Chrome & Android · Ad-Free",
@@ -901,7 +1226,6 @@
         f_themes: "Dark & Light Themes · 19 Languages",
         comp_btn_primary: "Get on Microsoft Store",
         comp_btn_details: "Details & FAQ",
-        comp_btn_privacy: "Privacy Policy",
         ls_platform: "Chrome · Edge · Brave · Vivaldi · Opera (MV3)",
         ls_desc: "Capture full pages, multi-screen areas, or highlighted text into crisp PDFs with real clickable links, clean print with smart eraser, and local OCR — 100% in your browser.",
         ls_f1: "Clickable PDF Links",
@@ -913,6 +1237,23 @@
         ls_f7: "Dark & Light · 19 Languages",
         ls_btn_details: "Details & FAQ",
         ls_btn_pro: "Get Pro License",
+        section_overview: "Apps at a Glance",
+        ov_col_feature: "Feature",
+        ov_r_platform: "Platform",
+        ov_r_core: "Core Function",
+        ov_r_privacy: "Privacy / Processing",
+        ov_r_lang: "Languages & Themes",
+        ov_r_license: "Licensing",
+        ov_comp_platform: "Windows 10 / 11 (x64) · Microsoft Store / winget",
+        ov_ls_platform: "Chrome, Thorium, Edge, Brave, Vivaldi, Opera (MV3)",
+        ov_comp_core: "Offline GPU video compression (16 formats), MP3 extraction, multi-zone timeline blur editor",
+        ov_ls_core: "Full-page & area capture to PDF 1.4 with clickable links, Clean Print + Smart Eraser, local OCR",
+        ov_comp_privacy: "100% local media processing; bundled FFmpeg; no ads or cloud uploads",
+        ov_ls_privacy: "100% local in browser; zero servers, zero telemetry, zero ads; minimal MV3 permissions",
+        ov_comp_lang: "19 languages · Dark Sage & Light Sage",
+        ov_ls_lang: "19 languages (with Arabic RTL) · Dark, Light & Auto",
+        ov_comp_license: "Free forever (single video + full blur editor) + optional PRO (1-Year / Lifetime via Microsoft Store)",
+        ov_ls_license: "Free forever (5 clickable PDFs/week + unlimited PNG/Clean Print/OCR) + optional PRO (Yearly / Lifetime via Polar)",
         section_shots: "Screenshots",
         shot_1: "Batch video compression with instant output size preview (Dark theme)",
         shot_2: "Clean Light Sage theme with real-time progress and blur presets",
@@ -923,6 +1264,15 @@
         soon_tag: "Windows · Android · Soon",
         soon_title: "More VREEL Apps",
         soon_desc: "Upcoming tools for Windows and Android are on the way — each with its own dedicated page, screenshots, and the clean VREEL Studio design.",
+        section_faq: "FAQ",
+        faq_q1: "What apps does VREEL Studio make?",
+        faq_a1: "VREEL Studio currently develops VREEL Video Compressor (an offline GPU-accelerated video compressor and multi-zone blur editor for Windows 10/11) and LinkSnap PDF (a 100% local Chromium MV3 extension for capturing webpages into PDFs with clickable links). Additional utilities for Windows and Android are in development.",
+        faq_q2: "Do VREEL Studio apps process files locally without ads or uploads?",
+        faq_a2: "Yes. Both apps process media files and webpages 100% locally on your device with zero ads and zero watermarks. LinkSnap PDF has zero backend servers or telemetry (only optional Polar license checks for Pro keys). VREEL Video Compressor bundles its processing engine locally and may send only anonymous crash diagnostics to EU-hosted Sentry without any video data or filenames.",
+        faq_q3: "Are VREEL Studio apps free to use?",
+        faq_a3: "Yes. Both VREEL Video Compressor and LinkSnap PDF offer generous free tiers with no ads or watermarks. Optional PRO upgrades (1-Year or Lifetime) unlock power features such as unlimited batch video compression via Microsoft Store and unlimited clickable PDFs, seamless single-sheet PDFs, and Markdown export via Polar.",
+        faq_q4: "Who develops VREEL Studio and how can I contact support?",
+        faq_a4: "VREEL Studio is developed by Vasyl Kolomiiets in Poland. For support, bug reports, or feedback, email vireelst@gmail.com or reach out on X (@vreelst), Threads (@vreelx), or Reddit (r/VREELStudio).",
         section_support: "Support",
         sup_title: "Questions, feedback, or found a bug?",
         sup_desc: "Send us an email directly — no bots or ticket queues.",
@@ -935,6 +1285,7 @@
       pl: {
         nav_apps: "Programy",
         nav_shots: "Zrzuty ekranu",
+        nav_faq: "FAQ",
         nav_support: "Wsparcie",
         nav_privacy: "Polityka prywatności",
         hero_badge: "Windows, Chrome & Android · Bez reklam",
@@ -954,7 +1305,6 @@
         f_themes: "Motywy Dark & Light · 19 języków",
         comp_btn_primary: "Pobierz z Microsoft Store",
         comp_btn_details: "Szczegóły i FAQ",
-        comp_btn_privacy: "Polityka prywatności",
         ls_platform: "Chrome · Edge · Brave · Vivaldi · Opera (MV3)",
         ls_desc: "Zapisuj całe strony, wieloekranowe obszary lub wybrany tekst w ostre pliki PDF z aktywnymi linkami, czystym wydrukiem z gumką i lokalnym OCR — w 100% w przeglądarce.",
         ls_f1: "Klikalne linki w PDF",
@@ -966,6 +1316,23 @@
         ls_f7: "Dark & Light · 19 języków",
         ls_btn_details: "Szczegóły i FAQ",
         ls_btn_pro: "Kup licencję Pro",
+        section_overview: "Szybkie porównanie",
+        ov_col_feature: "Parametr",
+        ov_r_platform: "Platforma",
+        ov_r_core: "Główna funkcja",
+        ov_r_privacy: "Prywatność / przetwarzanie",
+        ov_r_lang: "Języki i motywy",
+        ov_r_license: "Licencja",
+        ov_comp_platform: "Windows 10 / 11 (x64) · Microsoft Store / winget",
+        ov_ls_platform: "Chrome, Thorium, Edge, Brave, Vivaldi, Opera (MV3)",
+        ov_comp_core: "Kompresja wideo offline GPU (16 formatów), ekstrakcja MP3, wielostrefowy edytor rozmycia",
+        ov_ls_core: "Zapis całej strony i obszaru do PDF 1.4 z klikalnymi linkami, Clean Print + gumka, lokalny OCR",
+        ov_comp_privacy: "100% lokalne przetwarzanie plików; wbudowany FFmpeg; brak reklam i chmury",
+        ov_ls_privacy: "100% lokalnie w przeglądarce; 0 serwerów, 0 telemetrii, 0 reklam; minimalne uprawnienia MV3",
+        ov_comp_lang: "19 języków · Dark Sage i Light Sage",
+        ov_ls_lang: "19 języków (z obsługą RTL dla arabskiego) · Dark, Light i Auto",
+        ov_comp_license: "Darmowa na zawsze (pojedyncze wideo + pełny edytor rozmycia) + opcjonalny PRO (rok / dożywotnio przez Microsoft Store)",
+        ov_ls_license: "Darmowa na zawsze (5 klikalnych PDF/tydz. + nielimitowany PNG/Clean Print/OCR) + opcjonalny PRO (rok / dożywotnio przez Polar)",
         section_shots: "Zrzuty ekranu",
         shot_1: "Kompresja wsadowa z natychmiastową prognozą rozmiaru (motyw ciemny)",
         shot_2: "Przejrzysty motyw Light Sage z postępem w czasie rzeczywistym i rozmyciem",
@@ -976,6 +1343,15 @@
         soon_tag: "Windows · Android · Wkrótce",
         soon_title: "Kolejne aplikacje VREEL",
         soon_desc: "W przygotowaniu są następne narzędzia dla Windows i Android — każde z własną stroną, zrzutami ekranu i spójnym stylem VREEL Studio.",
+        section_faq: "FAQ",
+        faq_q1: "Jakie aplikacje tworzy VREEL Studio?",
+        faq_a1: "VREEL Studio rozwija obecnie VREEL Video Compressor (kompresor wideo offline z akceleracją GPU i edytorem rozmycia dla Windows 10/11) oraz LinkSnap PDF (w 100% lokalne rozszerzenie Chromium MV3 do zapisywania stron w PDF z klikalnymi linkami). W planach są kolejne narzędzia dla Windows i Android.",
+        faq_q2: "Czy aplikacje VREEL Studio przetwarzają pliki lokalnie bez reklam?",
+        faq_a2: "Tak. Obie aplikacje przetwarzają pliki i strony w 100% lokalnie na Twoim urządzeniu — bez reklam i znaków wodnych. LinkSnap PDF nie ma serwerów ani telemetrii (jedynie opcjonalna weryfikacja kluczy Pro przez Polar). VREEL Video Compressor zawiera lokalny silnik przetwarzania i może wysyłać wyłącznie anonimowe raporty awarii do Sentry w UE bez danych wideo i nazw plików.",
+        faq_q3: "Czy aplikacje VREEL Studio są darmowe?",
+        faq_a3: "Tak. Zarówno VREEL Video Compressor, jak i LinkSnap PDF oferują rozbudowane wersje darmowe bez reklam i znaków wodnych. Opcjonalny PRO (rok lub dożywotnio) odblokowuje m.in. nielimitowaną kompresję wsadową przez Microsoft Store oraz nielimitowane klikalne PDF, ciągły arkusz PDF i eksport Markdown przez Polar.",
+        faq_q4: "Kto tworzy VREEL Studio i jak skontaktować się ze wsparciem?",
+        faq_a4: "VREEL Studio tworzy Vasyl Kolomiiets w Polsce. W sprawach wsparcia, błędów i sugestii napisz na vireelst@gmail.com lub skontaktuj się przez X (@vreelst), Threads (@vreelx) lub Reddit (r/VREELStudio).",
         section_support: "Wsparcie",
         sup_title: "Pytania, sugestie lub znalazłeś błąd?",
         sup_desc: "Napisz bezpośrednio na e-mail — odpowiadamy osobiście, bez botów i kolejek zgłoszeń.",

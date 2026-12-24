@@ -5,7 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>VREEL Video Compressor — Fast Offline Video Compressor &amp; Blur Editor for Windows</title>
   <meta name="description" content="Shrink 4K and HD videos locally on Windows with GPU acceleration (NVIDIA NVENC, AMD AMF, Intel QSV), instant output size preview, and a built-in multi-zone blur &amp; watermark editor." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="VREEL Studio" />
+  <meta name="theme-color" content="#16191D" />
   <link rel="canonical" href="https://vreel.xyz/compressor.html" />
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://vreel.xyz/llms.txt" />
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
@@ -13,6 +17,7 @@
 
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="VREEL Studio" />
   <meta property="og:url" content="https://vreel.xyz/compressor.html" />
   <meta property="og:title" content="VREEL Video Compressor — Offline Video Compressor &amp; Blur Editor" />
@@ -20,26 +25,104 @@
   <meta property="og:image" content="https://vreel.xyz/screenshots/main_dark.webp" />
   <meta property="og:image:width" content="1440" />
   <meta property="og:image:height" content="810" />
+  <meta property="og:image:alt" content="VREEL Video Compressor dark theme interface with batch queue and size forecast" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@vreelst" />
   <meta name="twitter:title" content="VREEL Video Compressor — Fast Offline Video Compressor for Windows" />
   <meta name="twitter:description" content="GPU-accelerated compression, multi-zone blur editor, instant size preview, and 19 languages. Zero cloud uploads." />
   <meta name="twitter:image" content="https://vreel.xyz/screenshots/main_dark.webp" />
+  <meta name="twitter:image:alt" content="VREEL Video Compressor dark theme interface with batch queue and size forecast" />
 
-  <!-- Structured Data: SoftwareApplication + FAQPage -->
+  <!-- Structured Data: Organization + WebSite + WebPage + BreadcrumbList + SoftwareApplication + FAQPage -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": "https://vreel.xyz/#organization",
+        "name": "VREEL Studio",
+        "alternateName": "VREEL",
+        "url": "https://vreel.xyz/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://vreel.xyz/studio-logo.png",
+          "width": 512,
+          "height": 512
+        },
+        "email": "vireelst@gmail.com",
+        "sameAs": [
+          "https://x.com/vreelst",
+          "https://www.threads.com/@vreelx",
+          "https://www.reddit.com/r/VREELStudio/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://vreel.xyz/#website",
+        "name": "VREEL Studio",
+        "url": "https://vreel.xyz/",
+        "publisher": { "@id": "https://vreel.xyz/#organization" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://vreel.xyz/compressor.html#webpage",
+        "url": "https://vreel.xyz/compressor.html",
+        "name": "VREEL Video Compressor — Fast Offline Video Compressor & Blur Editor for Windows",
+        "description": "Shrink 4K and HD videos locally on Windows with GPU acceleration (NVIDIA NVENC, AMD AMF, Intel QSV), instant output size preview, and a built-in multi-zone blur & watermark editor.",
+        "dateModified": "2026-12-24",
+        "inLanguage": "en",
+        "isPartOf": { "@id": "https://vreel.xyz/#website" },
+        "about": { "@id": "https://vreel.xyz/compressor.html#software" },
+        "breadcrumb": { "@id": "https://vreel.xyz/compressor.html#breadcrumb" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://vreel.xyz/compressor.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "VREEL Studio",
+            "item": "https://vreel.xyz/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "VREEL Video Compressor",
+            "item": "https://vreel.xyz/compressor.html"
+          }
+        ]
+      },
+      {
         "@type": "SoftwareApplication",
+        "@id": "https://vreel.xyz/compressor.html#software",
         "name": "VREEL Video Compressor",
+        "alternateName": "VREEL Compressor",
         "applicationCategory": "MultimediaApplication",
+        "applicationSubCategory": "Video Compressor & Blur Editor",
         "operatingSystem": "Windows 10, Windows 11",
+        "softwareRequirements": "Windows 10 or Windows 11 (x64)",
+        "processorRequirements": "x64 CPU; optional NVIDIA, AMD, or Intel GPU for hardware acceleration",
         "softwareVersion": "1.4.3",
+        "isAccessibleForFree": true,
         "url": "https://vreel.xyz/compressor.html",
         "downloadUrl": "https://apps.microsoft.com/detail/9P9SKXLPL5RM",
         "installUrl": "https://apps.microsoft.com/detail/9P9SKXLPL5RM",
+        "sameAs": [
+          "https://apps.microsoft.com/detail/9P9SKXLPL5RM"
+        ],
+        "inLanguage": ["en", "de", "es", "fr", "it", "pt", "ru", "uk", "pl", "ar", "zh", "ja", "ko", "cs", "tr", "nl", "sv", "id", "vi"],
+        "featureList": [
+          "Hardware GPU acceleration (NVIDIA NVENC, AMD AMF, Intel QSV) with CPU H.264 fallback",
+          "Multi-zone timeline Blur Editor (Box, Lasso, Full-Screen, Smart Edge Capture, Gaussian Blur)",
+          "Instant output file size forecast before encoding",
+          "16 input video formats (MP4, MOV, MKV, AVI, WebM, FLV, WMV, M4V, 3GP, TS, MPG, MPEG, VOB, OGV, MTS, M2TS)",
+          "Faststart MP4 export, audio removal, and MP3 audio extraction",
+          "Smooth virtual queue for 100+ videos and whole-folder import (PRO)",
+          "100% local offline processing with bundled FFmpeg (zero first-run downloads)",
+          "Dark Sage & Light Sage themes and 19 localized languages"
+        ],
         "image": "https://vreel.xyz/screenshots/main_dark.webp",
         "screenshot": [
           "https://vreel.xyz/screenshots/main_dark.webp",
@@ -48,33 +131,27 @@
           "https://vreel.xyz/screenshots/settings.webp"
         ],
         "description": "Fast, 100% local video compressor and multi-zone blur editor for Windows with GPU acceleration (NVIDIA NVENC, AMD AMF, Intel QSV), instant output size preview, and support for 19 languages.",
-        "author": {
-          "@type": "Organization",
-          "name": "VREEL Studio",
-          "url": "https://vreel.xyz/",
-          "sameAs": [
-            "https://x.com/vreelst",
-            "https://www.threads.com/@vreelx",
-            "https://www.reddit.com/r/VREELStudio/"
-          ]
-        },
+        "author": { "@id": "https://vreel.xyz/#organization" },
+        "publisher": { "@id": "https://vreel.xyz/#organization" },
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
+          "description": "Free forever tier with single-video compression and full multi-zone Blur Editor. Optional PRO (1-Year or Lifetime) available via Microsoft Store unlocks unlimited batch folder compression and custom filename suffixes.",
           "url": "https://apps.microsoft.com/detail/9P9SKXLPL5RM"
         }
       },
       {
         "@type": "FAQPage",
+        "@id": "https://vreel.xyz/compressor.html#faq",
         "mainEntity": [
           {
             "@type": "Question",
             "name": "Does VREEL upload my videos to the cloud?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. All video compression, audio extraction, and blur processing happen 100% locally on your Windows PC. Your media files never leave your computer."
+              "text": "No. All compression, audio extraction, and blur processing happen 100% locally on your Windows PC. Your videos never leave your computer."
             }
           },
           {
@@ -82,39 +159,55 @@
             "name": "Which video formats are supported?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "VREEL supports 16 popular video formats including MP4, MOV, MKV, AVI, WebM, FLV, WMV, M4V, 3GP, TS, MPG, MPEG, VOB, OGV, MTS, and M2TS."
+              "text": "MP4, MOV, MKV, AVI, WebM, FLV, WMV, M4V, 3GP, TS, MPG, MPEG, VOB, OGV, MTS, and M2TS."
             }
           },
           {
             "@type": "Question",
-            "name": "What is included in the Free version vs. PRO?",
+            "name": "Do I need a dedicated GPU?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The Free version includes single-video compression, the full multi-zone Blur Editor, hardware GPU acceleration, quality and resolution controls, custom output folder, audio removal, and MP3 extraction. PRO (1-Year or Lifetime) unlocks unlimited batch folder compression and custom filename suffixes."
+              "text": "No. VREEL accelerates encoding on NVIDIA (NVENC), AMD (AMF), and Intel (QSV) GPUs, and falls back smoothly to software CPU encoding (H.264) on any PC."
             }
           },
           {
             "@type": "Question",
-            "name": "Do I need a dedicated GPU to use VREEL?",
+            "name": "Can I blur a logo only during part of the video?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. VREEL supports hardware acceleration on NVIDIA (NVENC), AMD (AMF), and Intel (QSV), and automatically falls back to reliable software CPU encoding (H.264) on any PC."
+              "text": "Yes. Add multiple zones (Box, Lasso, or Full-Screen) and restrict each zone to exact start/end intervals on the timeline."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I blur a watermark only during part of a video?",
+            "name": "Are there any ads or first-run downloads?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. The built-in Blur Editor lets you add multiple zones (Box, Lasso, or Full-Screen) and restrict each zone to exact time intervals on the timeline."
+              "text": "No ads ever. All required processing components are bundled directly inside the Microsoft Store package."
             }
           },
           {
             "@type": "Question",
-            "name": "How can I install VREEL via winget?",
+            "name": "How do I install via winget or contact support?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Run 'winget install 9P9SKXLPL5RM' in Windows Terminal or PowerShell, or install directly from the Microsoft Store."
+              "text": "Run \"winget install 9P9SKXLPL5RM\" in Windows Terminal, or install from the Microsoft Store. For support, email vireelst@gmail.com."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is included in VREEL Free vs. VREEL PRO?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "VREEL Free includes single-video compression, the full multi-zone Blur Editor, hardware GPU acceleration, quality and resolution controls, custom output folder, audio removal, and MP3 extraction. VREEL PRO (1-Year or Lifetime via Microsoft Store) unlocks unlimited batch folder compression, a smooth 100+ file queue, and custom output filename suffixes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does VREEL Video Compressor compare to online video compressors or HandBrake?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Unlike online compressors, VREEL processes files 100% locally with no upload wait, file-size limits, or privacy risks. Compared to power-user encoders like HandBrake, VREEL focuses on a streamlined Windows interface with an instant pre-encode size forecast and a built-in multi-zone timeline blur editor for hiding logos, timestamps, or faces."
             }
           }
         ]
@@ -421,6 +514,46 @@
       color: var(--muted);
     }
 
+    /* Technical Specs Table */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+    }
+
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 520px;
+      font-size: 14px;
+    }
+
+    .spec-table th,
+    .spec-table td {
+      padding: 13px 18px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .spec-table th {
+      width: 30%;
+      color: var(--text);
+      font-weight: 600;
+      background: rgba(18, 21, 25, 0.45);
+    }
+
+    .spec-table td {
+      color: var(--muted);
+    }
+
+    .spec-table tr:last-child th,
+    .spec-table tr:last-child td {
+      border-bottom: 0;
+    }
+
     /* Free vs PRO */
     .plan-grid {
       display: grid;
@@ -619,14 +752,15 @@
 <body>
   <header>
     <div class="container nav">
-      <a href="index.html" class="brand" aria-label="VREEL Studio">
+      <a href="/" class="brand" aria-label="VREEL Studio">
         <span class="brand-word"><span class="v">V</span>REEL</span>
         <span class="brand-sub" aria-hidden="true"><span>S</span><span>T</span><span>U</span><span>D</span><span>I</span><span>O</span></span>
       </a>
 
-      <nav class="nav-links">
-        <a href="index.html" data-i18n="nav_home">All Apps</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/" data-i18n="nav_home">All Apps</a>
         <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#specs" data-i18n="nav_specs">Specs</a>
         <a href="#screenshots" data-i18n="nav_shots">Screenshots</a>
         <a href="#faq" data-i18n="nav_faq">FAQ</a>
         <a href="privacy.html" data-i18n="nav_privacy">Privacy Policy</a>
@@ -642,14 +776,14 @@
 
   <main class="container">
     <section class="hero">
-      <img src="logo.png" alt="VREEL Video Compressor" class="hero-app-icon" />
+      <img src="logo.png" alt="VREEL Video Compressor icon" width="78" height="78" class="hero-app-icon" />
       <div class="hero-badge" data-i18n="badge">Windows 10 / 11 · v1.4.3 · 100% Local</div>
       <h1 data-i18n="title">VREEL Video Compressor</h1>
       <p data-i18n="subtitle">Shrink 4K &amp; HD videos with GPU acceleration, preview output file size instantly, and hide logos or timestamps with a built-in multi-zone blur editor — with zero cloud uploads.</p>
 
       <div class="hero-actions">
         <a href="https://apps.microsoft.com/detail/9P9SKXLPL5RM" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="cta_store">Get on Microsoft Store</a>
-        <a href="index.html" class="btn btn-secondary" data-i18n="cta_back">All VREEL Apps</a>
+        <a href="/" class="btn btn-secondary" data-i18n="cta_back">All VREEL Apps</a>
       </div>
 
       <div class="winget-bar" title="Install via Windows Package Manager">
@@ -659,29 +793,29 @@
     </section>
 
     <section id="screenshots">
-      <div class="section-title" data-i18n="section_shots">Screenshots</div>
+      <h2 class="section-title" data-i18n="section_shots">Screenshots</h2>
       <div class="shots-grid">
         <figure class="shot-card" onclick="openLightbox(this)">
-          <img src="screenshots/main_dark.webp" alt="VREEL Video Compressor Dark Sage Theme" loading="lazy" />
+          <img src="screenshots/main_dark.webp" alt="VREEL Video Compressor Dark Sage Theme" width="1440" height="810" loading="lazy" />
           <figcaption data-i18n="shot_1">Batch video compression with instant output size preview (Dark theme)</figcaption>
         </figure>
         <figure class="shot-card" onclick="openLightbox(this)">
-          <img src="screenshots/main_light.webp" alt="VREEL Video Compressor Light Sage Theme" loading="lazy" />
+          <img src="screenshots/main_light.webp" alt="VREEL Video Compressor Light Sage Theme" width="1440" height="810" loading="lazy" />
           <figcaption data-i18n="shot_2">Clean Light Sage theme with real-time progress and blur presets</figcaption>
         </figure>
         <figure class="shot-card" onclick="openLightbox(this)">
-          <img src="screenshots/blur_editor.webp" alt="VREEL Multi-Zone Blur Editor" loading="lazy" />
+          <img src="screenshots/blur_editor.webp" alt="VREEL Multi-Zone Blur Editor" width="1440" height="810" loading="lazy" />
           <figcaption data-i18n="shot_3">Precision blur editor with smart edge capture, lasso, and timeline zones</figcaption>
         </figure>
         <figure class="shot-card" onclick="openLightbox(this)">
-          <img src="screenshots/settings.webp" alt="VREEL Compressor Settings" loading="lazy" />
+          <img src="screenshots/settings.webp" alt="VREEL Video Compressor Settings" width="1440" height="810" loading="lazy" />
           <figcaption data-i18n="shot_4">Hardware GPU acceleration, 19 languages, and Dark/Light theme switch</figcaption>
         </figure>
       </div>
     </section>
 
     <section id="features">
-      <div class="section-title" data-i18n="section_features">Key Features</div>
+      <h2 class="section-title" data-i18n="section_features">Key Features</h2>
       <div class="feat-grid">
         <article class="feat-card">
           <h3 data-i18n="f1_t">GPU Acceleration</h3>
@@ -710,8 +844,76 @@
       </div>
     </section>
 
+    <section id="use-cases">
+      <h2 class="section-title" data-i18n="section_usecases">Best For</h2>
+      <div class="feat-grid">
+        <article class="feat-card">
+          <h3 data-i18n="uc1_t">Discord, Telegram &amp; Email Limits</h3>
+          <p data-i18n="uc1_d">Shrink oversized 4K, OBS, GoPro, or iPhone recordings to hit upload limits using the live pre-encode size forecast.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="uc2_t">Logo, Timestamp &amp; Face Masking</h3>
+          <p data-i18n="uc2_d">Blur watermarks, corner logos, dates, or faces only on the exact timeline intervals where they appear — without a heavy video editor.</p>
+        </article>
+        <article class="feat-card">
+          <h3 data-i18n="uc3_t">Offline Batch Folder Compression</h3>
+          <p data-i18n="uc3_d">Compress whole folders of 100+ videos locally at GPU speed with zero cloud queues, zero ads, and no output watermarks.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="specs">
+      <h2 class="section-title" data-i18n="section_specs">Technical Specifications</h2>
+      <div class="table-wrap">
+        <table class="spec-table">
+          <tbody>
+            <tr>
+              <th data-i18n="sp_plat_k">Platform &amp; Store ID</th>
+              <td data-i18n="sp_plat_v">Windows 10 / 11 (x64) · v1.4.3 · Microsoft Store ID: 9P9SKXLPL5RM</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_winget_k">Winget Command</th>
+              <td><code>winget install 9P9SKXLPL5RM</code></td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_fmt_k">Supported Input Formats (16)</th>
+              <td>MP4, MOV, MKV, AVI, WebM, FLV, WMV, M4V, 3GP, TS, MPG, MPEG, VOB, OGV, MTS, M2TS</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_out_k">Output Options</th>
+              <td data-i18n="sp_out_v">Faststart MP4, quality &amp; resolution controls, custom output folder &amp; filename suffix (PRO), mute/remove audio, extract audio to MP3</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_enc_k">GPU &amp; CPU Encoders</th>
+              <td data-i18n="sp_enc_v">NVIDIA NVENC, AMD AMF, Intel QSV, with automatic software CPU fallback (H.264)</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_blur_k">Blur Editor Modes</th>
+              <td data-i18n="sp_blur_v">Box, Lasso, and Full-Screen blur · Smart Edge Capture · Gaussian Blur · exact start/end timeline intervals</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_queue_k">Queue &amp; Size Forecast</th>
+              <td data-i18n="sp_queue_v">Instant pre-encode output size preview; smooth virtual queue for 100+ files and whole-folder import (PRO)</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_priv_k">Privacy &amp; Bundled Engine</th>
+              <td data-i18n="sp_priv_v">100% local processing via bundled FFmpeg (GPLv3), zero cloud uploads, zero ads; optional anonymous crash reports via EU Sentry</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_ui_k">UI &amp; Localization</th>
+              <td data-i18n="sp_ui_v">Dark Sage &amp; Light Sage themes · 19 languages (EN, DE, ES, FR, IT, PT, RU, UK, PL, AR, ZH, JA, KO, CS, TR, NL, SV, ID, VI)</td>
+            </tr>
+            <tr>
+              <th data-i18n="sp_lic_k">Licensing</th>
+              <td data-i18n="sp_lic_v">Free forever (single video + full Blur Editor) · optional PRO (1-Year or Lifetime) via Microsoft Store</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
     <section id="plans">
-      <div class="section-title" data-i18n="section_plans">Free vs. PRO</div>
+      <h2 class="section-title" data-i18n="section_plans">Free vs. PRO</h2>
       <div class="plan-grid">
         <div class="plan-card">
           <span class="plan-tag" data-i18n="free_tag">Free Forever</span>
@@ -739,7 +941,7 @@
     </section>
 
     <section id="faq">
-      <div class="section-title" data-i18n="section_faq">FAQ</div>
+      <h2 class="section-title" data-i18n="section_faq">FAQ</h2>
       <div class="faq-list">
         <details class="faq-item" open>
           <summary data-i18n="q1">Does VREEL upload my videos to the cloud?</summary>
@@ -764,6 +966,14 @@
         <details class="faq-item">
           <summary data-i18n="q6">How do I install via winget or contact support?</summary>
           <p data-i18n="a6">Run "winget install 9P9SKXLPL5RM" in Windows Terminal, or install from the Microsoft Store. For support, email vireelst@gmail.com.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q7">What is included in VREEL Free vs. VREEL PRO?</summary>
+          <p data-i18n="a7">VREEL Free includes single-video compression, the full multi-zone Blur Editor, hardware GPU acceleration, quality and resolution controls, custom output folder, audio removal, and MP3 extraction. VREEL PRO (1-Year or Lifetime via Microsoft Store) unlocks unlimited batch folder compression, a smooth 100+ file queue, and custom output filename suffixes.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q8">How does VREEL Video Compressor compare to online video compressors or HandBrake?</summary>
+          <p data-i18n="a8">Unlike online compressors, VREEL processes files 100% locally with no upload wait, file-size limits, or privacy risks. Compared to power-user encoders like HandBrake, VREEL focuses on a streamlined Windows interface with an instant pre-encode size forecast and a built-in multi-zone timeline blur editor for hiding logos, timestamps, or faces.</p>
         </details>
       </div>
     </section>
@@ -796,7 +1006,8 @@
     <div class="footer-row">
       <span>© <span id="year">2026</span> VREEL Studio</span>
       <div class="footer-links">
-        <a href="index.html" data-i18n="nav_home">All Apps</a>
+        <a href="/" data-i18n="nav_home">All Apps</a>
+        <a href="linksnap.html">LinkSnap PDF</a>
         <a href="privacy.html" data-i18n="nav_privacy">Privacy Policy</a>
         <a href="mailto:vireelst@gmail.com">vireelst@gmail.com</a>
       </div>
@@ -819,6 +1030,7 @@
       en: {
         nav_home: "All Apps",
         nav_features: "Features",
+        nav_specs: "Specs",
         nav_shots: "Screenshots",
         nav_faq: "FAQ",
         nav_privacy: "Privacy Policy",
@@ -847,6 +1059,32 @@
         f5_d: "Dark Sage & Light Sage themes, crisp vector icons, smooth virtual queues for 100+ files, and automatic Windows language detection.",
         f6_t: "100% Local & Ready",
         f6_d: "Processing runs strictly on your PC with no cloud uploads. The engine is bundled right inside the package — zero first-run downloads.",
+        section_usecases: "Best For",
+        uc1_t: "Discord, Telegram & Email Limits",
+        uc1_d: "Shrink oversized 4K, OBS, GoPro, or iPhone recordings to hit upload limits using the live pre-encode size forecast.",
+        uc2_t: "Logo, Timestamp & Face Masking",
+        uc2_d: "Blur watermarks, corner logos, dates, or faces only on the exact timeline intervals where they appear — without a heavy video editor.",
+        uc3_t: "Offline Batch Folder Compression",
+        uc3_d: "Compress whole folders of 100+ videos locally at GPU speed with zero cloud queues, zero ads, and no output watermarks.",
+        section_specs: "Technical Specifications",
+        sp_plat_k: "Platform & Store ID",
+        sp_plat_v: "Windows 10 / 11 (x64) · v1.4.3 · Microsoft Store ID: 9P9SKXLPL5RM",
+        sp_winget_k: "Winget Command",
+        sp_fmt_k: "Supported Input Formats (16)",
+        sp_out_k: "Output Options",
+        sp_out_v: "Faststart MP4, quality & resolution controls, custom output folder & filename suffix (PRO), mute/remove audio, extract audio to MP3",
+        sp_enc_k: "GPU & CPU Encoders",
+        sp_enc_v: "NVIDIA NVENC, AMD AMF, Intel QSV, with automatic software CPU fallback (H.264)",
+        sp_blur_k: "Blur Editor Modes",
+        sp_blur_v: "Box, Lasso, and Full-Screen blur · Smart Edge Capture · Gaussian Blur · exact start/end timeline intervals",
+        sp_queue_k: "Queue & Size Forecast",
+        sp_queue_v: "Instant pre-encode output size preview; smooth virtual queue for 100+ files and whole-folder import (PRO)",
+        sp_priv_k: "Privacy & Bundled Engine",
+        sp_priv_v: "100% local processing via bundled FFmpeg (GPLv3), zero cloud uploads, zero ads; optional anonymous crash reports via EU Sentry",
+        sp_ui_k: "UI & Localization",
+        sp_ui_v: "Dark Sage & Light Sage themes · 19 languages (EN, DE, ES, FR, IT, PT, RU, UK, PL, AR, ZH, JA, KO, CS, TR, NL, SV, ID, VI)",
+        sp_lic_k: "Licensing",
+        sp_lic_v: "Free forever (single video + full Blur Editor) · optional PRO (1-Year or Lifetime) via Microsoft Store",
         section_plans: "Free vs. PRO",
         free_tag: "Free Forever",
         free_title: "VREEL Free",
@@ -875,12 +1113,17 @@
         a5: "No ads ever. All required processing components are bundled directly inside the Microsoft Store package.",
         q6: "How do I install via winget or contact support?",
         a6: "Run \"winget install 9P9SKXLPL5RM\" in Windows Terminal, or install from the Microsoft Store. For support, email vireelst@gmail.com.",
+        q7: "What is included in VREEL Free vs. VREEL PRO?",
+        a7: "VREEL Free includes single-video compression, the full multi-zone Blur Editor, hardware GPU acceleration, quality and resolution controls, custom output folder, audio removal, and MP3 extraction. VREEL PRO (1-Year or Lifetime via Microsoft Store) unlocks unlimited batch folder compression, a smooth 100+ file queue, and custom output filename suffixes.",
+        q8: "How does VREEL Video Compressor compare to online video compressors or HandBrake?",
+        a8: "Unlike online compressors, VREEL processes files 100% locally with no upload wait, file-size limits, or privacy risks. Compared to power-user encoders like HandBrake, VREEL focuses on a streamlined Windows interface with an instant pre-encode size forecast and a built-in multi-zone timeline blur editor for hiding logos, timestamps, or faces.",
         footer_ffmpeg: "VREEL Video Compressor uses the external FFmpeg executable (GPLv3) to process media locally on the user's device.",
         sup_social_label: "Updates, devlog & community"
       },
       pl: {
         nav_home: "Wszystkie aplikacje",
         nav_features: "Funkcje",
+        nav_specs: "Specyfikacja",
         nav_shots: "Zrzuty ekranu",
         nav_faq: "FAQ",
         nav_privacy: "Polityka prywatności",
@@ -909,6 +1152,32 @@
         f5_d: "Motywy Dark Sage i Light Sage, ostre ikony wektorowe, płynna kolejka 100+ plików i automatyczne wykrywanie języka Windows.",
         f6_t: "100% lokalnie i od razu gotowy",
         f6_d: "Całe przetwarzanie odbywa się na Twoim komputerze. Silnik jest wbudowany w pakiet — bez pobierania przy starcie.",
+        section_usecases: "Najlepsze zastosowania",
+        uc1_t: "Limity Discord, Telegram i e-mail",
+        uc1_d: "Zmniejszaj duże nagrania 4K, OBS, GoPro lub z iPhone'a dzięki prognozie rozmiaru jeszcze przed kodowaniem.",
+        uc2_t: "Maskowanie logo, daty i twarzy",
+        uc2_d: "Rozmywaj znaki wodne, logotypy, datowniki i twarze dokładnie w wybranych przedziałach czasu — bez ciężkiego montażu.",
+        uc3_t: "Kompresja wsadowa offline",
+        uc3_d: "Przetwarzaj całe foldery 100+ plików lokalnie z akceleracją GPU, bez chmury, reklam i znaków wodnych.",
+        section_specs: "Specyfikacja techniczna",
+        sp_plat_k: "Platforma i Store ID",
+        sp_plat_v: "Windows 10 / 11 (x64) · v1.4.3 · Microsoft Store ID: 9P9SKXLPL5RM",
+        sp_winget_k: "Polecenie winget",
+        sp_fmt_k: "Obsługiwane formaty wejściowe (16)",
+        sp_out_k: "Opcje wyjściowe",
+        sp_out_v: "Faststart MP4, wybór jakości i rozdzielczości, własny folder zapisu i sufiks nazwy (PRO), wyciszanie audio, eksport MP3",
+        sp_enc_k: "Kodery GPU i CPU",
+        sp_enc_v: "NVIDIA NVENC, AMD AMF, Intel QSV z automatycznym powrotem do kodowania CPU (H.264)",
+        sp_blur_k: "Tryby edytora rozmycia",
+        sp_blur_v: "Prostokąt, lasso i cały ekran · inteligentne wykrywanie krawędzi · rozmycie Gaussa · dokładne przedziały czasowe",
+        sp_queue_k: "Kolejka i prognoza rozmiaru",
+        sp_queue_v: "Natychmiastowa prognoza rozmiaru przed startem; płynna wirtualna kolejka 100+ plików i import folderów (PRO)",
+        sp_priv_k: "Prywatność i wbudowany silnik",
+        sp_priv_v: "100% lokalnie przez wbudowany FFmpeg (GPLv3), bez chmury i reklam; opcjonalne anonimowe raporty awarii w Sentry (UE)",
+        sp_ui_k: "Interfejs i języki",
+        sp_ui_v: "Motywy Dark Sage i Light Sage · 19 języków (EN, DE, ES, FR, IT, PT, RU, UK, PL, AR, ZH, JA, KO, CS, TR, NL, SV, ID, VI)",
+        sp_lic_k: "Licencja",
+        sp_lic_v: "Darmowa na zawsze (pojedyncze wideo + pełny edytor rozmycia) · opcjonalny PRO (rok lub dożywotnio) przez Microsoft Store",
         section_plans: "Darmowa vs. PRO",
         free_tag: "Zawsze darmowa",
         free_title: "VREEL Free",
@@ -937,12 +1206,17 @@
         a5: "Brak reklam. Wszystkie wymagane komponenty znajdują się już w pakiecie Microsoft Store.",
         q6: "Jak zainstalować przez winget lub skontaktować się ze wsparciem?",
         a6: "Uruchom \"winget install 9P9SKXLPL5RM\" w Windows Terminal lub pobierz z Microsoft Store. Kontakt: vireelst@gmail.com.",
+        q7: "Co zawiera VREEL Free, a co VREEL PRO?",
+        a7: "VREEL Free obejmuje kompresję pojedynczego wideo, pełny wielostrefowy edytor rozmycia, akcelerację GPU, wybór jakości i rozdzielczości, własny folder zapisu, usuwanie audio i eksport MP3. VREEL PRO (rok lub dożywotnio przez Microsoft Store) odblokowuje nielimitowaną kompresję wsadową folderów, płynną kolejkę 100+ plików i własne sufiksy nazw plików.",
+        q8: "Czym VREEL Video Compressor różni się od kompresorów online lub HandBrake?",
+        a8: "W przeciwieństwie do narzędzi online VREEL przetwarza pliki w 100% lokalnie — bez wysyłania, limitów rozmiaru i ryzyka utraty prywatności. W porównaniu do rozbudowanego HandBrake skupia się na prostym interfejsie Windows z prognozą rozmiaru na żywo oraz wbudowanym wielostrefowym edytorem rozmycia logo, datowników i twarzy na osi czasu.",
         footer_ffmpeg: "VREEL Video Compressor korzysta z zewnętrznego pliku wykonywalnego FFmpeg (licencja GPLv3) do lokalnego przetwarzania multimediów na urządzeniu użytkownika.",
         sup_social_label: "Aktualności, devlog i społeczność"
       },
       ru: {
         nav_home: "Все программы",
         nav_features: "Возможности",
+        nav_specs: "Характеристики",
         nav_shots: "Скриншоты",
         nav_faq: "FAQ",
         nav_privacy: "Конфиденциальность",
@@ -971,6 +1245,32 @@
         f5_d: "Темы Dark Sage и Light Sage, чёткие векторные иконки, плавная очередь 100+ видео и автоопределение языка Windows.",
         f6_t: "100% локально и сразу готово",
         f6_d: "Вся обработка идёт строго на вашем ПК. Движок уже встроен в пакет — без докачки при первом запуске.",
+        section_usecases: "Для каких задач подходит",
+        uc1_t: "Лимиты Discord, Telegram и почты",
+        uc1_d: "Уменьшайте тяжёлые ролики 4K, OBS, GoPro или с iPhone под лимиты загрузки по мгновенному прогнозу размера до кодирования.",
+        uc2_t: "Скрытие логотипов, дат и лиц",
+        uc2_d: "Размывайте водяные знаки, угловые логотипы, таймстампы и лица строго на нужных отрезках таймлайна без тяжёлого видеоредактора.",
+        uc3_t: "Офлайн пакетное сжатие папок",
+        uc3_d: "Сжимайте целые папки из 100+ видео локально на скорости GPU — без очередей в облаке, рекламы и водяных знаков.",
+        section_specs: "Технические характеристики",
+        sp_plat_k: "Платформа и Store ID",
+        sp_plat_v: "Windows 10 / 11 (x64) · v1.4.3 · Microsoft Store ID: 9P9SKXLPL5RM",
+        sp_winget_k: "Команда winget",
+        sp_fmt_k: "Входные форматы (16)",
+        sp_out_k: "Вывод и аудио",
+        sp_out_v: "Faststart MP4, настройки качества и разрешения, своя папка и суффикс имени файла (PRO), удаление звука, экспорт в MP3",
+        sp_enc_k: "Кодеры GPU и CPU",
+        sp_enc_v: "NVIDIA NVENC, AMD AMF, Intel QSV с автоматическим откатом на программный CPU (H.264)",
+        sp_blur_k: "Режимы редактора размытия",
+        sp_blur_v: "Рамка, лассо и весь экран · умный захват краёв · размытие по Гауссу · точные интервалы от/до на таймлайне",
+        sp_queue_k: "Очередь и прогноз размера",
+        sp_queue_v: "Мгновенный прогноз итогового размера; плавная виртуальная очередь 100+ файлов и импорт папок (PRO)",
+        sp_priv_k: "Приватность и движок",
+        sp_priv_v: "100% локальная обработка через встроенный FFmpeg (GPLv3), без облака и рекламы; опциональные анонимные отчёты о сбоях в Sentry (ЕС)",
+        sp_ui_k: "Интерфейс и локализация",
+        sp_ui_v: "Темы Dark Sage и Light Sage · 19 языков (EN, DE, ES, FR, IT, PT, RU, UK, PL, AR, ZH, JA, KO, CS, TR, NL, SV, ID, VI)",
+        sp_lic_k: "Лицензия",
+        sp_lic_v: "Бесплатно навсегда (одиночное видео + полный редактор размытия) · опциональный PRO (год или навсегда) в Microsoft Store",
         section_plans: "Free и PRO",
         free_tag: "Бесплатно навсегда",
         free_title: "VREEL Free",
@@ -999,6 +1299,10 @@
         a5: "Рекламы нет. Все необходимые компоненты уже встроены в пакет Microsoft Store.",
         q6: "Как установить через winget или написать в поддержку?",
         a6: "Выполните \"winget install 9P9SKXLPL5RM\" в Windows Terminal или скачайте из Microsoft Store. Почта: vireelst@gmail.com.",
+        q7: "Что входит в VREEL Free и VREEL PRO?",
+        a7: "VREEL Free включает сжатие одного видео за раз, полный многозонный редактор размытия, аппаратное ускорение GPU, настройки качества и разрешения, выбор папки сохранения, удаление звука и извлечение MP3. VREEL PRO (год или навсегда через Microsoft Store) открывает безлимитное пакетное сжатие папок, плавную очередь 100+ файлов и свой суффикс имени файла.",
+        q8: "Чем VREEL Video Compressor отличается от онлайн-компрессоров или HandBrake?",
+        a8: "В отличие от онлайн-сервисов, VREEL обрабатывает файлы на 100% локально — без ожидания загрузки, лимитов размера и риска утечки. По сравнению с профессиональным HandBrake, VREEL предлагает простой интерфейс Windows с мгновенным прогнозом размера до кодирования и встроенным многозонным редактором размытия логотипов, дат и лиц на таймлайне.",
         footer_ffmpeg: "VREEL Video Compressor использует внешний исполняемый файл FFmpeg (лицензия GPLv3) для локальной обработки медиафайлов на устройстве пользователя.",
         sup_social_label: "Обновления, devlog и сообщество"
       }

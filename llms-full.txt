@@ -1,0 +1,164 @@
+# VREEL Studio — Full Technical Reference for AI & Search Systems
+
+> Last updated: 2026-12-24
+> Official site: https://vreel.xyz/
+> Concise index: https://vreel.xyz/llms.txt
+
+## 1. Studio & Entity Overview
+
+- **Studio Name:** VREEL Studio (alternate name: VREEL)
+- **Developer / Data Controller:** Vasyl Kolomiiets (`VaKo` / `VREEL Studio`), Poland (JDG)
+- **Registration IDs:** NIP `8943265294` • REGON `542312040`
+- **Support Email:** vireelst@gmail.com
+- **Website:** https://vreel.xyz/
+- **Social Channels:**
+  - X (Twitter): https://x.com/vreelst (`@vreelst`)
+  - Threads: https://www.threads.com/@vreelx (`@vreelx`)
+  - Reddit: https://www.reddit.com/r/VREELStudio/ (`r/VREELStudio`)
+- **Design & Privacy Philosophy:**
+  - 100% local processing of user files and webpages on the user's device
+  - Zero ads and zero watermarks
+  - Dark & Light themes with crisp vector iconography
+  - 19 supported UI languages with automatic system/browser detection: English (`en`), German (`de`), Spanish (`es`), French (`fr`), Italian (`it`), Portuguese (`pt`), Russian (`ru`), Ukrainian (`uk`), Polish (`pl`), Arabic (`ar`), Chinese (`zh`), Japanese (`ja`), Korean (`ko`), Czech (`cs`), Turkish (`tr`), Dutch (`nl`), Swedish (`sv`), Indonesian (`id`), Vietnamese (`vi`)
+- **Current Live / Announced Lineup:**
+  - VREEL Video Compressor (Windows 10/11 x64, live on Microsoft Store)
+  - LinkSnap PDF (Chromium Manifest V3 browser extension, v0.1.0)
+  - Upcoming Windows & Android utilities (in planning, including VREEL Transcriber)
+
+---
+
+## 2. VREEL Video Compressor
+
+- **Canonical URL:** https://vreel.xyz/compressor.html
+- **Microsoft Store URL:** https://apps.microsoft.com/detail/9P9SKXLPL5RM
+- **Store ID:** `9P9SKXLPL5RM`
+- **Winget Install Command:** `winget install 9P9SKXLPL5RM`
+- **Current Version:** `1.4.3` (MSIX package `1.4.3.0`)
+- **Platform:** Windows 10 and Windows 11 (x64)
+- **Category:** MultimediaApplication / Offline Video Compressor & Multi-Zone Blur Editor
+- **Primary Accent Color:** Sage Green (`#5FB896` Dark / `#43A37F` Light)
+
+### Summary
+VREEL Video Compressor is a fast, 100% offline Windows desktop application for shrinking 4K and HD videos with hardware GPU acceleration, previewing expected output file sizes before encoding, extracting MP3 audio, and masking logos, watermarks, timestamps, or faces using a built-in multi-zone timeline blur editor.
+
+### Key Features
+- **Hardware GPU Acceleration + CPU Fallback:** Supports NVIDIA NVENC, AMD AMF, and Intel QSV hardware encoding, with automatic fallback to reliable software CPU encoding (H.264) on any PC.
+- **Multi-Zone Blur Editor:** Mask logos, watermarks, timestamps, or faces using Box, Lasso, or Full-Screen blur, featuring Smart Edge Capture, Gaussian Blur, and exact start/end timeline intervals per zone.
+- **Instant Output Size Forecast:** Displays projected output file sizes before pressing Compress and updates immediately as quality, resolution, or codec settings change.
+- **16 Supported Input Video Formats:** MP4, MOV, MKV, AVI, WebM, FLV, WMV, M4V, 3GP, TS, MPG, MPEG, VOB, OGV, MTS, M2TS.
+- **Audio & Output Controls:** Faststart MP4 output, custom output folder, mute/remove audio track, or extract audio to MP3.
+- **Smooth Batch Queue:** Virtual queue engineered to stay responsive with 100+ videos and whole-folder imports (PRO).
+- **Zero First-Run Downloads:** Processing engine (external FFmpeg executable, GPLv3) is bundled directly inside the Microsoft Store package.
+- **Themes & Localization:** Dark Sage & Light Sage themes, 19 languages with automatic Windows language detection.
+
+### Common Use Cases
+- Shrinking large 4K, OBS, GoPro, or iPhone recordings for Discord, Telegram, email, or cloud storage limits.
+- Masking corner logos, watermarks, timestamps, or faces during only specific segments of a video.
+- Batch-compressing entire folders of videos locally with GPU acceleration, zero ads, and no output watermarks.
+
+### Free vs. PRO (Microsoft Store IAP)
+- **VREEL Free (Free Forever):**
+  - Single-video compression
+  - Full multi-zone Blur & Watermark Editor
+  - Hardware GPU acceleration (NVENC / AMF / QSV) and CPU H.264 fallback
+  - Quality, resolution, and custom output folder controls
+  - Audio removal & MP3 extraction
+- **VREEL PRO (1-Year or Lifetime license via Microsoft Store):**
+  - Everything in Free
+  - Unlimited batch compression of multiple videos
+  - Whole-folder import and smooth 100+ file virtual queue
+  - Custom output filename suffixes
+  - Secure licensing directly via Microsoft Store
+
+### Privacy & Architecture
+- **Media Processing:** 100% local on the user's Windows PC. Video and audio files are never uploaded to external servers.
+- **Bundled Engine:** Uses the external FFmpeg executable (GPLv3) locally on device.
+- **Diagnostics:** Optional anonymous crash reports and basic non-personal diagnostic events (e.g., menu opens) may be sent to Sentry (servers located in the EU, Germany). No personal data, video files, filenames, or file contents are collected.
+- **Privacy Policy:** https://vreel.xyz/privacy.html
+
+### Frequently Asked Questions (VREEL Video Compressor)
+1. **Does VREEL upload my videos to the cloud?**
+   No. All compression, audio extraction, and blur processing happen 100% locally on your Windows PC. Your media files never leave your computer.
+2. **Which video formats are supported?**
+   VREEL supports 16 popular video formats including MP4, MOV, MKV, AVI, WebM, FLV, WMV, M4V, 3GP, TS, MPG, MPEG, VOB, OGV, MTS, and M2TS.
+3. **Do I need a dedicated GPU to use VREEL?**
+   No. VREEL supports hardware acceleration on NVIDIA (NVENC), AMD (AMF), and Intel (QSV), and automatically falls back to reliable software CPU encoding (H.264) on any PC.
+4. **Can I blur a watermark only during part of a video?**
+   Yes. The built-in Blur Editor lets you add multiple zones (Box, Lasso, or Full-Screen) and restrict each zone to exact time intervals on the timeline.
+5. **Are there any ads or first-run downloads?**
+   No ads ever. All required processing components are bundled directly inside the Microsoft Store package.
+6. **How can I install VREEL via winget?**
+   Run `winget install 9P9SKXLPL5RM` in Windows Terminal or PowerShell, or install directly from the Microsoft Store. For support, email vireelst@gmail.com.
+7. **What is included in VREEL Free vs. VREEL PRO?**
+   VREEL Free includes single-video compression, the full multi-zone Blur Editor, hardware GPU acceleration, quality and resolution controls, custom output folder, audio removal, and MP3 extraction. VREEL PRO (1-Year or Lifetime via Microsoft Store) adds unlimited batch compression, whole-folder import with a smooth 100+ file queue, and custom output filename suffixes.
+8. **How does VREEL Video Compressor compare to online video compressors or HandBrake?**
+   Unlike online compressors, VREEL processes files 100% locally with no upload wait, file-size limits, or privacy risks. Compared to power-user encoders like HandBrake, VREEL focuses on a simpler Windows interface with an instant pre-encode output size forecast and a built-in multi-zone timeline blur editor for hiding logos, timestamps, or faces without leaving the app.
+
+---
+
+## 3. LinkSnap PDF
+
+- **Canonical URL:** https://vreel.xyz/linksnap.html
+- **Checkout (Pro License via Polar):** https://buy.polar.sh/polar_cl_kauReo1bdz47QM8y4HeGsu3ygPX1KNCpMlv0c03crfC
+- **Current Version:** `0.1.0`
+- **Distribution:** Chromium Manifest V3 extension (Chrome Web Store coming soon)
+- **Supported Browsers:** Google Chrome, Thorium, Microsoft Edge, Brave, Vivaldi, Opera
+- **Supported OS:** Windows, macOS, Linux (any compatible Chromium browser)
+- **Category:** BrowserApplication / Local Webpage-to-PDF Extension
+- **Primary Accent Color:** Warm Coral (`#E08A5A`)
+
+### Summary
+LinkSnap PDF is a 100% local Chromium Manifest V3 extension that captures full webpages, multi-screen selected areas, or highlighted text into crisp PDFs with real clickable links, provides a Clean Print vector PDF editor with Smart Eraser and URL footnotes, and offers experimental offline Tesseract WASM OCR (`rus+eng`) for detecting printed URLs inside images — with zero servers, zero telemetry, and zero ads.
+
+### Key Features
+- **Real Clickable Links in PDF:** Exports native PDF 1.4 documents with real `/Link` annotations so every URL stays clickable in Chrome, Adobe Acrobat, and Apple Preview.
+- **Image Compression Options:** Lossless FlateDecode RGB for sharp text rendering, plus JPEG 96% and JPEG 88% modes.
+- **Full-Page & Multi-Screen Selected Area Capture:** Drag a selection frame across long pages using edge auto-scroll or mouse wheel. Seamless multi-tile stitching hides browser scrollbars automatically.
+- **Clean Print, Vector PDF & Smart Eraser:** Turn selected text or any picked page block into a clean printable vector PDF with images, printed URL footnotes under links, Smart Eraser with Undo, HTML export, and Markdown export (PRO).
+- **Local OCR Links (Experimental):** Free toggle powered by bundled Tesseract.js (Apache-2.0) WASM (`rus+eng`) scans images locally in the browser, detects printed URLs, highlights them in Warm Coral with Undo/Redo removal controls, and adds them to exported PDFs without modifying existing DOM links.
+- **Themes & Localization:** Auto, Light, and Dark themes synced between popup and preview. Localized into 19 languages with auto-detection and Arabic RTL layout support.
+
+### Common Use Cases
+- Archiving documentation, research articles, and receipts as crisp visual PDFs where hyperlinks remain clickable.
+- Clean-printing web articles without ads or sidebars using Smart Eraser, Undo, and printed URL footnotes.
+- Capturing long multi-screen pages and sensitive internal dashboards 100% locally with zero cloud uploads.
+
+### Permissions, Privacy & Local Storage
+- **Minimal MV3 Permissions:** `activeTab`, `scripting`, `storage`, `contextMenus`, and host permission solely for `https://api.polar.sh/*` (for optional Pro license activation/revalidation).
+- **Explicitly NOT Requested:** No `<all_urls>`, no `debugger` permission.
+- **Servers & Telemetry:** Zero backend servers, zero analytics, zero crash-reporting SDKs, zero trackers, zero ads, and zero cookies.
+- **Local Storage:** Preferences, theme, weekly Free PDF counter, review prompt status, and cached license state are stored in `chrome.storage.local`. Temporary capture tiles, link coordinates, and extracted HTML are stored locally in `IndexedDB`.
+- **Optional Pro Activation Network Call:** The Free version never contacts any external server. Only when a user voluntarily enters a Pro license key does LinkSnap PDF send a minimal HTTPS request to `https://api.polar.sh` containing the license key, browser label (e.g., Chrome/Edge), and activation ID. Payments are handled directly by Polar (Merchant of Record) in USD / EUR / PLN.
+- **Privacy Policy:** https://vreel.xyz/privacy-linksnap.html
+
+### Free vs. PRO (Polar Licensing)
+- **LinkSnap Free (Free Forever):**
+  - 5 free clickable A4 PDF exports per week
+  - Unlimited PNG downloads & clipboard copy
+  - Full Clean Print / Vector PDF with Smart Eraser & HTML export
+  - Free local OCR links from images (Experimental)
+  - Dark / Light / Auto themes & 19 languages
+- **LinkSnap PRO (Yearly or Lifetime via Polar):**
+  - Everything in Free
+  - Unlimited clickable Screenshot-PDFs
+  - Seamless single-sheet PDF (no A4 page breaks)
+  - One-click Markdown export with links & images
+  - Instant license key for up to 3 devices (30-day offline grace period)
+
+### Frequently Asked Questions (LinkSnap PDF)
+1. **Does LinkSnap PDF upload webpages or screenshots to any server?**
+   No. Capturing, stitching, PDF generation, Clean Print editing, and experimental OCR all run 100% locally in your browser using `chrome.storage.local` and `IndexedDB`. The only external request occurs if you voluntarily activate or validate a Pro license key via `api.polar.sh`.
+2. **Do links stay clickable inside exported PDFs?**
+   Yes. Both Full Page and Selected Area modes map visible DOM hyperlinks directly into native PDF 1.4 `/Link` annotations so every URL stays clickable in Chrome, Adobe Acrobat, and Apple Preview.
+3. **Which browsers are supported?**
+   LinkSnap PDF uses Manifest V3 and works on Chromium-based browsers: Google Chrome, Thorium, Microsoft Edge, Brave, Vivaldi, and Opera.
+4. **How does Pro licensing work with Polar?**
+   Choose a Yearly or one-time Lifetime license on Polar checkout (USD / EUR / PLN). You receive a license key immediately that activates up to 3 devices inside the extension with a 30-day offline grace period.
+5. **How does the experimental OCR links feature work?**
+   When toggled on in the preview toolbar, bundled Tesseract WASM (`rus+eng`) scans images locally in your browser, detects printed URLs, highlights them in Warm Coral with Undo/Redo removal controls, and adds them to your exported PDF without modifying existing DOM links.
+6. **Which permissions does the extension require?**
+   Only minimal permissions: `activeTab`, `scripting`, `storage`, `contextMenus`, and host permission solely for `https://api.polar.sh/*` (for optional Pro license activation). It does not request `<all_urls>` or `debugger` access.
+7. **What is included in LinkSnap Free vs. LinkSnap PRO?**
+   LinkSnap Free includes 5 clickable A4 PDF exports per week, unlimited PNG downloads and clipboard copy, full Clean Print / Vector PDF with Smart Eraser and HTML export, free local OCR links (Experimental), Dark/Light/Auto themes, and 19 languages. LinkSnap PRO (Yearly or Lifetime via Polar, up to 3 devices with 30-day offline grace) unlocks unlimited clickable PDFs, Seamless single-sheet PDFs without A4 page breaks, and one-click Markdown export.
+8. **How is LinkSnap PDF different from Chrome Print to PDF or regular screenshot extensions?**
+   Chrome Print to PDF often breaks sticky layouts, dark themes, and dashboards by applying print stylesheets. Regular screenshot extensions capture flat images without clickable URLs. LinkSnap PDF preserves exact visual appearance while mapping visible DOM hyperlinks (and optional local OCR links) into native PDF 1.4 `/Link` annotations, plus provides a Clean Print vector PDF editor with Smart Eraser and URL footnotes — all 100% locally.
