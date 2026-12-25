@@ -143,10 +143,9 @@
     }
     .form-shell {
       margin-top: 20px;
-      padding: 18px 20px;
-      border-radius: 14px;
-      background: #FFFFFF;
-      border: 1px solid var(--border);
+      padding: 4px 0 0;
+      border-radius: 12px;
+      background: transparent;
       overflow: hidden;
     }
     #tally-frame {
@@ -170,7 +169,7 @@
     @media (max-width: 600px) {
       .nav-left .privacy-link { display: none; }
       .card { padding: 22px; }
-      .form-shell { padding: 12px; }
+      .form-shell { padding: 0; }
     }
     @media (max-width: 480px) {
       .container { padding: 0 16px; }
@@ -381,6 +380,7 @@
     const embedParams = new URLSearchParams(forwarded);
     embedParams.set("alignLeft", "1");
     embedParams.set("hideTitle", "1");
+    embedParams.set("transparentBackground", "1");
     embedParams.set("dynamicHeight", "1");
 
     const embedUrl = "https://tally.so/embed/" + TALLY_ID + "?" + embedParams.toString();
