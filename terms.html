@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Use — VREEL Studio</title>
+  <meta name="description" content="Terms of Use for VREEL Studio website, LinkSnap PDF browser extension, and VREEL Video Compressor desktop application." />
+  <link rel="canonical" href="https://vreel.xyz/terms.html" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <style>
+    :root {
+      --bg: #16191D;
+      --surface: #1F242B;
+      --surface-deep: #121519;
+      --border: #2E3540;
+      --border-subtle: #262C35;
+      --text: #E8ECEF;
+      --muted: #9AA4B2;
+      --accent: #5FB896;
+      --accent-hover: #70C7A6;
+      --accent-text: #0F1E18;
+      --coral: #E08A5A;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--accent-hover); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h1, h2, p, li { overflow-wrap: break-word; }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      border-bottom: 1px solid var(--border-subtle);
+      background: rgba(22, 25, 29, 0.92);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      height: 66px;
+    }
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+    .back {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .back:hover { color: var(--text); text-decoration: none; }
+    .lang-toggle {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 9px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      gap: 2px;
+      flex-shrink: 0;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+    main {
+      padding: 40px 0 64px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 22px;
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 17px;
+      color: var(--accent-hover);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 14.5px;
+      margin: 0 0 10px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 0 0 12px;
+    }
+    .note-box {
+      margin-top: 26px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+    }
+    @media (max-width: 600px) {
+      .nav-left .privacy-link { display: none; }
+      .card { padding: 22px; }
+    }
+    @media (max-width: 480px) {
+      .container { padding: 0 16px; }
+      .back { font-size: 13px; }
+      .lang-btn { padding: 4px 7px; font-size: 11px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="nav-left">
+        <a id="back-link" href="/" class="back" data-i18n="back">← VREEL</a>
+        <a href="/privacy.html" class="back privacy-link" data-i18n="nav_privacy">Privacy Policy</a>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
+        <button id="btn-de" class="lang-btn" type="button" onclick="setLang('de')">DE</button>
+        <button id="btn-fr" class="lang-btn" type="button" onclick="setLang('fr')">FR</button>
+        <button id="btn-pl" class="lang-btn" type="button" onclick="setLang('pl')">PL</button>
+        <button id="btn-ru" class="lang-btn" type="button" onclick="setLang('ru')">RU</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h1 data-i18n="title">Terms of Use</h1>
+      <p class="updated" data-i18n="updated">Last updated: December 25, 2026</p>
+
+      <h2 data-i18n="h1">1. Scope &amp; Acceptance</h2>
+      <p data-i18n="p1">By accessing vreel.xyz or using any VREEL Studio software — including the LinkSnap PDF browser extension and the VREEL Video Compressor desktop application — you agree to these Terms of Use. If you do not agree, please discontinue use of the website and software.</p>
+
+      <h2 data-i18n="h2">2. License Grant (Free &amp; Pro)</h2>
+      <ul>
+        <li data-i18n="l1">We grant you a limited, non-exclusive, non-transferable, revocable license to use VREEL Studio apps for personal or commercial work in accordance with these Terms.</li>
+        <li data-i18n="l2">LinkSnap PDF Pro license keys (purchased via Polar) entitle activation on up to 3 devices with a 30-day offline grace period. You may deactivate a device to move your license to another device.</li>
+        <li data-i18n="l3">VREEL Video Compressor Pro licenses are managed directly by the Microsoft Store under your Microsoft account.</li>
+        <li data-i18n="l4">You may not resell, share, sublicense, or publicly post license keys, nor redistribute modified builds of VREEL Studio software as your own product.</li>
+      </ul>
+
+      <h2 data-i18n="h3">3. User Content &amp; Copyright</h2>
+      <p data-i18n="p3">VREEL Studio apps process webpages, screenshots, PDFs, audio, and video files 100% locally on your device. You retain all rights to your content and are solely responsible for ensuring you have the legal right to capture, convert, edit, or save any webpage or media file, including respecting third-party copyrights and website terms.</p>
+
+      <h2 data-i18n="h4">4. Payments, Subscriptions &amp; Refunds</h2>
+      <p data-i18n="p4">Paid licenses are processed by our Merchants of Record: Polar (polar.sh) for LinkSnap PDF and Microsoft Store for Windows desktop applications. Billing, taxes/VAT, subscription renewals, cancellations, and refunds are governed by the respective Merchant of Record's checkout terms and applicable EU/Polish consumer protection laws.</p>
+
+      <h2 data-i18n="h5">5. Third-Party Open-Source Components</h2>
+      <p data-i18n="p5">Certain bundled third-party components remain licensed under their respective open-source licenses — notably Tesseract.js (Apache-2.0) in LinkSnap PDF and FFmpeg (GPLv3) in VREEL Video Compressor. These Terms do not restrict rights granted under those open-source licenses.</p>
+
+      <h2 data-i18n="h6">6. Disclaimer &amp; Limitation of Liability</h2>
+      <p data-i18n="p6">VREEL Studio software is provided "AS IS" and "AS AVAILABLE" without warranties of any kind, express or implied. To the maximum extent permitted by applicable law, VREEL Studio shall not be liable for indirect, incidental, or consequential damages, data loss, or business interruption resulting from use or inability to use the software. Nothing in these Terms limits mandatory consumer rights under applicable law.</p>
+
+      <h2 data-i18n="h7">7. Updates &amp; Governing Law</h2>
+      <p data-i18n="p7">We may update these Terms from time to time by publishing a revised version with an updated date on this page. These Terms are governed by the laws of Poland and applicable European Union law.</p>
+
+      <h2 data-i18n="h8">8. Developer &amp; Contact</h2>
+      <p data-i18n="controller">Developer: Vasyl Kolomiiets (VaKo / VREEL Studio), Poland • NIP: 8943265294 • REGON: 542312040.</p>
+      <p><span data-i18n="contact_label">For questions, support, or license inquiries:</span> <a href="mailto:vireelst@gmail.com">vireelst@gmail.com</a></p>
+
+      <div class="note-box">
+        <a href="/privacy.html" data-i18n="link_privacy">VREEL Privacy Policy</a>
+        <a href="/privacy-linksnap.html" data-i18n="link_privacy_ls">LinkSnap PDF Privacy</a>
+        <a id="feedback-link" href="/feedback.html" data-i18n="link_feedback">Feedback &amp; Bug Report</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const SUPPORTED = ["en", "de", "fr", "pl", "ru"];
+    const I18N = {
+      en: {
+        back: "← VREEL",
+        nav_privacy: "Privacy Policy",
+        title: "Terms of Use",
+        updated: "Last updated: December 25, 2026",
+        h1: "1. Scope & Acceptance",
+        p1: "By accessing vreel.xyz or using any VREEL Studio software — including the LinkSnap PDF browser extension and the VREEL Video Compressor desktop application — you agree to these Terms of Use. If you do not agree, please discontinue use of the website and software.",
+        h2: "2. License Grant (Free & Pro)",
+        l1: "We grant you a limited, non-exclusive, non-transferable, revocable license to use VREEL Studio apps for personal or commercial work in accordance with these Terms.",
+        l2: "LinkSnap PDF Pro license keys (purchased via Polar) entitle activation on up to 3 devices with a 30-day offline grace period. You may deactivate a device to move your license to another device.",
+        l3: "VREEL Video Compressor Pro licenses are managed directly by the Microsoft Store under your Microsoft account.",
+        l4: "You may not resell, share, sublicense, or publicly post license keys, nor redistribute modified builds of VREEL Studio software as your own product.",
+        h3: "3. User Content & Copyright",
+        p3: "VREEL Studio apps process webpages, screenshots, PDFs, audio, and video files 100% locally on your device. You retain all rights to your content and are solely responsible for ensuring you have the legal right to capture, convert, edit, or save any webpage or media file, including respecting third-party copyrights and website terms.",
+        h4: "4. Payments, Subscriptions & Refunds",
+        p4: "Paid licenses are processed by our Merchants of Record: Polar (polar.sh) for LinkSnap PDF and Microsoft Store for Windows desktop applications. Billing, taxes/VAT, subscription renewals, cancellations, and refunds are governed by the respective Merchant of Record's checkout terms and applicable EU/Polish consumer protection laws.",
+        h5: "5. Third-Party Open-Source Components",
+        p5: "Certain bundled third-party components remain licensed under their respective open-source licenses — notably Tesseract.js (Apache-2.0) in LinkSnap PDF and FFmpeg (GPLv3) in VREEL Video Compressor. These Terms do not restrict rights granted under those open-source licenses.",
+        h6: "6. Disclaimer & Limitation of Liability",
+        p6: "VREEL Studio software is provided \"AS IS\" and \"AS AVAILABLE\" without warranties of any kind, express or implied. To the maximum extent permitted by applicable law, VREEL Studio shall not be liable for indirect, incidental, or consequential damages, data loss, or business interruption resulting from use or inability to use the software. Nothing in these Terms limits mandatory consumer rights under applicable law.",
+        h7: "7. Updates & Governing Law",
+        p7: "We may update these Terms from time to time by publishing a revised version with an updated date on this page. These Terms are governed by the laws of Poland and applicable European Union law.",
+        h8: "8. Developer & Contact",
+        controller: "Developer: Vasyl Kolomiiets (VaKo / VREEL Studio), Poland • NIP: 8943265294 • REGON: 542312040.",
+        contact_label: "For questions, support, or license inquiries:",
+        link_privacy: "VREEL Privacy Policy",
+        link_privacy_ls: "LinkSnap PDF Privacy",
+        link_feedback: "Feedback & Bug Report"
+      },
+      de: {
+        back: "← VREEL",
+        nav_privacy: "Datenschutz",
+        title: "Nutzungsbedingungen",
+        updated: "Zuletzt aktualisiert: 25. Dezember 2026",
+        h1: "1. Geltungsbereich & Zustimmung",
+        p1: "Durch den Besuch von vreel.xyz oder die Nutzung von VREEL-Studio-Software — einschließlich der Browser-Erweiterung LinkSnap PDF und der Desktop-App VREEL Video Compressor — stimmen Sie diesen Nutzungsbedingungen zu. Wenn Sie nicht einverstanden sind, beenden Sie bitte die Nutzung.",
+        h2: "2. Lizenzgewährung (Free & Pro)",
+        l1: "Wir gewähren Ihnen eine begrenzte, nicht-exklusive, nicht übertragbare und widerrufliche Lizenz zur privaten oder geschäftlichen Nutzung der VREEL-Studio-Apps gemäß diesen Bedingungen.",
+        l2: "LinkSnap-PDF-Pro-Lizenzschlüssel (über Polar erworben) berechtigen zur Aktivierung auf bis zu 3 Geräten mit 30 Tagen Offline-Toleranz. Sie können ein Gerät deaktivieren, um den Schlüssel umzuziehen.",
+        l3: "Pro-Lizenzen für VREEL Video Compressor werden direkt über den Microsoft Store und Ihr Microsoft-Konto verwaltet.",
+        l4: "Das Weiterverkaufen, Teilen, Unterlizenzieren oder Veröffentlichen von Lizenzschlüsseln sowie die Weitergabe modifizierter Versionen als eigenes Produkt ist untersagt.",
+        h3: "3. Nutzerinhalte & Urheberrecht",
+        p3: "VREEL-Studio-Apps verarbeiten Webseiten, Screenshots, PDFs, Audio- und Videodateien zu 100 % lokal auf Ihrem Gerät. Sie behalten alle Rechte an Ihren Inhalten und sind selbst dafür verantwortlich, Urheberrechte Dritter und Nutzungsbedingungen der jeweiligen Websites zu beachten.",
+        h4: "4. Zahlungen, Abonnements & Erstattungen",
+        p4: "Bezahlte Lizenzen werden über unsere Merchants of Record abgewickelt: Polar (polar.sh) für LinkSnap PDF und den Microsoft Store für Windows-Apps. Abrechnung, Steuern/MwSt., Verlängerungen, Kündigungen und Erstattungen richten sich nach den Bedingungen des jeweiligen Zahlungsanbieters sowie dem geltenden EU-/polnischen Verbraucherschutzrecht.",
+        h5: "5. Open-Source-Komponenten von Drittanbietern",
+        p5: "Eingebundene Open-Source-Komponenten unterliegen ihren eigenen Lizenzen — insbesondere Tesseract.js (Apache-2.0) in LinkSnap PDF und FFmpeg (GPLv3) in VREEL Video Compressor. Diese Bedingungen schränken diese Lizenzen nicht ein.",
+        h6: "6. Haftungsausschluss & Haftungsbeschränkung",
+        p6: "Die Software wird „WIE BESEHEN“ („AS IS“) ohne ausdrückliche oder stillschweigende Gewährleistung bereitgestellt. Soweit gesetzlich zulässig, haftet VREEL Studio nicht für indirekte Schäden, Datenverlust oder Betriebsunterbrechungen. Zwingende Verbraucherrechte bleiben unberührt.",
+        h7: "7. Änderungen & anwendbares Recht",
+        p7: "Wir können diese Bedingungen bei Bedarf mit neuem Aktualisierungsdatum anpassen. Es gilt das Recht Polens sowie das anwendbare Recht der Europäischen Union.",
+        h8: "8. Entwickler & Kontakt",
+        controller: "Entwickler: Vasyl Kolomiiets (VaKo / VREEL Studio), Polen • NIP: 8943265294 • REGON: 542312040.",
+        contact_label: "Bei Fragen, Support oder Lizenzanliegen:",
+        link_privacy: "VREEL Datenschutz",
+        link_privacy_ls: "LinkSnap PDF Datenschutz",
+        link_feedback: "Feedback & Fehler melden"
+      },
+      fr: {
+        back: "← VREEL",
+        nav_privacy: "Confidentialité",
+        title: "Conditions d'utilisation",
+        updated: "Dernière mise à jour : 25 décembre 2026",
+        h1: "1. Champ d'application et acceptation",
+        p1: "En accédant à vreel.xyz ou en utilisant les logiciels VREEL Studio — dont l'extension LinkSnap PDF et l'application VREEL Video Compressor — vous acceptez les présentes conditions d'utilisation. Si vous n'êtes pas d'accord, veuillez cesser d'utiliser le site et les logiciels.",
+        h2: "2. Licence d'utilisation (Free & Pro)",
+        l1: "Nous vous accordons une licence limitée, non exclusive, non transférable et révocable pour utiliser les applications VREEL Studio à titre personnel ou professionnel.",
+        l2: "Les clés LinkSnap PDF Pro (achetées via Polar) permettent l'activation sur un maximum de 3 appareils avec 30 jours hors ligne. Vous pouvez désactiver un appareil pour transférer la licence.",
+        l3: "Les licences Pro de VREEL Video Compressor sont gérées directement par le Microsoft Store via votre compte Microsoft.",
+        l4: "Il est interdit de revendre, partager, sous-licencier ou publier des clés de licence, ainsi que de redistribuer des versions modifiées comme votre propre produit.",
+        h3: "3. Contenu utilisateur et droits d'auteur",
+        p3: "Les applications VREEL Studio traitent pages web, captures, PDF, audio et vidéo à 100 % localement sur votre appareil. Vous conservez vos droits et restez seul responsable du respect des droits d'auteur tiers et des conditions des sites capturés.",
+        h4: "4. Paiements, abonnements et remboursements",
+        p4: "Les paiements sont traités par nos Merchants of Record : Polar (polar.sh) pour LinkSnap PDF et Microsoft Store pour les apps Windows. Facturation, TVA, renouvellements, annulations et remboursements relèvent de leurs conditions et du droit européen/polonais de la consommation.",
+        h5: "5. Composants open-source tiers",
+        p5: "Certains composants intégrés restent soumis à leurs propres licences open-source, notamment Tesseract.js (Apache-2.0) dans LinkSnap PDF et FFmpeg (GPLv3) dans VREEL Video Compressor. Ces conditions ne restreignent pas les droits accordés par ces licences.",
+        h6: "6. Exclusion de garantie et responsabilité",
+        p6: "Les logiciels VREEL Studio sont fournis « EN L'ÉTAT » (« AS IS »), sans garantie expresse ou implicite. Dans la mesure permise par la loi, VREEL Studio décline toute responsabilité pour les dommages indirects, pertes de données ou interruptions d'activité, sans limiter les droits impératifs des consommateurs.",
+        h7: "7. Mises à jour et droit applicable",
+        p7: "Ces conditions peuvent être mises à jour avec une nouvelle date sur cette page. Elles sont régies par le droit polonais et le droit applicable de l'Union européenne.",
+        h8: "8. Développeur et contact",
+        controller: "Développeur : Vasyl Kolomiiets (VaKo / VREEL Studio), Pologne • NIP : 8943265294 • REGON : 542312040.",
+        contact_label: "Pour toute question, support ou licence :",
+        link_privacy: "Confidentialité VREEL",
+        link_privacy_ls: "Confidentialité LinkSnap PDF",
+        link_feedback: "Avis & signaler un bug"
+      },
+      pl: {
+        back: "← VREEL",
+        nav_privacy: "Prywatność",
+        title: "Regulamin korzystania",
+        updated: "Ostatnia aktualizacja: 25 grudnia 2026",
+        h1: "1. Zakres i akceptacja",
+        p1: "Korzystając ze strony vreel.xyz lub oprogramowania VREEL Studio — w tym rozszerzenia LinkSnap PDF oraz aplikacji VREEL Video Compressor — akceptujesz niniejszy Regulamin. Jeśli się z nim nie zgadzasz, zaprzestań korzystania z serwisu i aplikacji.",
+        h2: "2. Licencja (Free i Pro)",
+        l1: "Udzielamy ograniczonej, niewyłącznej, niezbywalnej i odwołalnej licencji na korzystanie z aplikacji VREEL Studio do celów prywatnych lub komercyjnych zgodnie z niniejszym Regulaminem.",
+        l2: "Klucze licencyjne LinkSnap PDF Pro (zakupione przez Polar) umożliwiają aktywację na maksymalnie 3 urządzeniach z 30-dniowym okresem offline. Urządzenie można dezaktywować i przenieść klucz na inne.",
+        l3: "Licencje Pro dla VREEL Video Compressor są zarządzane bezpośrednio przez Microsoft Store w ramach Twojego konta Microsoft.",
+        l4: "Zabronione jest odsprzedawanie, udostępnianie, sublicencjonowanie lub publikowanie kluczy licencyjnych, a także rozpowszechnianie zmodyfikowanych wersji jako własnego produktu.",
+        h3: "3. Treści użytkownika i prawa autorskie",
+        p3: "Aplikacje VREEL Studio przetwarzają strony internetowe, zrzuty ekranu, pliki PDF, audio i wideo w 100% lokalnie na Twoim urządzeniu. Zachowujesz pełne prawa do swoich treści i ponosisz odpowiedzialność za przestrzeganie praw autorskich osób trzecich oraz regulaminów odwiedzanych witryn.",
+        h4: "4. Płatności, subskrypcje i zwroty",
+        p4: "Płatności realizują nasi operatorzy Merchant of Record: Polar (polar.sh) dla LinkSnap PDF oraz Microsoft Store dla aplikacji Windows. Rozliczenia, podatki/VAT, odnowienia, anulowanie i zwroty podlegają warunkom tych operatorów oraz przepisom prawa UE/Polski o ochronie konsumentów.",
+        h5: "5. Komponenty open-source podmiotów trzecich",
+        p5: "Wbudowane komponenty open-source pozostają objęte własnymi licencjami — w szczególności Tesseract.js (Apache-2.0) w LinkSnap PDF oraz FFmpeg (GPLv3) w VREEL Video Compressor. Niniejszy Regulamin nie ogranicza praw wynikających z tych licencji.",
+        h6: "6. Wyłączenie gwarancji i odpowiedzialność",
+        p6: "Oprogramowanie VREEL Studio jest dostarczane w stanie „TAK JAK JEST” („AS IS”), bez jakichkolwiek gwarancji. W maksymalnym zakresie dozwolonym przez prawo VREEL Studio nie odpowiada za szkody pośrednie, utratę danych ani przerwy w działalności. Postanowienia te nie ograniczają bezwzględnych praw konsumentów.",
+        h7: "7. Zmiany i prawo właściwe",
+        p7: "Regulamin może być okresowo aktualizowany poprzez publikację nowej wersji wraz z datą na tej stronie. Prawem właściwym jest prawo polskie oraz właściwe prawo Unii Europejskiej.",
+        h8: "8. Deweloper i kontakt",
+        controller: "Deweloper: Vasyl Kolomiiets (VaKo / VREEL Studio), Polska • NIP: 8943265294 • REGON: 542312040.",
+        contact_label: "Pytania, wsparcie i sprawy licencyjne:",
+        link_privacy: "Polityka prywatności VREEL",
+        link_privacy_ls: "Prywatność LinkSnap PDF",
+        link_feedback: "Opinie i zgłoszenie błędu"
+      },
+      ru: {
+        back: "← VREEL",
+        nav_privacy: "Политика",
+        title: "Условия использования",
+        updated: "Последнее обновление: 25 декабря 2026",
+        h1: "1. Область действия и принятие",
+        p1: "Используя сайт vreel.xyz или любое программное обеспечение VREEL Studio — включая расширение LinkSnap PDF и десктопное приложение VREEL Video Compressor — вы соглашаетесь с настоящими Условиями использования. Если вы не согласны, пожалуйста, прекратите использование сайта и программ.",
+        h2: "2. Лицензия (Free и Pro)",
+        l1: "Мы предоставляем вам ограниченную, неисключительную, непередаваемую и отзывную лицензию на использование приложений VREEL Studio в личных или коммерческих целях в соответствии с настоящими Условиями.",
+        l2: "Лицензионные ключи LinkSnap PDF Pro (приобретённые через Polar) дают право активации на 3 устройствах с 30-дневным офлайн-грейсом. Вы можете деактивировать устройство, чтобы перенести ключ на другое.",
+        l3: "Лицензии Pro для VREEL Video Compressor управляются напрямую через Microsoft Store в рамках вашего аккаунта Microsoft.",
+        l4: "Запрещается перепродавать, передавать, сублицензировать или публиковать лицензионные ключи, а также распространять изменённые сборки программ VREEL Studio под видом собственного продукта.",
+        h3: "3. Контент пользователя и авторские права",
+        p3: "Приложения VREEL Studio обрабатывают веб-страницы, скриншоты, PDF, аудио- и видеофайлы на 100% локально на вашем устройстве. Вы сохраняете все права на свой контент и несёте полную ответственность за соблюдение авторских прав третьих лиц и правил сайтов при захвате или обработке материалов.",
+        h4: "4. Оплата, подписки и возвраты",
+        p4: "Оплата платных лицензий осуществляется через наших Merchant of Record: Polar (polar.sh) для LinkSnap PDF и Microsoft Store для Windows-приложений. Биллинг, налоги/НДС, продления, отмены и возвраты регулируются условиями соответствующей площадки и применимым законодательством ЕС/Польши о защите прав потребителей.",
+        h5: "5. Сторонние open-source компоненты",
+        p5: "Включённые сторонние компоненты распространяются под собственными открытыми лицензиями — в частности, Tesseract.js (Apache-2.0) в LinkSnap PDF и FFmpeg (GPLv3) в VREEL Video Compressor. Настоящие Условия не ограничивают права по этим лицензиям.",
+        h6: "6. Отказ от гарантий и ограничение ответственности",
+        p6: "Программы VREEL Studio предоставляются «КАК ЕСТЬ» («AS IS») без каких-либо явных или подразумеваемых гарантий. В максимальной степени, допустимой законом, VREEL Studio не несёт ответственности за косвенные убытки, потерю данных или прерывание работы. Это не ограничивает обязательные права потребителей по закону.",
+        h7: "7. Обновления и применимое право",
+        p7: "Мы можем периодически обновлять настоящие Условия, публикуя новую редакцию с датой на этой странице. К Условиям применяется право Польши и применимое право Европейского союза.",
+        h8: "8. Разработчик и контакты",
+        controller: "Разработчик: Vasyl Kolomiiets (VaKo / VREEL Studio), Польша • NIP: 8943265294 • REGON: 542312040.",
+        contact_label: "По вопросам, поддержке и лицензиям:",
+        link_privacy: "Политика VREEL",
+        link_privacy_ls: "Политика LinkSnap PDF",
+        link_feedback: "Обратная связь и баги"
+      }
+    };
+
+    function setLang(lang) {
+      const l = I18N[lang] ? lang : "en";
+      document.documentElement.lang = l;
+      SUPPORTED.forEach((code) => {
+        document.getElementById("btn-" + code).classList.toggle("active", l === code);
+      });
+      document.getElementById("back-link").href = l === "en" ? "/" : "/" + l + "/";
+      document.getElementById("feedback-link").href = "/feedback.html?lang=" + l;
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (I18N[l][key]) el.textContent = I18N[l][key];
+      });
+      try { localStorage.setItem("vreel_lang", l); } catch (_) {}
+    }
+
+    function detectInitialLang() {
+      const params = new URLSearchParams(window.location.search);
+      const paramLang = (params.get("lang") || "").toLowerCase().replace("_", "-");
+      for (const code of ["ru", "pl", "de", "fr", "en"]) {
+        if (paramLang === code || paramLang.startsWith(code + "-")) return code;
+      }
+      try {
+        const saved = localStorage.getItem("vreel_lang");
+        if (SUPPORTED.includes(saved)) return saved;
+      } catch (_) {}
+      const nav = (navigator.language || "").toLowerCase();
+      for (const code of ["de", "fr", "pl", "ru"]) {
+        if (nav.startsWith(code)) return code;
+      }
+      return "en";
+    }
+
+    setLang(detectInitialLang());
+  </script>
+</body>
+</html>

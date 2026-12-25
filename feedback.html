@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feedback &amp; Bug Report | VREEL Studio</title>
+  <meta name="description" content="Send feedback, feature ideas, Pro license questions, or bug reports for VREEL Studio apps and LinkSnap PDF. Direct form with optional screenshot or log attachment." />
+  <link rel="canonical" href="https://vreel.xyz/feedback.html" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <style>
+    :root {
+      --bg: #16191D;
+      --surface: #1F242B;
+      --surface-deep: #121519;
+      --border: #2E3540;
+      --border-subtle: #262C35;
+      --text: #E8ECEF;
+      --muted: #9AA4B2;
+      --accent: #E08A5A;
+      --accent-hover: #E89C71;
+      --accent-text: #1A120D;
+      --accent-soft: rgba(224, 138, 90, 0.12);
+      --accent-border: rgba(224, 138, 90, 0.35);
+      --emerald: #5FB896;
+      --emerald-soft: rgba(95, 184, 150, 0.14);
+      --emerald-border: rgba(95, 184, 150, 0.35);
+      --emerald-text: #7FD4B3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(900px 420px at 50% -120px, rgba(224, 138, 90, 0.10), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--accent-hover); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      border-bottom: 1px solid var(--border-subtle);
+      background: rgba(22, 25, 29, 0.92);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      height: 66px;
+    }
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+    .back {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .back:hover { color: var(--text); text-decoration: none; }
+    .lang-toggle {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 9px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      gap: 2px;
+      flex-shrink: 0;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+    main {
+      padding: 40px 0 64px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    .head-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+    .app-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      flex-shrink: 0;
+    }
+    h1 {
+      margin: 0;
+      font-size: 26px;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 4px 0 0;
+    }
+    .uninstall-banner {
+      display: none;
+      margin: 16px 0 4px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--text);
+      font-size: 13.5px;
+    }
+    .uninstall-banner.visible {
+      display: block;
+    }
+    .form-shell {
+      margin-top: 20px;
+      padding: 18px 20px;
+      border-radius: 14px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+    #tally-frame {
+      display: block;
+      width: 100%;
+      min-height: 520px;
+      border: 0;
+    }
+    .meta-note {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--surface-deep);
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    @media (max-width: 600px) {
+      .nav-left .privacy-link { display: none; }
+      .card { padding: 22px; }
+      .form-shell { padding: 12px; }
+    }
+    @media (max-width: 480px) {
+      .container { padding: 0 16px; }
+      .back { font-size: 12.5px; }
+      .lang-btn { padding: 4px 7px; font-size: 11px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="nav-left">
+        <a id="back-link" href="/" class="back" data-i18n="back_home">← VREEL Studio</a>
+        <a id="privacy-link" href="/privacy-linksnap.html" class="back privacy-link" data-i18n="nav_privacy">Privacy Policy</a>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
+        <button id="btn-de" class="lang-btn" type="button" onclick="setLang('de')">DE</button>
+        <button id="btn-fr" class="lang-btn" type="button" onclick="setLang('fr')">FR</button>
+        <button id="btn-pl" class="lang-btn" type="button" onclick="setLang('pl')">PL</button>
+        <button id="btn-ru" class="lang-btn" type="button" onclick="setLang('ru')">RU</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <div class="head-row">
+        <img id="app-icon" src="/studio-logo.png" alt="VREEL Studio" width="48" height="48" class="app-icon" />
+        <div>
+          <h1 data-i18n="title">Feedback &amp; Bug Report</h1>
+          <p class="subtitle" data-i18n="subtitle">Ideas, complaints, Pro license help, or bug reports — we read every message directly.</p>
+        </div>
+      </div>
+
+      <div id="uninstall-banner" class="uninstall-banner" data-i18n="uninstall_msg">
+        Sorry to see you go! If something didn't work as expected or a feature was missing, please tell us below so we can improve.
+      </div>
+
+      <div class="form-shell">
+        <iframe id="tally-frame" loading="lazy" width="100%" height="560" frameborder="0" marginheight="0" marginwidth="0" title="VREEL Studio — Feedback &amp; Bug Report"></iframe>
+      </div>
+
+      <div class="meta-note">
+        <div>
+          <span data-i18n="fallback_label">Form didn't load?</span>
+          <a id="tally-direct-link" href="https://tally.so/r/RWLgEl" target="_blank" rel="noopener noreferrer" data-i18n="fallback_open">Open form in a new tab →</a>
+        </div>
+        <div>
+          <span data-i18n="email_label">Or email us directly:</span>
+          <a href="mailto:vireelst@gmail.com">vireelst@gmail.com</a>
+        </div>
+        <div>
+          <a id="terms-link" href="/terms.html" data-i18n="terms_link">Terms of Use</a>
+          <span aria-hidden="true"> · </span>
+          <a id="meta-privacy-link" href="/privacy-linksnap.html" data-i18n="nav_privacy">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const SUPPORTED = ["en", "de", "fr", "pl", "ru"];
+    const TALLY_ID = "RWLgEl";
+    const FORWARD_KEYS = ["app", "ver", "browser", "lang", "err", "reason"];
+
+    const I18N = {
+      en: {
+        back_home: "← VREEL Studio",
+        back_linksnap: "← LinkSnap PDF",
+        nav_privacy: "Privacy Policy",
+        title: "Feedback & Bug Report",
+        subtitle: "Ideas, complaints, Pro license help, or bug reports — we read every message directly.",
+        uninstall_msg: "Sorry to see you go! If something didn't work as expected or a feature was missing, please tell us below so we can improve.",
+        fallback_label: "Form didn't load?",
+        fallback_open: "Open form in a new tab →",
+        email_label: "Or email us directly:",
+        terms_link: "Terms of Use"
+      },
+      de: {
+        back_home: "← VREEL Studio",
+        back_linksnap: "← LinkSnap PDF",
+        nav_privacy: "Datenschutz",
+        title: "Feedback & Fehler melden",
+        subtitle: "Ideen, Beschwerden, Hilfe zur Pro-Lizenz oder Fehlerberichte — wir lesen jede Nachricht direkt.",
+        uninstall_msg: "Schade, dass Sie gehen! Falls etwas nicht wie erwartet funktioniert hat oder eine Funktion fehlte, teilen Sie es uns gerne unten mit.",
+        fallback_label: "Formular nicht geladen?",
+        fallback_open: "Formular in neuem Tab öffnen →",
+        email_label: "Oder direkt per E-Mail:",
+        terms_link: "Nutzungsbedingungen"
+      },
+      fr: {
+        back_home: "← VREEL Studio",
+        back_linksnap: "← LinkSnap PDF",
+        nav_privacy: "Confidentialité",
+        title: "Avis & signaler un bug",
+        subtitle: "Idées, réclamations, aide pour la licence Pro ou bugs — nous lisons chaque message directement.",
+        uninstall_msg: "Désolé de vous voir partir ! Si quelque chose n'a pas fonctionné ou s'il manquait une fonction, dites-le-nous ci-dessous.",
+        fallback_label: "Le formulaire ne se charge pas ?",
+        fallback_open: "Ouvrir le formulaire dans un nouvel onglet →",
+        email_label: "Ou écrivez-nous directement :",
+        terms_link: "Conditions d'utilisation"
+      },
+      pl: {
+        back_home: "← VREEL Studio",
+        back_linksnap: "← LinkSnap PDF",
+        nav_privacy: "Prywatność",
+        title: "Opinie i zgłoszenie błędu",
+        subtitle: "Pomysły, uwagi, pomoc z licencją Pro lub błędy — każdą wiadomość czytamy osobiście.",
+        uninstall_msg: "Szkoda, że odchodzisz! Jeśli coś nie zadziałało lub zabrakło funkcji, napisz poniżej — pomoże nam to ulepszyć aplikację.",
+        fallback_label: "Formularz się nie załadował?",
+        fallback_open: "Otwórz formularz w nowej karcie →",
+        email_label: "Lub napisz bezpośrednio:",
+        terms_link: "Regulamin"
+      },
+      ru: {
+        back_home: "← VREEL Studio",
+        back_linksnap: "← LinkSnap PDF",
+        nav_privacy: "Политика",
+        title: "Обратная связь и отчёт об ошибке",
+        subtitle: "Идеи, жалобы, вопросы по Pro-лицензии и баг-репорты — читаем каждое сообщение напрямую.",
+        uninstall_msg: "Жаль, что вы уходите! Если что-то пошло не так или не хватило функции, напишите ниже — это поможет нам сделать расширение лучше.",
+        fallback_label: "Форма не загрузилась?",
+        fallback_open: "Открыть форму в новой вкладке →",
+        email_label: "Или напишите на почту:",
+        terms_link: "Условия использования"
+      }
+    };
+
+    const incomingParams = new URLSearchParams(window.location.search);
+    const isLinkSnap = (incomingParams.get("app") || "").toLowerCase() === "linksnap-pdf";
+    const isUninstall = (incomingParams.get("reason") || "").toLowerCase() === "uninstall";
+
+    if (isLinkSnap) {
+      const icon = document.getElementById("app-icon");
+      icon.src = "/linksnap-logo.png";
+      icon.alt = "LinkSnap PDF";
+      document.getElementById("privacy-link").href = "/privacy-linksnap.html";
+      document.getElementById("meta-privacy-link").href = "/privacy-linksnap.html";
+    } else {
+      document.getElementById("privacy-link").href = "/privacy.html";
+      document.getElementById("meta-privacy-link").href = "/privacy.html";
+    }
+
+    if (isUninstall) {
+      document.getElementById("uninstall-banner").classList.add("visible");
+    }
+
+    let currentLang = "en";
+
+    function updateNavLinks(lang) {
+      const backLink = document.getElementById("back-link");
+      if (isLinkSnap) {
+        backLink.href = lang === "en" ? "/linksnap.html" : "/" + lang + "/linksnap.html";
+        backLink.textContent = I18N[lang].back_linksnap;
+      } else {
+        backLink.href = lang === "en" ? "/" : "/" + lang + "/";
+        backLink.textContent = I18N[lang].back_home;
+      }
+    }
+
+    function setLang(lang) {
+      const l = I18N[lang] ? lang : "en";
+      currentLang = l;
+      document.documentElement.lang = l;
+      SUPPORTED.forEach((code) => {
+        document.getElementById("btn-" + code).classList.toggle("active", l === code);
+      });
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (I18N[l][key]) el.textContent = I18N[l][key];
+      });
+      updateNavLinks(l);
+      document.getElementById("terms-link").href = "/terms.html?lang=" + l;
+      try { localStorage.setItem("vreel_lang", l); } catch (_) {}
+    }
+
+    function detectInitialLang() {
+      const paramLang = (incomingParams.get("lang") || "").toLowerCase().replace("_", "-");
+      for (const code of ["ru", "pl", "de", "fr", "en"]) {
+        if (paramLang === code || paramLang.startsWith(code + "-")) return code;
+      }
+      try {
+        const saved = localStorage.getItem("vreel_lang");
+        if (SUPPORTED.includes(saved)) return saved;
+      } catch (_) {}
+      const nav = (navigator.language || "").toLowerCase();
+      for (const code of ["de", "fr", "pl", "ru"]) {
+        if (nav.startsWith(code)) return code;
+      }
+      return "en";
+    }
+
+    setLang(detectInitialLang());
+
+    // Forward allowed query parameters to Tally embedded iframe before loading embed.js
+    const forwarded = new URLSearchParams();
+    FORWARD_KEYS.forEach((key) => {
+      const val = incomingParams.get(key);
+      if (val && val.trim()) {
+        forwarded.set(key, val.trim());
+      }
+    });
+    if (!forwarded.has("lang") && currentLang) {
+      forwarded.set("lang", currentLang);
+    }
+
+    const embedParams = new URLSearchParams(forwarded);
+    embedParams.set("alignLeft", "1");
+    embedParams.set("hideTitle", "1");
+    embedParams.set("dynamicHeight", "1");
+
+    const embedUrl = "https://tally.so/embed/" + TALLY_ID + "?" + embedParams.toString();
+    const directUrl = "https://tally.so/r/" + TALLY_ID + (forwarded.toString() ? "?" + forwarded.toString() : "");
+
+    const iframe = document.getElementById("tally-frame");
+    iframe.dataset.tallySrc = embedUrl;
+    iframe.src = embedUrl;
+    document.getElementById("tally-direct-link").href = directUrl;
+
+    const tallyScript = document.createElement("script");
+    tallyScript.src = "https://tally.so/widgets/embed.js";
+    tallyScript.async = true;
+    document.body.appendChild(tallyScript);
+  </script>
+</body>
+</html>
