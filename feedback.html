@@ -142,6 +142,29 @@
     .uninstall-banner.visible {
       display: block;
     }
+    .submit-banner {
+      display: none;
+      margin: 16px 0 4px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: var(--emerald-soft);
+      border: 1px solid var(--emerald-border);
+      color: var(--emerald-text);
+      font-size: 14px;
+      font-weight: 600;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 12px;
+    }
+    .submit-banner.visible {
+      display: flex;
+    }
+    .submit-banner a {
+      color: var(--text);
+      text-decoration: underline;
+      font-weight: 600;
+    }
     .form-shell {
       margin-top: 20px;
       padding: 4px 0 0;
@@ -210,6 +233,11 @@
         Sorry to see you go! If something didn't work as expected or a feature was missing, please tell us below so we can improve.
       </div>
 
+      <div id="submit-banner" class="submit-banner" role="status" aria-live="polite">
+        <span id="submit-countdown"></span>
+        <a id="submit-now-link" href="/" data-i18n="redirect_now">Go now →</a>
+      </div>
+
       <div class="form-shell">
         <iframe id="tally-frame" width="100%" height="860" frameborder="0" marginheight="0" marginwidth="0" title="VREEL Studio — Feedback &amp; Bug Report"></iframe>
       </div>
@@ -248,7 +276,9 @@
         fallback_label: "Form didn't load?",
         fallback_open: "Open form in a new tab →",
         email_label: "Or email us directly:",
-        terms_link: "Terms of Use"
+        terms_link: "Terms of Use",
+        redirect_tpl: "Message sent! Returning in {s}s…",
+        redirect_now: "Go now →"
       },
       de: {
         back_home: "← VREEL Studio",
@@ -260,7 +290,9 @@
         fallback_label: "Formular nicht geladen?",
         fallback_open: "Formular in neuem Tab öffnen →",
         email_label: "Oder direkt per E-Mail:",
-        terms_link: "Nutzungsbedingungen"
+        terms_link: "Nutzungsbedingungen",
+        redirect_tpl: "Nachricht gesendet! Weiterleitung in {s} s…",
+        redirect_now: "Jetzt öffnen →"
       },
       fr: {
         back_home: "← VREEL Studio",
@@ -272,7 +304,9 @@
         fallback_label: "Le formulaire ne se charge pas ?",
         fallback_open: "Ouvrir le formulaire dans un nouvel onglet →",
         email_label: "Ou écrivez-nous directement :",
-        terms_link: "Conditions d'utilisation"
+        terms_link: "Conditions d'utilisation",
+        redirect_tpl: "Message envoyé ! Redirection dans {s} s…",
+        redirect_now: "Aller maintenant →"
       },
       pl: {
         back_home: "← VREEL Studio",
@@ -284,7 +318,9 @@
         fallback_label: "Formularz się nie załadował?",
         fallback_open: "Otwórz formularz w nowej karcie →",
         email_label: "Lub napisz bezpośrednio:",
-        terms_link: "Regulamin"
+        terms_link: "Regulamin",
+        redirect_tpl: "Wiadomość wysłana! Przekierowanie za {s} s…",
+        redirect_now: "Przejdź teraz →"
       },
       ru: {
         back_home: "← VREEL Studio",
@@ -296,7 +332,9 @@
         fallback_label: "Форма не загрузилась?",
         fallback_open: "Открыть форму в новой вкладке →",
         email_label: "Или напишите на почту:",
-        terms_link: "Условия использования"
+        terms_link: "Условия использования",
+        redirect_tpl: "Сообщение отправлено! Возвращаемся через {s} с…",
+        redirect_now: "Перейти сейчас →"
       }
     };
 
@@ -320,16 +358,46 @@
     }
 
     let currentLang = "en";
+    let redirectStarted = false;
+
+    function getReturnUrl(lang) {
+      if (isLinkSnap) {
+        return lang === "en" ? "/linksnap.html" : "/" + lang + "/linksnap.html";
+      }
+      return lang === "en" ? "/" : "/" + lang + "/";
+    }
 
     function updateNavLinks(lang) {
+      const targetUrl = getReturnUrl(lang);
       const backLink = document.getElementById("back-link");
-      if (isLinkSnap) {
-        backLink.href = lang === "en" ? "/linksnap.html" : "/" + lang + "/linksnap.html";
-        backLink.textContent = I18N[lang].back_linksnap;
-      } else {
-        backLink.href = lang === "en" ? "/" : "/" + lang + "/";
-        backLink.textContent = I18N[lang].back_home;
-      }
+      backLink.href = targetUrl;
+      backLink.textContent = isLinkSnap ? I18N[lang].back_linksnap : I18N[lang].back_home;
+      document.getElementById("submit-now-link").href = targetUrl;
+    }
+
+    function handleFormSubmitted() {
+      if (redirectStarted) return;
+      redirectStarted = true;
+      const banner = document.getElementById("submit-banner");
+      const countdownEl = document.getElementById("submit-countdown");
+      const nowLink = document.getElementById("submit-now-link");
+      let remaining = 3;
+      const render = () => {
+        const tpl = I18N[currentLang].redirect_tpl;
+        countdownEl.textContent = tpl.replace("{s}", String(remaining));
+        nowLink.href = getReturnUrl(currentLang);
+      };
+      render();
+      banner.classList.add("visible");
+      const timer = setInterval(() => {
+        remaining -= 1;
+        if (remaining <= 0) {
+          clearInterval(timer);
+          window.location.href = getReturnUrl(currentLang);
+        } else {
+          render();
+        }
+      }, 1000);
     }
 
     function setLang(lang) {
@@ -398,6 +466,9 @@
         const data = typeof event.data === "string" ? JSON.parse(event.data) : event.data;
         if (data && data.event === "Tally.FormHeight" && Number(data.payload?.height) > 0) {
           iframe.style.height = Math.ceil(Number(data.payload.height)) + "px";
+        }
+        if (data && data.event === "Tally.FormSubmitted") {
+          handleFormSubmitted();
         }
       } catch (_) {}
     });
