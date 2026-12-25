@@ -340,7 +340,9 @@
     };
 
     const incomingParams = new URLSearchParams(window.location.search);
-    const isLinkSnap = (incomingParams.get("app") || "").toLowerCase() === "linksnap-pdf";
+    const appParam = (incomingParams.get("app") || "").toLowerCase();
+    const isLinkSnap = appParam === "linksnap-pdf";
+    const isTranscriber = appParam === "transcriber" || appParam === "vreel-transcriber";
     const isUninstall = (incomingParams.get("reason") || "").toLowerCase() === "uninstall";
 
     if (isLinkSnap) {
@@ -349,6 +351,20 @@
       icon.alt = "LinkSnap PDF";
       document.getElementById("privacy-link").href = "/privacy-linksnap.html";
       document.getElementById("meta-privacy-link").href = "/privacy-linksnap.html";
+    } else if (isTranscriber) {
+      const rootStyle = document.documentElement.style;
+      rootStyle.setProperty("--accent", "#66A3E6");
+      rootStyle.setProperty("--accent-hover", "#7CB2ED");
+      rootStyle.setProperty("--accent-text", "#0F1824");
+      rootStyle.setProperty("--accent-soft", "rgba(102, 163, 230, 0.12)");
+      rootStyle.setProperty("--accent-border", "rgba(102, 163, 230, 0.35)");
+      document.body.style.background =
+        "radial-gradient(900px 420px at 50% -120px, rgba(102, 163, 230, 0.10), transparent 65%), var(--bg)";
+      const icon = document.getElementById("app-icon");
+      icon.src = "/transcriber-logo.png";
+      icon.alt = "VREEL Transcriber";
+      document.getElementById("privacy-link").href = "/privacy-transcriber.html";
+      document.getElementById("meta-privacy-link").href = "/privacy-transcriber.html";
     } else {
       document.getElementById("privacy-link").href = "/privacy.html";
       document.getElementById("meta-privacy-link").href = "/privacy.html";

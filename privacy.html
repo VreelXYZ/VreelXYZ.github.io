@@ -23,6 +23,7 @@
       --accent-hover: #70C7A6;
       --accent-text: #0F1E18;
       --coral: #E08A5A;
+      --blue: #66A3E6;
     }
     * { box-sizing: border-box; }
     body {
@@ -147,6 +148,12 @@
       background: var(--coral);
       flex-shrink: 0;
     }
+    .app-pill.blue:hover {
+      border-color: var(--blue);
+    }
+    .app-pill.blue .dot {
+      background: var(--blue);
+    }
     h2 {
       margin: 24px 0 8px;
       font-size: 17px;
@@ -196,6 +203,10 @@
             <span class="dot" aria-hidden="true"></span>
             <span data-i18n="pill_linksnap">LinkSnap PDF (Browser Extension) →</span>
           </a>
+          <a href="/privacy-transcriber.html" class="app-pill blue">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-i18n="pill_transcriber">VREEL Transcriber (Windows Desktop) →</span>
+          </a>
         </div>
       </div>
 
@@ -229,6 +240,7 @@
         updated: "Last updated: December 25, 2026",
         apps_title: "App-Specific Privacy Policies",
         pill_linksnap: "LinkSnap PDF (Browser Extension) →",
+        pill_transcriber: "VREEL Transcriber (Windows Desktop) →",
         h1: "1. Local File Processing (Desktop Apps)",
         p1: "VREEL Studio desktop applications (including VREEL Compressor) process your video and audio files strictly locally on your computer. Media files are never uploaded to external servers or shared with third parties.",
         h2: "2. Data Stored Locally",
@@ -248,6 +260,7 @@
         updated: "Zuletzt aktualisiert: 25. Dezember 2026",
         apps_title: "Produktspezifische Richtlinien",
         pill_linksnap: "LinkSnap PDF (Browser-Erweiterung) →",
+        pill_transcriber: "VREEL Transcriber (Windows-Desktop) →",
         h1: "1. Lokale Dateiverarbeitung (Desktop-Apps)",
         p1: "Desktop-Anwendungen von VREEL Studio (einschließlich VREEL Compressor) verarbeiten Ihre Video- und Audiodateien ausschließlich lokal auf Ihrem Computer. Mediendateien werden niemals auf externe Server hochgeladen oder an Dritte weitergegeben.",
         h2: "2. Lokal gespeicherte Daten",
@@ -267,6 +280,7 @@
         updated: "Dernière mise à jour : 25 décembre 2026",
         apps_title: "Politiques spécifiques par produit",
         pill_linksnap: "LinkSnap PDF (extension navigateur) →",
+        pill_transcriber: "VREEL Transcriber (application Windows) →",
         h1: "1. Traitement local des fichiers (apps bureau)",
         p1: "Les applications bureau VREEL Studio (y compris VREEL Compressor) traitent vos fichiers vidéo et audio strictement en local sur votre ordinateur. Aucun fichier média n'est téléversé vers des serveurs externes ni partagé avec des tiers.",
         h2: "2. Données stockées localement",
@@ -286,6 +300,7 @@
         updated: "Ostatnia aktualizacja: 25 grudnia 2026",
         apps_title: "Osobne polityki produktów",
         pill_linksnap: "LinkSnap PDF (rozszerzenie do przeglądarki) →",
+        pill_transcriber: "VREEL Transcriber (aplikacja Windows) →",
         h1: "1. Lokalne przetwarzanie plików (aplikacje desktopowe)",
         p1: "Aplikacje desktopowe VREEL Studio (w tym VREEL Compressor) przetwarzają Twoje pliki wideo i audio wyłącznie lokalnie na Twoim komputerze. Pliki multimedialne nie są wysyłane na zewnętrzne serwery ani udostępniane podmiotom trzecim.",
         h2: "2. Jakie dane są przechowywane lokalnie",
@@ -305,6 +320,7 @@
         updated: "Последнее обновление: 25 декабря 2026",
         apps_title: "Отдельные политики продуктов",
         pill_linksnap: "LinkSnap PDF (расширение для браузера) →",
+        pill_transcriber: "VREEL Transcriber (приложение Windows) →",
         h1: "1. Локальная обработка файлов (настольные приложения)",
         p1: "Настольные приложения VREEL Studio (включая VREEL Compressor) обрабатывают ваши видео- и аудиофайлы исключительно локально на вашем компьютере. Медиафайлы не загружаются на внешние серверы и не передаются третьим лицам.",
         h2: "2. Какие данные хранятся",
