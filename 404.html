@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Redirecting — VREEL Studio</title>
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#16191D" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <script>
+    (function () {
+      if (/[?&]stay=1(?:&|$)/.test(window.location.search)) return;
+      var p = window.location.pathname || "/";
+      var m = p.match(/^\/(de|fr|pl|ru)(\/|$)/i);
+      var target = m ? "/" + m[1].toLowerCase() + "/" : "/";
+      window.location.replace(target);
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://vreel.xyz/" /></noscript>
+  <style>
+    :root {
+      --bg: #16191D;
+      --surface: #1F242B;
+      --surface-deep: #121519;
+      --btn: #282E37;
+      --btn-hover: #323A46;
+      --border: #2E3540;
+      --border-subtle: #262C35;
+      --text: #E8ECEF;
+      --muted: #9AA4B2;
+      --accent: #5FB896;
+      --accent-hover: #70C7A6;
+      --accent-text: #0F1E18;
+      --accent-soft: #1E332D;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background:
+        radial-gradient(820px 380px at 50% -100px, rgba(95, 184, 150, 0.11), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 520px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .logo {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      display: block;
+      margin: 0 auto 18px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(95, 184, 150, 0.38);
+      color: var(--accent-hover);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 24px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .btn-primary:hover { background: var(--accent-hover); }
+
+    .btn-secondary {
+      background: var(--btn);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 14px;
+    }
+
+    .btn-secondary:hover { background: var(--btn-hover); }
+
+    @media (max-width: 480px) {
+      .card { padding: 28px 20px; }
+      h1 { font-size: 21px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img src="/studio-logo.png" alt="VREEL Studio logo" width="64" height="64" class="logo" />
+    <span class="badge">404</span>
+    <h1>Page not found — redirecting to VREEL Studio</h1>
+    <p>This old link is no longer available. If you are not redirected automatically, pick a page below.</p>
+    <div class="actions">
+      <a href="/" class="btn btn-primary" id="home-link">Go to VREEL Studio Home</a>
+      <div class="row">
+        <a href="/compressor.html" class="btn btn-secondary">Video Compressor</a>
+        <a href="/linksnap.html" class="btn btn-secondary">LinkSnap PDF</a>
+        <a href="/custom-dev.html" class="btn btn-secondary">Custom Dev</a>
+      </div>
+    </div>
+  </main>
+  <script>
+    (function () {
+      var m = (window.location.pathname || "/").match(/^\/(de|fr|pl|ru)(\/|$)/i);
+      if (m) {
+        var link = document.getElementById("home-link");
+        if (link) link.href = "/" + m[1].toLowerCase() + "/";
+      }
+    })();
+  </script>
+</body>
+</html>
