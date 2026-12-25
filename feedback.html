@@ -12,6 +12,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <style>
     :root {
+      color-scheme: dark;
       --bg: #16191D;
       --surface: #1F242B;
       --surface-deep: #121519;
@@ -151,7 +152,7 @@
     #tally-frame {
       display: block;
       width: 100%;
-      min-height: 520px;
+      min-height: 240px;
       border: 0;
     }
     .meta-note {
@@ -210,7 +211,7 @@
       </div>
 
       <div class="form-shell">
-        <iframe id="tally-frame" loading="lazy" width="100%" height="560" frameborder="0" marginheight="0" marginwidth="0" title="VREEL Studio — Feedback &amp; Bug Report"></iframe>
+        <iframe id="tally-frame" width="100%" height="860" frameborder="0" marginheight="0" marginwidth="0" title="VREEL Studio — Feedback &amp; Bug Report"></iframe>
       </div>
 
       <div class="meta-note">
@@ -387,14 +388,40 @@
     const directUrl = "https://tally.so/r/" + TALLY_ID + (forwarded.toString() ? "?" + forwarded.toString() : "");
 
     const iframe = document.getElementById("tally-frame");
+    // Only set data-tally-src (NOT src) so Tally embed.js attaches dynamicHeight handling
     iframe.dataset.tallySrc = embedUrl;
-    iframe.src = embedUrl;
     document.getElementById("tally-direct-link").href = directUrl;
+
+    window.addEventListener("message", function (event) {
+      if (event.origin !== "https://tally.so") return;
+      try {
+        const data = typeof event.data === "string" ? JSON.parse(event.data) : event.data;
+        if (data && data.event === "Tally.FormHeight" && Number(data.payload?.height) > 0) {
+          iframe.style.height = Math.ceil(Number(data.payload.height)) + "px";
+        }
+      } catch (_) {}
+    });
+
+    const loadFallback = function () {
+      if (!iframe.getAttribute("src")) {
+        iframe.height = "960";
+        iframe.src = embedUrl;
+      }
+    };
 
     const tallyScript = document.createElement("script");
     tallyScript.src = "https://tally.so/widgets/embed.js";
     tallyScript.async = true;
+    tallyScript.onload = function () {
+      if (typeof Tally !== "undefined" && typeof Tally.loadEmbeds === "function") {
+        Tally.loadEmbeds();
+      } else {
+        loadFallback();
+      }
+    };
+    tallyScript.onerror = loadFallback;
     document.body.appendChild(tallyScript);
+    setTimeout(loadFallback, 3000);
   </script>
 </body>
 </html>
