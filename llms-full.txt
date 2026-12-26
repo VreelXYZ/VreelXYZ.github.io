@@ -1,6 +1,6 @@
 # VREEL Studio — Full Technical Reference for AI & Search Systems
 
-> Last updated: 2026-12-24
+> Last updated: 2026-12-26
 > Official site: https://vreel.xyz/
 > Concise index: https://vreel.xyz/llms.txt
 
@@ -39,7 +39,7 @@
 - **Microsoft Store URL:** https://apps.microsoft.com/detail/9P9SKXLPL5RM
 - **Store ID:** `9P9SKXLPL5RM`
 - **Winget Install Command:** `winget install 9P9SKXLPL5RM`
-- **Current Version:** `1.4.3` (MSIX package `1.4.3.0`)
+- **Current Version:** `1.4.4` (MSIX package `1.4.4.0`)
 - **Platform:** Windows 10 and Windows 11 (x64)
 - **Category:** MultimediaApplication / Offline Video Compressor & Multi-Zone Blur Editor
 - **Primary Accent Color:** Sage Green (`#5FB896` Dark / `#43A37F` Light)

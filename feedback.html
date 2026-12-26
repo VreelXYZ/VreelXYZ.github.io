@@ -270,6 +270,7 @@
       en: {
         back_home: "← VREEL Studio",
         back_linksnap: "← LinkSnap PDF",
+        back_compressor: "← VREEL Video Compressor",
         nav_privacy: "Privacy Policy",
         title: "Feedback & Bug Report",
         subtitle: "Ideas, complaints, Pro license help, or bug reports — we read every message directly.",
@@ -284,6 +285,7 @@
       de: {
         back_home: "← VREEL Studio",
         back_linksnap: "← LinkSnap PDF",
+        back_compressor: "← VREEL Video Compressor",
         nav_privacy: "Datenschutz",
         title: "Feedback & Fehler melden",
         subtitle: "Ideen, Beschwerden, Hilfe zur Pro-Lizenz oder Fehlerberichte — wir lesen jede Nachricht direkt.",
@@ -298,6 +300,7 @@
       fr: {
         back_home: "← VREEL Studio",
         back_linksnap: "← LinkSnap PDF",
+        back_compressor: "← VREEL Video Compressor",
         nav_privacy: "Confidentialité",
         title: "Avis & signaler un bug",
         subtitle: "Idées, réclamations, aide pour la licence Pro ou bugs — nous lisons chaque message directement.",
@@ -312,6 +315,7 @@
       pl: {
         back_home: "← VREEL Studio",
         back_linksnap: "← LinkSnap PDF",
+        back_compressor: "← VREEL Video Compressor",
         nav_privacy: "Prywatność",
         title: "Opinie i zgłoszenie błędu",
         subtitle: "Pomysły, uwagi, pomoc z licencją Pro lub błędy — każdą wiadomość czytamy osobiście.",
@@ -326,6 +330,7 @@
       ru: {
         back_home: "← VREEL Studio",
         back_linksnap: "← LinkSnap PDF",
+        back_compressor: "← VREEL Video Compressor",
         nav_privacy: "Политика",
         title: "Обратная связь и отчёт об ошибке",
         subtitle: "Идеи, жалобы, вопросы по Pro-лицензии и баг-репорты — читаем каждое сообщение напрямую.",
@@ -343,6 +348,7 @@
     const appParam = (incomingParams.get("app") || "").toLowerCase();
     const isLinkSnap = appParam === "linksnap-pdf";
     const isTranscriber = appParam === "transcriber" || appParam === "vreel-transcriber";
+    const isCompressor = appParam === "compressor" || appParam === "vreel-compressor";
     const isUninstall = (incomingParams.get("reason") || "").toLowerCase() === "uninstall";
 
     if (isLinkSnap) {
@@ -365,6 +371,20 @@
       icon.alt = "VREEL Transcriber";
       document.getElementById("privacy-link").href = "/privacy-transcriber.html";
       document.getElementById("meta-privacy-link").href = "/privacy-transcriber.html";
+    } else if (isCompressor) {
+      const rootStyle = document.documentElement.style;
+      rootStyle.setProperty("--accent", "#5FB896");
+      rootStyle.setProperty("--accent-hover", "#70C7A6");
+      rootStyle.setProperty("--accent-text", "#0F1E18");
+      rootStyle.setProperty("--accent-soft", "rgba(95, 184, 150, 0.14)");
+      rootStyle.setProperty("--accent-border", "rgba(95, 184, 150, 0.35)");
+      document.body.style.background =
+        "radial-gradient(900px 420px at 50% -120px, rgba(95, 184, 150, 0.10), transparent 65%), var(--bg)";
+      const icon = document.getElementById("app-icon");
+      icon.src = "/logo.png";
+      icon.alt = "VREEL Video Compressor";
+      document.getElementById("privacy-link").href = "/privacy.html";
+      document.getElementById("meta-privacy-link").href = "/privacy.html";
     } else {
       document.getElementById("privacy-link").href = "/privacy.html";
       document.getElementById("meta-privacy-link").href = "/privacy.html";
@@ -381,6 +401,9 @@
       if (isLinkSnap) {
         return lang === "en" ? "/linksnap.html" : "/" + lang + "/linksnap.html";
       }
+      if (isCompressor) {
+        return lang === "en" ? "/compressor.html" : "/" + lang + "/compressor.html";
+      }
       return lang === "en" ? "/" : "/" + lang + "/";
     }
 
@@ -388,7 +411,9 @@
       const targetUrl = getReturnUrl(lang);
       const backLink = document.getElementById("back-link");
       backLink.href = targetUrl;
-      backLink.textContent = isLinkSnap ? I18N[lang].back_linksnap : I18N[lang].back_home;
+      backLink.textContent = isLinkSnap
+        ? I18N[lang].back_linksnap
+        : (isCompressor ? I18N[lang].back_compressor : I18N[lang].back_home);
       document.getElementById("submit-now-link").href = targetUrl;
     }
 
