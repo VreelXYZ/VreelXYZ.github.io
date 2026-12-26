@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — VREEL Transcriber | VREEL Studio</title>
-  <meta name="description" content="Privacy Policy for the VREEL Transcriber Windows desktop application. 100% local speech-to-text processing, optional on-demand model downloads, zero telemetry, zero ads." />
+  <meta name="description" content="Privacy Policy for the VREEL Transcriber Windows desktop application. 100% local speech-to-text processing, optional on-demand model downloads, anonymous EU crash reports &amp; voluntary feedback via Sentry, zero ads." />
   <link rel="canonical" href="https://vreel.xyz/privacy-transcriber.html" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
@@ -209,11 +209,11 @@
         <img src="/transcriber-logo.png" alt="VREEL Transcriber" width="48" height="48" class="app-icon" />
         <div>
           <h1 data-i18n="title">VREEL Transcriber — Privacy Policy</h1>
-          <p class="updated" data-i18n="updated">Last updated: December 25, 2026</p>
+          <p class="updated" data-i18n="updated">Last updated: December 26, 2026</p>
         </div>
       </div>
 
-      <div class="summary-pill" data-i18n="badge">100% Local Processing · Zero Telemetry · Zero Ads</div>
+      <div class="summary-pill" data-i18n="badge">100% Local Processing · Anonymous EU Crash Reports · Zero Ads</div>
 
       <h2 data-i18n="h1">1. 100% Local Audio &amp; Video Processing</h2>
       <p data-i18n="p1">VREEL Transcriber (Windows desktop application) converts audio and video to text strictly locally on your computer using bundled FFmpeg, Silero VAD, and local ONNX speech recognition models (GPU or CPU). Your media files, extracted audio tracks, filenames, and generated transcripts are never uploaded to VREEL Studio servers or any third-party cloud service.</p>
@@ -227,19 +227,19 @@
 
       <h2 data-i18n="h3">3. Local Data &amp; Temporary Files</h2>
       <ul>
-        <li data-i18n="l1">App settings (interface language, Dark/Light theme, selected audio/video language) are stored locally in <code>%LOCALAPPDATA%\VREELTranscriber\settings.json</code>.</li>
+        <li data-i18n="l1">App settings (interface language, Dark/Light theme, selected audio/video language, and rating prompt state) are stored locally in <code>%LOCALAPPDATA%\VREELTranscriber\settings.json</code>.</li>
         <li data-i18n="l2">Temporary 16 kHz mono WAV audio files created by FFmpeg during transcription are automatically deleted as soon as each file finishes or when processing is stopped.</li>
-        <li data-i18n="l3">If an unexpected crash occurs, a local diagnostic file (<code>crash_log.txt</code>) is saved only on your device and is never sent automatically.</li>
+        <li data-i18n="l3">If an unexpected crash occurs, a local diagnostic log (<code>crash_log.txt</code>) is saved on your device and an anonymized crash report (with local file paths stripped) may be sent to Sentry (EU).</li>
       </ul>
 
-      <h2 data-i18n="h4">4. Zero Telemetry, Analytics, or Ads</h2>
-      <p data-i18n="p4">VREEL Transcriber contains no analytics SDKs, no background crash-reporting services, no trackers, no advertising networks, and no user accounts. The vreel.xyz website uses privacy-friendly, cookieless analytics (Umami) solely to count anonymous page views without cookies or personal data.</p>
+      <h2 data-i18n="h4">4. Anonymous Crash Reports, In-App Feedback &amp; Zero Ads</h2>
+      <p data-i18n="p4">To fix bugs and improve stability, VREEL Transcriber sends anonymous crash reports, basic non-personal rating events, and any problem descriptions you voluntarily submit via the in-app rating window (1–3★) to Sentry (servers located in the EU, Germany). Local Windows file paths are automatically scrubbed before sending; no audio, video, transcripts, filenames, or personal data are ever collected. The app contains no advertising networks, trackers, or user accounts. The vreel.xyz website uses privacy-friendly, cookieless analytics (Umami) solely to count anonymous page views without cookies or personal data.</p>
 
       <h2 data-i18n="h5">5. Open-Source Components &amp; Licenses</h2>
       <p data-i18n="p5">VREEL Transcriber relies on open-source components governed by their respective licenses: OpenAI Whisper (MIT), SaluteDevices GigaAM (MIT), onnx-asr (MIT), Silero VAD (MIT), Microsoft ONNX Runtime (MIT), NVIDIA NeMo Parakeet TDT 0.6B v3 (CC-BY-4.0), and bundled FFmpeg (GPLv3). Full license notices are distributed alongside the application in <code>THIRD_PARTY_LICENSES.txt</code> and <code>FFMPEG_LICENSE.txt</code>.</p>
 
       <h2 data-i18n="h6">6. Personal Information &amp; Support</h2>
-      <p data-i18n="p6">We do not collect, sell, or share your personal information. Only when you voluntarily open our feedback form (hosted via Tally on vreel.xyz/feedback.html) or contact us by email, the details and optional attachments you choose to send are used solely to respond and improve the app.</p>
+      <p data-i18n="p6">We do not collect, sell, or share your personal information. Only when you voluntarily send a message via the in-app rating feedback box, open our feedback form (hosted via Tally on vreel.xyz/feedback.html), or contact us by email, the details and optional attachments you choose to send are used solely to respond and improve the app.</p>
 
       <h2 data-i18n="h7">7. Data Controller &amp; Contact</h2>
       <p data-i18n="controller">Data Controller (Developer): Vasyl Kolomiiets (VaKo / VREEL Studio), Poland • NIP: 8943265294 • REGON: 542312040.</p>
@@ -259,8 +259,8 @@
         back: "← VREEL Studio",
         nav_studio_privacy: "VREEL Privacy",
         title: "VREEL Transcriber — Privacy Policy",
-        updated: "Last updated: December 25, 2026",
-        badge: "100% Local Processing · Zero Telemetry · Zero Ads",
+        updated: "Last updated: December 26, 2026",
+        badge: "100% Local Processing · Anonymous EU Crash Reports · Zero Ads",
         h1: "1. 100% Local Audio & Video Processing",
         p1: "VREEL Transcriber (Windows desktop application) converts audio and video to text strictly locally on your computer using bundled FFmpeg, Silero VAD, and local ONNX speech recognition models (GPU or CPU). Your media files, extracted audio tracks, filenames, and generated transcripts are never uploaded to VREEL Studio servers or any third-party cloud service.",
         h2: "2. Optional On-Demand Model Downloads (Hugging Face Hub)",
@@ -268,15 +268,15 @@
         l_models: "%LOCALAPPDATA%\\VREELTranscriber\\models\\ — downloaded model weights stay locally on your device.",
         l_hf: "No audio, transcripts, filenames, or personal data are sent in model download requests. Hugging Face telemetry is disabled by default (HF_HUB_DISABLE_TELEMETRY=1).",
         h3: "3. Local Data & Temporary Files",
-        l1: "App settings (interface language, Dark/Light theme, selected audio/video language) are stored locally in %LOCALAPPDATA%\\VREELTranscriber\\settings.json.",
+        l1: "App settings (interface language, Dark/Light theme, selected audio/video language, and rating prompt state) are stored locally in %LOCALAPPDATA%\\VREELTranscriber\\settings.json.",
         l2: "Temporary 16 kHz mono WAV audio files created by FFmpeg during transcription are automatically deleted as soon as each file finishes or when processing is stopped.",
-        l3: "If an unexpected crash occurs, a local diagnostic file (crash_log.txt) is saved only on your device and is never sent automatically.",
-        h4: "4. Zero Telemetry, Analytics, or Ads",
-        p4: "VREEL Transcriber contains no analytics SDKs, no background crash-reporting services, no trackers, no advertising networks, and no user accounts. The vreel.xyz website uses privacy-friendly, cookieless analytics (Umami) solely to count anonymous page views without cookies or personal data.",
+        l3: "If an unexpected crash occurs, a local diagnostic log (crash_log.txt) is saved on your device and an anonymized crash report (with local file paths stripped) may be sent to Sentry (EU).",
+        h4: "4. Anonymous Crash Reports, In-App Feedback & Zero Ads",
+        p4: "To fix bugs and improve stability, VREEL Transcriber sends anonymous crash reports, basic non-personal rating events, and any problem descriptions you voluntarily submit via the in-app rating window (1–3★) to Sentry (servers located in the EU, Germany). Local Windows file paths are automatically scrubbed before sending; no audio, video, transcripts, filenames, or personal data are ever collected. The app contains no advertising networks, trackers, or user accounts. The vreel.xyz website uses privacy-friendly, cookieless analytics (Umami) solely to count anonymous page views without cookies or personal data.",
         h5: "5. Open-Source Components & Licenses",
         p5: "VREEL Transcriber relies on open-source components governed by their respective licenses: OpenAI Whisper (MIT), SaluteDevices GigaAM (MIT), onnx-asr (MIT), Silero VAD (MIT), Microsoft ONNX Runtime (MIT), NVIDIA NeMo Parakeet TDT 0.6B v3 (CC-BY-4.0), and bundled FFmpeg (GPLv3). Full license notices are distributed alongside the application in THIRD_PARTY_LICENSES.txt and FFMPEG_LICENSE.txt.",
         h6: "6. Personal Information & Support",
-        p6: "We do not collect, sell, or share your personal information. Only when you voluntarily open our feedback form (hosted via Tally on vreel.xyz/feedback.html) or contact us by email, the details and optional attachments you choose to send are used solely to respond and improve the app.",
+        p6: "We do not collect, sell, or share your personal information. Only when you voluntarily send a message via the in-app rating feedback box, open our feedback form (hosted via Tally on vreel.xyz/feedback.html), or contact us by email, the details and optional attachments you choose to send are used solely to respond and improve the app.",
         h7: "7. Data Controller & Contact",
         controller: "Data Controller (Developer): Vasyl Kolomiiets (VaKo / VREEL Studio), Poland • NIP: 8943265294 • REGON: 542312040.",
         contact_label: "For privacy or support inquiries, please email:",
@@ -288,8 +288,8 @@
         back: "← VREEL Studio",
         nav_studio_privacy: "VREEL Datenschutz",
         title: "VREEL Transcriber — Datenschutzerklärung",
-        updated: "Zuletzt aktualisiert: 25. Dezember 2026",
-        badge: "100 % lokale Verarbeitung · 0 Telemetrie · 0 Werbung",
+        updated: "Zuletzt aktualisiert: 26. Dezember 2026",
+        badge: "100 % lokale Verarbeitung · Anonyme EU-Absturzberichte · 0 Werbung",
         h1: "1. 100 % lokale Audio- & Videoverarbeitung",
         p1: "VREEL Transcriber (Windows-Desktop-App) wandelt Audio und Video ausschließlich lokal auf Ihrem Computer mittels integriertem FFmpeg, Silero VAD und lokalen ONNX-Sprachmodellen (GPU oder CPU) in Text um. Ihre Mediendateien, extrahierten Tonspuren, Dateinamen und Transkripte werden niemals auf Server von VREEL Studio oder Drittanbietern hochgeladen.",
         h2: "2. Optionale Modell-Downloads bei Bedarf (Hugging Face Hub)",
@@ -297,15 +297,15 @@
         l_models: "%LOCALAPPDATA%\\VREELTranscriber\\models\\ — heruntergeladene Modelldateien bleiben lokal auf Ihrem Gerät.",
         l_hf: "Bei Modell-Downloads werden weder Audiodaten noch Transkripte, Dateinamen oder personenbezogene Daten übermittelt. Die Hugging-Face-Telemetrie ist standardmäßig deaktiviert (HF_HUB_DISABLE_TELEMETRY=1).",
         h3: "3. Lokale Daten & temporäre Dateien",
-        l1: "Einstellungen (Sprache, Dark/Light-Design, gewählte Audio-/Videosprache) werden lokal in %LOCALAPPDATA%\\VREELTranscriber\\settings.json gespeichert.",
+        l1: "Einstellungen (Sprache, Dark/Light-Design, gewählte Audio-/Videosprache sowie Status des Bewertungsfensters) werden lokal in %LOCALAPPDATA%\\VREELTranscriber\\settings.json gespeichert.",
         l2: "Temporäre 16-kHz-Mono-WAV-Dateien von FFmpeg werden unmittelbar nach Abschluss jeder Datei oder beim Abbrechen automatisch gelöscht.",
-        l3: "Bei einem unerwarteten Absturz wird eine lokale Diagnosedatei (crash_log.txt) nur auf Ihrem Gerät gespeichert und niemals automatisch versendet.",
-        h4: "4. Keine Telemetrie, Analyse oder Werbung",
-        p4: "VREEL Transcriber enthält keine Analyse-SDKs, keine automatischen Absturzberichte, keine Tracker, keine Werbenetzwerke und keine Benutzerkonten. Die Website vreel.xyz nutzt datenschutzfreundliche, cookie-freie Analytik (Umami) ausschließlich für anonyme Seitenaufrufe ohne Cookies oder personenbezogene Daten.",
+        l3: "Bei einem unerwarteten Absturz wird eine lokale Diagnosedatei (crash_log.txt) auf Ihrem Gerät gespeichert und ein anonymisierter Absturzbericht (ohne lokale Dateipfade) kann an Sentry (EU) gesendet werden.",
+        h4: "4. Anonyme Absturzberichte, In-App-Feedback & keine Werbung",
+        p4: "Zur Fehlerbehebung und Stabilitätsverbesserung sendet VREEL Transcriber anonyme Absturzberichte, einfache nicht-personenbezogene Bewertungsereignisse sowie freiwillige Problembeschreibungen aus dem In-App-Bewertungsfenster (1–3★) an Sentry (Server in der EU, Deutschland). Lokale Windows-Dateipfade werden vor dem Versand automatisch entfernt; Audio, Video, Transkripte, Dateinamen oder personenbezogene Daten werden niemals erfasst. Die App enthält keine Werbenetzwerke, Tracker oder Benutzerkonten. Die Website vreel.xyz nutzt datenschutzfreundliche, cookie-freie Analytik (Umami) ausschließlich für anonyme Seitenaufrufe ohne Cookies oder personenbezogene Daten.",
         h5: "5. Open-Source-Komponenten & Lizenzen",
         p5: "VREEL Transcriber nutzt Open-Source-Komponenten unter ihren jeweiligen Lizenzen: OpenAI Whisper (MIT), SaluteDevices GigaAM (MIT), onnx-asr (MIT), Silero VAD (MIT), Microsoft ONNX Runtime (MIT), NVIDIA NeMo Parakeet TDT 0.6B v3 (CC-BY-4.0) und integriertes FFmpeg (GPLv3). Vollständige Lizenztexte liegen der App als THIRD_PARTY_LICENSES.txt und FFMPEG_LICENSE.txt bei.",
         h6: "6. Personenbezogene Daten & Support",
-        p6: "Wir erheben, verkaufen oder teilen keine personenbezogenen Daten. Nur wenn Sie freiwillig unser Feedback-Formular (über Tally auf vreel.xyz/feedback.html) öffnen oder uns per E-Mail schreiben, werden Ihre Angaben ausschließlich zur Beantwortung und Verbesserung der App genutzt.",
+        p6: "Wir erheben, verkaufen oder teilen keine personenbezogenen Daten. Nur wenn Sie freiwillig eine Nachricht über das In-App-Bewertungsfenster senden, unser Feedback-Formular (über Tally auf vreel.xyz/feedback.html) öffnen oder uns per E-Mail schreiben, werden Ihre Angaben ausschließlich zur Beantwortung und Verbesserung der App genutzt.",
         h7: "7. Verantwortlicher & Kontakt",
         controller: "Verantwortlicher (Entwickler): Vasyl Kolomiiets (VaKo / VREEL Studio), Polen • NIP: 8943265294 • REGON: 542312040.",
         contact_label: "Bei Fragen zu Datenschutz oder Support schreiben Sie an:",
@@ -317,8 +317,8 @@
         back: "← VREEL Studio",
         nav_studio_privacy: "Confidentialité VREEL",
         title: "VREEL Transcriber — Politique de confidentialité",
-        updated: "Dernière mise à jour : 25 décembre 2026",
-        badge: "Traitement 100 % local · 0 télémétrie · 0 pub",
+        updated: "Dernière mise à jour : 26 décembre 2026",
+        badge: "Traitement 100 % local · Rapports d'erreurs anonymes (UE) · 0 pub",
         h1: "1. Traitement audio et vidéo 100 % local",
         p1: "VREEL Transcriber (application Windows) convertit vos fichiers audio et vidéo en texte strictement en local sur votre ordinateur grâce à FFmpeg intégré, Silero VAD et des modèles ONNX locaux (GPU ou CPU). Vos médias, pistes audio, noms de fichiers et transcriptions ne sont jamais envoyés vers les serveurs de VREEL Studio ni vers aucun cloud tiers.",
         h2: "2. Téléchargement optionnel de modèles (Hugging Face Hub)",
@@ -326,15 +326,15 @@
         l_models: "%LOCALAPPDATA%\\VREELTranscriber\\models\\ — les modèles téléchargés restent localement sur votre appareil.",
         l_hf: "Aucun audio, texte, nom de fichier ni donnée personnelle n'est envoyé lors du téléchargement. La télémétrie Hugging Face est désactivée par défaut (HF_HUB_DISABLE_TELEMETRY=1).",
         h3: "3. Données locales et fichiers temporaires",
-        l1: "Les paramètres (langue, thème Dark/Light, langue audio/vidéo choisie) sont enregistrés localement dans %LOCALAPPDATA%\\VREELTranscriber\\settings.json.",
+        l1: "Les paramètres (langue, thème Dark/Light, langue audio/vidéo choisie et état de la fenêtre d'évaluation) sont enregistrés localement dans %LOCALAPPDATA%\\VREELTranscriber\\settings.json.",
         l2: "Les fichiers WAV temporaires (16 kHz mono) créés par FFmpeg sont automatiquement supprimés dès la fin de chaque fichier ou en cas d'arrêt.",
-        l3: "En cas de plantage inattendu, un fichier de diagnostic local (crash_log.txt) est conservé uniquement sur votre ordinateur et n'est jamais transmis automatiquement.",
-        h4: "4. Zéro télémétrie, analyse ou publicité",
-        p4: "VREEL Transcriber ne contient aucun SDK d'analyse, aucun rapport de plantage automatique, aucun traceur, aucune régie publicitaire et aucun compte utilisateur. Le site vreel.xyz utilise une mesure d'audience anonyme et sans cookies (Umami) uniquement pour compter les pages vues sans données personnelles.",
+        l3: "En cas de plantage inattendu, un journal local (crash_log.txt) est enregistré sur votre appareil et un rapport d'erreur anonymisé (sans chemins de fichiers locaux) peut être envoyé à Sentry (UE).",
+        h4: "4. Rapports d'erreurs anonymes, avis intégrés & zéro publicité",
+        p4: "Pour corriger les bugs et améliorer la stabilité, VREEL Transcriber envoie des rapports de plantage anonymes, des événements d'évaluation non personnels et les messages que vous soumettez volontairement via la fenêtre d'évaluation intégrée (1–3★) à Sentry (serveurs dans l'UE, Allemagne). Les chemins de fichiers Windows locaux sont automatiquement supprimés avant l'envoi ; aucun audio, vidéo, transcription, nom de fichier ou donnée personnelle n'est collecté. L'app ne contient aucune régie publicitaire, aucun traceur ni compte utilisateur. Le site vreel.xyz utilise une mesure d'audience anonyme et sans cookies (Umami) uniquement pour compter les pages vues sans données personnelles.",
         h5: "5. Composants open-source et licences",
         p5: "VREEL Transcriber s'appuie sur des composants open-source régis par leurs propres licences : OpenAI Whisper (MIT), SaluteDevices GigaAM (MIT), onnx-asr (MIT), Silero VAD (MIT), Microsoft ONNX Runtime (MIT), NVIDIA NeMo Parakeet TDT 0.6B v3 (CC-BY-4.0) et FFmpeg intégré (GPLv3). Les textes complets sont fournis dans THIRD_PARTY_LICENSES.txt et FFMPEG_LICENSE.txt.",
         h6: "6. Données personnelles et support",
-        p6: "Nous ne collectons, ne vendons ni ne partageons vos données personnelles. Ce n'est que si vous ouvrez volontairement notre formulaire (Tally sur vreel.xyz/feedback.html) ou nous écrivez par e-mail que les informations transmises servent uniquement à vous répondre et améliorer l'application.",
+        p6: "Nous ne collectons, ne vendons ni ne partageons vos données personnelles. Ce n'est que si vous envoyez volontairement un message via la fenêtre d'évaluation intégrée, ouvrez notre formulaire (Tally sur vreel.xyz/feedback.html) ou nous écrivez par e-mail que les informations transmises servent uniquement à vous répondre et améliorer l'application.",
         h7: "7. Responsable des données et contact",
         controller: "Responsable des données (Développeur) : Vasyl Kolomiiets (VaKo / VREEL Studio), Pologne • NIP : 8943265294 • REGON : 542312040.",
         contact_label: "Pour toute question de confidentialité ou de support, écrivez à :",
@@ -346,8 +346,8 @@
         back: "← VREEL Studio",
         nav_studio_privacy: "Prywatność VREEL",
         title: "VREEL Transcriber — Polityka prywatności",
-        updated: "Ostatnia aktualizacja: 25 grudnia 2026",
-        badge: "100% lokalnie · 0 telemetrii · 0 reklam",
+        updated: "Ostatnia aktualizacja: 26 grudnia 2026",
+        badge: "100% lokalnie · Anonimowe raporty błędów (UE) · 0 reklam",
         h1: "1. 100% lokalnego przetwarzania audio i wideo",
         p1: "VREEL Transcriber (aplikacja na Windows) zamienia audio i wideo na tekst wyłącznie lokalnie na Twoim komputerze przy użyciu wbudowanego FFmpeg, Silero VAD oraz lokalnych modeli ONNX (GPU lub CPU). Twoje pliki multimedialne, ścieżki audio, nazwy plików i transkrypcje nigdy nie są wysyłane na serwery VREEL Studio ani do usług chmurowych podmiotów trzecich.",
         h2: "2. Opcjonalne pobieranie modeli na żądanie (Hugging Face Hub)",
@@ -355,15 +355,15 @@
         l_models: "%LOCALAPPDATA%\\VREELTranscriber\\models\\ — pobrane modele pozostają lokalnie na Twoim urządzeniu.",
         l_hf: "Podczas pobierania modeli nie są wysyłane żadne nagrania, transkrypcje, nazwy plików ani dane osobowe. Telemetria Hugging Face jest domyślnie wyłączona (HF_HUB_DISABLE_TELEMETRY=1).",
         h3: "3. Dane lokalne i pliki tymczasowe",
-        l1: "Ustawienia aplikacji (język interfejsu, motyw Dark/Light, wybrany język audio/wideo) są zapisywane lokalnie w %LOCALAPPDATA%\\VREELTranscriber\\settings.json.",
+        l1: "Ustawienia aplikacji (język interfejsu, motyw Dark/Light, wybrany język audio/wideo oraz stan okna oceny) są zapisywane lokalnie w %LOCALAPPDATA%\\VREELTranscriber\\settings.json.",
         l2: "Tymczasowe pliki WAV (16 kHz mono) tworzone przez FFmpeg podczas transkrypcji są automatycznie usuwane po zakończeniu każdego pliku lub zatrzymaniu zadania.",
-        l3: "W razie nieoczekiwanej awarii lokalny plik diagnostyczny (crash_log.txt) zapisywany jest wyłącznie na Twoim urządzeniu i nigdy nie jest wysyłany automatycznie.",
-        h4: "4. Zero telemetrii, analityki i reklam",
-        p4: "VREEL Transcriber nie zawiera narzędzi analitycznych, automatycznego raportowania awarii, trackerów, sieci reklamowych ani kont użytkowników. Strona vreel.xyz korzysta z przyjaznej prywatności analityki bez plików cookie (Umami) wyłącznie do zliczania anonimowych odsłon bez danych osobowych.",
+        l3: "W razie nieoczekiwanej awarii lokalny plik diagnostyczny (crash_log.txt) zapisywany jest na Twoim urządzeniu, a zanonimizowany raport błędu (bez lokalnych ścieżek plików) może zostać wysłany do Sentry (UE).",
+        h4: "4. Anonimowe raporty błędów, opinie w aplikacji i zero reklam",
+        p4: "W celu naprawiania błędów i poprawy stabilności VREEL Transcriber wysyła anonimowe raporty o awariach, podstawowe nieosobowe zdarzenia oceny oraz opisy problemów dobrowolnie przesłane przez okno oceny w aplikacji (1–3★) do usługi Sentry (serwery w UE, Niemcy). Lokalne ścieżki plików Windows są automatycznie usuwane przed wysłaniem; żadne nagrania audio/wideo, transkrypcje, nazwy plików ani dane osobowe nie są zbierane. Aplikacja nie zawiera sieci reklamowych, trackerów ani kont użytkowników. Strona vreel.xyz korzysta z przyjaznej prywatności analityki bez plików cookie (Umami) wyłącznie do zliczania anonimowych odsłon bez danych osobowych.",
         h5: "5. Komponenty open-source i licencje",
         p5: "VREEL Transcriber korzysta z komponentów open-source objętych własnymi licencjami: OpenAI Whisper (MIT), SaluteDevices GigaAM (MIT), onnx-asr (MIT), Silero VAD (MIT), Microsoft ONNX Runtime (MIT), NVIDIA NeMo Parakeet TDT 0.6B v3 (CC-BY-4.0) oraz wbudowanego FFmpeg (GPLv3). Pełne treści licencji są dołączone do aplikacji w plikach THIRD_PARTY_LICENSES.txt i FFMPEG_LICENSE.txt.",
         h6: "6. Dane osobowe i wsparcie",
-        p6: "Nie zbieramy, nie sprzedajemy ani nie udostępniamy Twoich danych osobowych. Tylko gdy dobrowolnie skorzystasz z formularza opinii (Tally na vreel.xyz/feedback.html) lub napiszesz e-mail, przekazane informacje posłużą wyłącznie do odpowiedzi i ulepszania programu.",
+        p6: "Nie zbieramy, nie sprzedajemy ani nie udostępniamy Twoich danych osobowych. Tylko gdy dobrowolnie wyślesz wiadomość przez okno oceny w aplikacji, skorzystasz z formularza opinii (Tally na vreel.xyz/feedback.html) lub napiszesz e-mail, przekazane informacje posłużą wyłącznie do odpowiedzi i ulepszania programu.",
         h7: "7. Administrator danych i kontakt",
         controller: "Administrator danych (Deweloper): Vasyl Kolomiiets (VaKo / VREEL Studio), Polska • NIP: 8943265294 • REGON: 542312040.",
         contact_label: "W sprawach dotyczących prywatności lub wsparcia napisz na adres:",
@@ -375,8 +375,8 @@
         back: "← VREEL Studio",
         nav_studio_privacy: "Политика VREEL",
         title: "VREEL Transcriber — Политика конфиденциальности",
-        updated: "Последнее обновление: 25 декабря 2026",
-        badge: "100% локальная обработка · 0 телеметрии · 0 рекламы",
+        updated: "Последнее обновление: 26 декабря 2026",
+        badge: "100% локальная обработка · Анонимные краш-репорты (ЕС) · 0 рекламы",
         h1: "1. 100% локальная обработка аудио и видео",
         p1: "VREEL Transcriber (приложение для Windows) преобразует аудио и видео в текст строго локально на вашем компьютере с помощью встроенного FFmpeg, Silero VAD и локальных ONNX-моделей распознавания речи (GPU или CPU). Ваши медиафайлы, извлечённые аудиодорожки, имена файлов и готовые транскрипции никогда не загружаются на серверы VREEL Studio или в сторонние облачные сервисы.",
         h2: "2. Опциональная загрузка моделей по требованию (Hugging Face Hub)",
@@ -384,15 +384,15 @@
         l_models: "%LOCALAPPDATA%\\VREELTranscriber\\models\\ — загруженные веса моделей хранятся локально на вашем устройстве.",
         l_hf: "В запросах на загрузку моделей не передаются аудио, тексты, имена файлов или персональные данные. Телеметрия Hugging Face отключена по умолчанию (HF_HUB_DISABLE_TELEMETRY=1).",
         h3: "3. Локальные данные и временные файлы",
-        l1: "Настройки приложения (язык интерфейса, тема Dark/Light, выбранный язык аудио/видео) сохраняются локально в %LOCALAPPDATA%\\VREELTranscriber\\settings.json.",
+        l1: "Настройки приложения (язык интерфейса, тема Dark/Light, выбранный язык аудио/видео и статус окна оценки) сохраняются локально в %LOCALAPPDATA%\\VREELTranscriber\\settings.json.",
         l2: "Временные WAV-файлы (16 кГц, моно), создаваемые FFmpeg во время распознавания, автоматически удаляются сразу после завершения каждого файла или при остановке.",
-        l3: "При непредвиденном сбое локальный журнал диагностики (crash_log.txt) сохраняется только на вашем компьютере и никогда не отправляется автоматически.",
-        h4: "4. Нулевая телеметрия, аналитика и реклама",
-        p4: "VREEL Transcriber не содержит SDK аналитики, фоновой отправки отчётов о сбоях, трекеров, рекламных сетей или учётных записей. Сайт vreel.xyz использует анонимную аналитику без cookie (Umami) исключительно для подсчёта просмотров страниц без сбора персональных данных.",
+        l3: "При непредвиденном сбое локальный журнал (crash_log.txt) сохраняется на вашем компьютере, а обезличенный отчёт об ошибке (без локальных путей к файлам) может отправляться в Sentry (ЕС).",
+        h4: "4. Анонимные отчёты об ошибках, отзывы в приложении и 0 рекламы",
+        p4: "Для исправления ошибок и повышения стабильности VREEL Transcriber отправляет анонимные отчёты о сбоях, базовые обезличенные события оценки и сообщения о проблемах, которые вы добровольно отправляете через встроенное окно оценки (1–3★), в сервис Sentry (серверы в ЕС, Германия). Локальные пути Windows автоматически удаляются перед отправкой; аудио, видео, транскрипции, имена файлов и персональные данные никогда не собираются. Приложение не содержит рекламных сетей, трекеров и учётных записей. Сайт vreel.xyz использует анонимную аналитику без cookie (Umami) исключительно для подсчёта просмотров страниц без сбора персональных данных.",
         h5: "5. Open-source компоненты и лицензии",
         p5: "VREEL Transcriber использует open-source компоненты под их собственными лицензиями: OpenAI Whisper (MIT), SaluteDevices GigaAM (MIT), onnx-asr (MIT), Silero VAD (MIT), Microsoft ONNX Runtime (MIT), NVIDIA NeMo Parakeet TDT 0.6B v3 (CC-BY-4.0) и встроенный FFmpeg (GPLv3). Полные тексты лицензий поставляются вместе с приложением в файлах THIRD_PARTY_LICENSES.txt и FFMPEG_LICENSE.txt.",
         h6: "6. Персональные данные и поддержка",
-        p6: "Мы не собираем, не продаём и не передаём ваши персональные данные. Только если вы добровольно заполняете форму обратной связи (Tally на vreel.xyz/feedback.html) или пишете нам по электронной почте, указанные вами сведения используются исключительно для ответа и улучшения приложения.",
+        p6: "Мы не собираем, не продаём и не передаём ваши персональные данные. Только если вы добровольно отправляете сообщение через встроенное окно оценки, заполняете форму обратной связи (Tally на vreel.xyz/feedback.html) или пишете нам по электронной почте, указанные вами сведения используются исключительно для ответа и улучшения приложения.",
         h7: "7. Администратор данных и контакты",
         controller: "Администратор данных (разработчик): Vasyl Kolomiiets (VaKo / VREEL Studio), Польша • NIP: 8943265294 • REGON: 542312040.",
         contact_label: "По всем вопросам конфиденциальности и поддержки пишите на:",
